@@ -1,0 +1,452 @@
+{
+  "updated": "2026-12-05",
+  "sources": [
+    {
+      "title": "All GTA 6 cheats",
+      "site": "GamesRadar",
+      "date": "Nov 27, 2026",
+      "href": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"
+    },
+    {
+      "title": "All GTA 6 cheats and how to unlock them",
+      "site": "PC Gamer",
+      "date": "Nov 30, 2026",
+      "href": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+    },
+    {
+      "title": "All cheat codes in GTA 6",
+      "site": "Polygon",
+      "date": "Nov 21, 2026",
+      "href": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/"
+    }
+  ],
+  "cheats": [
+    {
+      "type": "Player",
+      "name": "$250,000",
+      "unlock": "Disputed: finish the story (GamesRadar) or make $250,000 from fenced goods (Polygon)",
+      "dpad": "↑ → ↓ ← ↑ ← ↓ →",
+      "outlets": 3
+    },
+    {
+      "type": "Player",
+      "name": "Drunk",
+      "unlock": "Spend $2,500 on alcohol",
+      "dpad": "↑ ← → ↑ ↑ ← → ↑ ← →",
+      "outlets": 3
+    },
+    {
+      "type": "Player",
+      "name": "Raise Heat Level",
+      "unlock": "Lose a 3-star Wanted Level 25 times",
+      "dpad": "← ↓ → ↓ ↑ ↓ ↑",
+      "outlets": 3
+    },
+    {
+      "type": "Player",
+      "name": "Raise Wanted Level",
+      "unlock": "Lose a 3-star Wanted Level 50 times",
+      "dpad": "← ↓ → ↓ ↑ → ↑",
+      "outlets": 2
+    },
+    {
+      "type": "Player",
+      "name": "Unlimited Focus",
+      "unlock": "Complete the story",
+      "dpad": "↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →",
+      "outlets": 3
+    },
+    {
+      "type": "Player",
+      "name": "No Fall Damage",
+      "unlock": "Survive a freefall from 40 feet 20 times",
+      "dpad": "↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Player",
+      "name": "Parachute",
+      "unlock": "Complete 50 skydives or base jumps from 300 feet or higher",
+      "dpad": "→ ↑ ← ↑ → ↑ ← ↑ →",
+      "outlets": 1
+    },
+    {
+      "type": "Player",
+      "name": "Body Armor",
+      "unlock": "Complete 100 workouts",
+      "dpad": "↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓",
+      "outlets": 2
+    },
+    {
+      "type": "Player",
+      "name": "Repair Vehicle",
+      "unlock": "Get 1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway",
+      "dpad": "→ ↓ ↓ → ↓ → → ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Player",
+      "name": "Unlimited Nitrous",
+      "unlock": "Complete 50 stunt jumps",
+      "dpad": "→ ↓ ↓ → ↓ → → ←",
+      "outlets": 1
+    },
+    {
+      "type": "Combat",
+      "name": "Max Ammo",
+      "unlock": "Win 25 Bronze medals or higher at shooting ranges (PC Gamer says 20)",
+      "dpad": "↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←",
+      "outlets": 3
+    },
+    {
+      "type": "Combat",
+      "name": "Infinite Ammo",
+      "unlock": "Win 25 Silver medals or higher at shooting ranges",
+      "dpad": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓",
+      "outlets": 2
+    },
+    {
+      "type": "Combat",
+      "name": "No Reload",
+      "unlock": "Win 25 Gold medals at shooting ranges",
+      "dpad": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑",
+      "outlets": 2
+    },
+    {
+      "type": "Combat",
+      "name": "All Explosive Weapons",
+      "unlock": "Throw 100 grenades",
+      "dpad": "→ ↑ ← ↑ → ↑ ← ↑ ←",
+      "outlets": 2
+    },
+    {
+      "type": "Combat",
+      "name": "Incendiary Ammo",
+      "unlock": "Burn 100 enemies with fire damage",
+      "dpad": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Combat",
+      "name": "Exploding Bottles",
+      "unlock": "Throw 100 molotovs",
+      "dpad": "↓ ↑ ← ← → ↓ ↓ ↑ ←",
+      "outlets": 2
+    },
+    {
+      "type": "Combat",
+      "name": "Explosive Shotgun",
+      "unlock": "Hit 100 enemies with explosive damage",
+      "dpad": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ←",
+      "outlets": 2
+    },
+    {
+      "type": "Combat",
+      "name": "Hauners H-AT",
+      "unlock": "Blow up 100 vehicles",
+      "dpad": "→ ↑ ← ↑ → ↑ ← ↑ ↑",
+      "outlets": 2
+    },
+    {
+      "type": "Combat",
+      "name": "Attack Force",
+      "unlock": "Complete the story",
+      "dpad": "↓ ↑ ← ← → ↓ ↓ ↑ ↓",
+      "outlets": 3
+    },
+    {
+      "type": "Combat",
+      "name": "Exploding Balls",
+      "unlock": "Hit 20 enemies with explosive damage",
+      "dpad": "↓ ↑ ← ← → ↓ ↓ ↑ →",
+      "outlets": 3
+    },
+    {
+      "type": "Combat",
+      "name": "Vehicle Force",
+      "unlock": "Kill 25 enemies (or civilians) with a vehicle",
+      "dpad": "↓ ↑ ← ← → ↓ ← ↑ ↓",
+      "outlets": 2
+    },
+    {
+      "type": "Environment",
+      "name": "Move Time Forward",
+      "unlock": "Find 10 collectible watches",
+      "dpad": "↓ → ↑ ↓ → ↑ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Environment",
+      "name": "Pause Time of Day",
+      "unlock": "Find 20 collectible watches",
+      "dpad": "↓ → ↑ ↓ → ↑ ←",
+      "outlets": 1
+    },
+    {
+      "type": "Environment",
+      "name": "Cycle Weather",
+      "unlock": "Reveal the entire map",
+      "dpad": "↓ → ↑ ↓ → ↑ →",
+      "outlets": 3
+    },
+    {
+      "type": "Vehicle",
+      "name": "Interstate Ambulance",
+      "unlock": "Discover the Interstate Ambulance in the Progress menu",
+      "dpad": "← ↑ → ↓ ← → → →",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Airboat 09",
+      "unlock": "Complete 5 survival challenges",
+      "dpad": "← ↑ → ↓ ← ↓ ↑ →",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Bravado Banshee",
+      "unlock": "Complete all combat challenges",
+      "dpad": "← ↑ → ↓ ← → ↑ ←",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Tuff BMX",
+      "unlock": "Complete 5 fitness challenges",
+      "dpad": "← ↑ → ↓ ← ← ↑ →",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Maibatsu Boomazoom",
+      "unlock": "Complete 5 shopping challenges",
+      "dpad": "← ↑ → ↓ ← ← ↑ ←",
+      "outlets": 2
+    },
+    {
+      "type": "Vehicle",
+      "name": "Nagasaki Carbon RS",
+      "unlock": "Complete all exploration challenges",
+      "dpad": "← ↑ → ↓ ← ← ↑ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "'65 Vapid Dominator",
+      "unlock": "Complete all fitness challenges",
+      "dpad": "← ↑ → ↓ ← → ← →",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Progen Emerus",
+      "unlock": "Complete all vehicle challenges",
+      "dpad": "← ↑ → ↓ ← → ↑ →",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Inflatable Flamingo",
+      "unlock": "Destroy 50 cocaine flamingos",
+      "dpad": "← ↑ → ↓ ← ↓ ↑ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "MTL Pumper",
+      "unlock": "Discover the MTL Pumper in the Progress menu",
+      "dpad": "← ↑ → ↓ ← → → ↑",
+      "outlets": 3
+    },
+    {
+      "type": "Vehicle",
+      "name": "Vapid Stanier G2 Taxi",
+      "unlock": "Complete 5 sports challenges",
+      "dpad": "← ↑ → ↓ ← → → ←",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Hauners P-996 Lazer",
+      "unlock": "Complete all challenges",
+      "dpad": "← ↑ → ↓ ← ↑ ↑ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "HVY Bulldozer",
+      "unlock": "Discover the HVY Bulldozer in the Progress menu",
+      "dpad": "← ↑ → ↓ ← → → ↓",
+      "outlets": 3
+    },
+    {
+      "type": "Vehicle",
+      "name": "Lapwing Mallard",
+      "unlock": "Complete 5 vehicle challenges",
+      "dpad": "← ↑ → ↓ ← ↑ ↑ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Brimstone Golfer",
+      "unlock": "Complete all sports challenges",
+      "dpad": "← ↑ → ↓ ← → ↑ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Hauners Rhino Tank",
+      "unlock": "Complete all survival challenges",
+      "dpad": "← ↑ → ↓ ← → ← ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Maibatsu Sanchez",
+      "unlock": "Complete 5 criminal challenges",
+      "dpad": "← ↑ → ↓ ← ← → ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Nagasaki Sea Sparrow",
+      "unlock": "Complete 5 exploration challenges",
+      "dpad": "← ↑ → ↓ ← ↑ ↑ →",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Speeder 700 GT",
+      "unlock": "Complete 5 combat challenges",
+      "dpad": "← ↑ → ↓ ← ↓ ↑ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Truffade Thrax",
+      "unlock": "Complete all shopping challenges",
+      "dpad": "← ↑ → ↓ ← → ↑ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Vehicle",
+      "name": "Western Zombie Bobber",
+      "unlock": "Complete all criminal challenges",
+      "dpad": "← ↑ → ↓ ← ← ↑ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Golden Hour",
+      "unlock": "Spend 4 hours holding hands",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↑ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Powdered Sugar",
+      "unlock": "Scan all space debris with WAiNK",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↑ →",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Pinhole",
+      "unlock": "Clear 25 gang operations with your partner",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↑ ↓",
+      "outlets": 2
+    },
+    {
+      "type": "Screen filter",
+      "name": "Neon Jungle",
+      "unlock": "Discover all 16 Girlypop Vehicles",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↑ ←",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Yesteryear",
+      "unlock": "Discover the Ridgway",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← → ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Cataclysm",
+      "unlock": "Discover Martha's Vamos in the Progress menu",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← → →",
+      "outlets": 3
+    },
+    {
+      "type": "Screen filter",
+      "name": "Videotape",
+      "unlock": "Complete 50 activities with your partner",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← → ↓",
+      "outlets": 2
+    },
+    {
+      "type": "Screen filter",
+      "name": "Dark Mirror",
+      "unlock": "Make $500,000 selling vehicles",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← → ←",
+      "outlets": 2
+    },
+    {
+      "type": "Screen filter",
+      "name": "Migraine",
+      "unlock": "Survive 6 minutes with a 6-star Wanted Level",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↓ ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Dollhouse",
+      "unlock": "Spend 8 hours with your partner",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↓ →",
+      "outlets": 3
+    },
+    {
+      "type": "Screen filter",
+      "name": "Bubblegum",
+      "unlock": "Find all 24 collectible cards for the Vice City Flamingos",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↓ ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Fast Forward",
+      "unlock": "Complete 50 meditations",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ↓ ←",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Fisheye",
+      "unlock": "Catch 100 fish",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ← ↑",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Faded Glory",
+      "unlock": "Rob 50 stores with your partner",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ← →",
+      "outlets": 2
+    },
+    {
+      "type": "Screen filter",
+      "name": "Pixel Art",
+      "unlock": "Make $250,000 selling collectibles",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ← ↓",
+      "outlets": 1
+    },
+    {
+      "type": "Screen filter",
+      "name": "Hellscape",
+      "unlock": "Steal 100 cop vehicles",
+      "dpad": "↓ ↓ ↑ → → ↑ ← ← ← ←",
+      "outlets": 1
+    }
+  ]
+}
