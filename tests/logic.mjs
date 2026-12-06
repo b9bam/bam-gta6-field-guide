@@ -4,6 +4,7 @@ import { normalize, setDone, setChapter, mergeProgress } from "../schema/progres
 import { selectEarlyWins } from "../js/early.js";
 import { renderPage } from "../js/ui/pages.js";
 import { announce } from "../js/announce.js";
+import { laterChapterCount } from "../js/gating.js";
 
 const v1 = {
   version: 1,
@@ -113,6 +114,17 @@ const state = { data, doc, prefs, reveals: new Set(), route: { path: "/", params
 const home = renderPage(state);
 assert.match(home, /Your <span class="gold">Xbox<\/span> field guide to Leonida/);
 assert.match(home, /0 of 63 done, 0 percent/);
+assert.equal(laterChapterCount(3), 3);
+assert.equal(laterChapterCount(5), 1);
+assert.equal(laterChapterCount(6), 0);
+const chapterRoute = { path: "/", params: new URLSearchParams(), itemId: "" };
+const homeFive = renderPage({ ...state, doc: setChapter(doc, 5), route: chapterRoute });
+assert.match(homeFive, /1 later chapter hidden/);
+assert.doesNotMatch(homeFive, /Nothing later is hidden/);
+const homeThree = renderPage({ ...state, doc: setChapter(doc, 3), route: chapterRoute });
+assert.match(homeThree, /3 later chapters hidden/);
+const cheatsFive = renderPage({ ...state, doc: setChapter(doc, 5), route: { path: "/cheats", params: new URLSearchParams(), itemId: "" } });
+assert.match(cheatsFive, /1 later chapter is hidden/);
 assert.match(home, /What unlocks later/);
 assert.match(home, /Follow the GTA 6 Field Guide list on X/);
 assert.doesNotMatch(home, /Hellscape|DPAD_|cheat:/);

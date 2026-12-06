@@ -192,7 +192,8 @@ async function chooseChapter(value) {
   if (!saved) return;
   const later = laterChapterCount(value);
   const label = value === 6 ? "6" : String(value);
-  announce(later ? `Chapter set to ${label}. ${later} later chapters hidden.` : `Chapter set to ${label}.`);
+  const chapterWord = later === 1 ? "chapter" : "chapters";
+  announce(later ? `Chapter set to ${label}. ${later} later ${chapterWord} hidden.` : `Chapter set to ${label}.`);
   render();
 }
 

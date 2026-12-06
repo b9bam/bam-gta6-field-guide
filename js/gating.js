@@ -24,8 +24,8 @@ export function chapterLabel(n) {
 }
 
 export function laterChapterCount(chapter) {
-  if (chapter >= 5) return 0;
-  return 5 - chapter;
+  if (chapter >= 6) return 0;
+  return 6 - chapter;
 }
 
 export function revealKeys(record) {

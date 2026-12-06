@@ -2,7 +2,7 @@
 
 Checked 2026-12-06 against head data on this branch. A verified card may assert only facts that appear in its one stored passage. The passage is the `evidence` string, copied from `evidence_url`, with no ellipsis and no text joined from another section.
 
-What was checked on each card: the title, the unlock line, the how or body, and any note. A number, place, name, step, or condition in those fields has to show up in that passage. Filing labels that are not a claim about the game world are called out and are not treated as extra facts: cheat type (Player, Combat, Vehicle, Environment, Screen filter), the chapter-6 gate shown as Story complete, and the button glyphs. The glyphs are the input row. The passage states the cheat's name, effect, and unlock. A note that says two outlets disagree is allowed only on a single-source row, so those two cheats were demoted.
+What was checked on each card: the title, the unlock line, the how or body, and any note. A number, place, name, step, or condition in those fields has to show up in that passage. Filing labels that are not a claim about the game world are called out and are not treated as extra facts: cheat type (Player, Combat, Vehicle, Environment, Screen filter) and the chapter-6 gate shown as Story complete. Each verified cheat passage also includes the next contiguous sentence on that GamesRadar entry, "To activate on D-pad", so the button row is in the quote. A note that says two outlets disagree is allowed only on a single-source row, so those two cheats were demoted.
 
 ## The twelve rows from this review
 
