@@ -371,6 +371,7 @@ function renderGuide(state, section, title, blurb) {
     ${chapterPrompt(state)}
     ${filters(params, ["q", "v", "scope"])}
     ${resultLine(cards.length + tableRows.length + gates.length, hidden)}
+    <h2>${title} tips</h2>
     <div class="stack">${cards.map((tip) => card(tip, ctxFor(state, tip))).join("")}</div>
     ${tableRows.length ? heatTable(tableRows) : ""}
     ${gates.map((tip) => gateCard(tip, { groupLabel: tip.section })).join("")}
@@ -456,6 +457,7 @@ function renderLeads(state) {
       <fieldset class="seg"><legend>Status</legend>${radio("feed", "", "All", feed)}${radio("feed", "confirmed", "Confirmed", feed)}${radio("feed", "unconfirmed", "Unconfirmed", feed)}</fieldset>
     </form>
     <p id="result-count">${summary}. Showing ${rows.length}.</p>
+    <h2>Newest first</h2>
     <div class="stack">${rows.map((lead) => isGated(lead, state.doc, state.prefs, state.reveals) ? gateCard(lead, { groupLabel: "Lead" }) : leadFeedCard(lead)).join("") || `<p class="empty">No leads in this filter. <a href="#/leads">Show all leads</a></p>`}</div>`;
 }
 

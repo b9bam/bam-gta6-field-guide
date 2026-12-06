@@ -41,7 +41,10 @@ def rules(rec, errors, warns, today):
             p = urlparse(s['source_url'])
             if (p.hostname or '').lower() in BAD_HOSTS or BAD_PATH.search(s['source_url']):
                 errors.append(f"{i}: redirect or search URL {s['source_url']}")
-        if re.search(r'\b(and|,)\b|\d{4}', s['source_name']):
+        if s.get('source_type') == 'social' or domain(s.get('source_url') or '') in ('x.com', 'twitter.com'):
+            if not re.fullmatch(r'X, @[A-Za-z0-9_]+', s['source_name']):
+                errors.append(f"{i}: social source_name must be the platform and account, like 'X, @handle': '{s['source_name']}'")
+        elif re.search(r'\b(and|,)\b|\d{4}', s['source_name']):
             errors.append(f"{i}: source_name must be one outlet, no dates: '{s['source_name']}'")
         if s['checked_date'] > today:
             errors.append(f"{i}: checked_date in the future")
