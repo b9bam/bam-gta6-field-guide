@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="t d">
+  <title id="t">Diagram: your fork leads to GitHub Pages leads to your site address</title>
+  <rect width="640" height="360" fill="#1A1033"/>
+  <rect x="40" y="140" width="150" height="70" fill="#2B1450" stroke="#A37F41"/>
+  <rect x="245" y="140" width="150" height="70" fill="#2B1450" stroke="#A37F41"/>
+  <rect x="450" y="140" width="150" height="70" fill="#2B1450" stroke="#FFC94A"/>
+  <text x="115" y="180" fill="#FFFFFF" font-size="16" text-anchor="middle">Your fork</text>
+  <text x="320" y="180" fill="#FFFFFF" font-size="16" text-anchor="middle">GitHub Pages</text>
+  <text x="525" y="180" fill="#FFC94A" font-size="16" text-anchor="middle">Your site</text>
+  <text x="200" y="180" fill="#19D3C5" font-size="20">→</text>
+  <text x="405" y="180" fill="#19D3C5" font-size="20">→</text>
+</svg>

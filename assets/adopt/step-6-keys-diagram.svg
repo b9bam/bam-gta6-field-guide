@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="t">
+  <title id="t">Diagram: two sites, each with its own storage key</title>
+  <rect width="640" height="360" fill="#1A1033"/>
+  <rect x="40" y="80" width="250" height="180" fill="#2B1450" stroke="#A37F41"/>
+  <rect x="350" y="80" width="250" height="180" fill="#2B1450" stroke="#A37F41"/>
+  <text x="165" y="130" fill="#FFFFFF" font-size="18" text-anchor="middle">Original site</text>
+  <text x="165" y="180" fill="#19D3C5" font-size="14" text-anchor="middle">bam-gta6-field-guide-progress</text>
+  <text x="475" y="130" fill="#FFFFFF" font-size="18" text-anchor="middle">Your fork</text>
+  <text x="475" y="180" fill="#FFC94A" font-size="14" text-anchor="middle">your-own-storage-key</text>
+  <text x="320" y="280" fill="#C9B8E8" font-size="14" text-anchor="middle">Each address keeps its own progress</text>
+</svg>

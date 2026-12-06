@@ -1,0 +1,34 @@
+:root {
+  --night: #1A1033;
+  --panel: #2B1450;
+  --panel-2: #35185E;
+  --text: #FFFFFF;
+  --text-muted: #C9B8E8;
+  --gold: #FFC94A;
+  --teal: #19D3C5;
+  --orange: #FF8A3D;
+  --pink: #FF3E9A;
+  --pink-light: #FF7AB8;
+  --line: #A37F41;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --header-h: 72px;
+  --tab-h: 64px;
+  --rail-w: 220px;
+  --font-body: "Segoe UI", system-ui, Roboto, sans-serif;
+  --font-display: "Roboto Condensed", "Arial Narrow", sans-serif;
+  color-scheme: dark;
+}
+
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("../fonts/RobotoCondensed-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
