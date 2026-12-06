@@ -32,6 +32,20 @@ const rebuilt = normalize({
 assert.deepEqual(rebuilt.doneIds, ["a:one"]);
 const guarded = normalize({ version: 1, updated: "2026-12-01T00:00:00.000Z", doneIds: "nope" });
 assert.deepEqual(guarded.doneIds, []);
+const messy = normalize({
+  version: 2,
+  updated: "2026-12-06T00:00:00.000Z",
+  entries: { "ok:one": { done: true, t: "2026-12-06T00:00:00.000Z" }, "bad:null": null, "bad:text": "done", "bad:list": ["x"] },
+  doneIds: [],
+  chapter: null,
+  owner: null
+});
+assert.deepEqual(messy.doneIds, ["ok:one"]);
+assert.equal(messy.entries["bad:null"], undefined);
+assert.equal(messy.entries["bad:text"], undefined);
+const fromList = normalize({ version: 2, updated: "2026-12-06T00:00:00.000Z", entries: [null, "done", { done: true }], doneIds: null, chapter: null, owner: null });
+assert.deepEqual(fromList.doneIds, []);
+assert.deepEqual(fromList.entries, {});
 
 const saved = setDone(fromV1, "house:party-house", true, "2026-12-06T12:00:00.000Z");
 assert.equal(saved.version, 2);
@@ -97,7 +111,7 @@ assert.ok(fallback.every((win) => !String(win.record.id).startsWith("cheat:")));
 const state = { data, doc, prefs, reveals: new Set(), route: { path: "/", params: new URLSearchParams(), itemId: "" } };
 const home = renderPage(state);
 assert.match(home, /Your <span class="gold">Xbox<\/span> field guide to Leonida/);
-assert.match(home, /0 of 177 done, 0 percent/);
+assert.match(home, /0 of 63 done, 0 percent/);
 assert.match(home, /What unlocks later/);
 assert.match(home, /Follow the GTA 6 Field Guide list on X/);
 assert.doesNotMatch(home, /Hellscape|DPAD_|cheat:/);

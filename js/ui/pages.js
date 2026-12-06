@@ -27,7 +27,7 @@ function ctxFor(state, record) {
 
 function counts(state) {
   const done = doneSet(state);
-  const items = state.data.items.filter((item) => !item.retired);
+  const items = state.data.items.filter((item) => !item.retired && !isGated(item, state.doc, state.prefs, state.reveals));
   const have = items.filter((item) => done.has(item.id)).length;
   return { done: have, total: items.length };
 }
@@ -253,8 +253,9 @@ function renderHome(state) {
   const n = activeChapter(state.doc);
   const later = laterChapterCount(n);
   const meta = state.data.meta || {};
-  const verified = [...state.data.items, ...state.data.cheats, ...state.data.tips, ...state.data.leads].filter((row) => row.verification_status === "verified").length;
-  const all = state.data.items.length + state.data.cheats.length + state.data.tips.length + state.data.leads.length;
+  const openRecords = [...state.data.items, ...state.data.cheats, ...state.data.tips, ...state.data.leads].filter((row) => !isGated(row, state.doc, state.prefs, state.reveals));
+  const verified = openRecords.filter((row) => row.verification_status === "verified").length;
+  const all = openRecords.length;
   const freshness = `<p class="freshness">Last refresh ${escapeHtml(meta.last_refresh || "")}. ${verified} verified and ${all - verified} unverified. <a href="#/sources">Sources</a></p>`;
   if (mode === "first") {
     return `<section class="hero"><img src="assets/bam-logo.svg" alt="BAM" width="40" height="40"><h1 id="page-title" tabindex="-1">Your <span class="gold">Xbox</span> field guide to Leonida</h1><p>Starts at Chapter 1. Later story stays hidden until you pick a chapter. Unofficial fan guide. Xbox only.</p></section>
@@ -584,7 +585,7 @@ function renderChecklist(state) {
       <button type="button" class="btn secondary" data-action="import">Import progress</button>
       <button type="button" class="btn" data-action="mark-visible">Mark visible as done</button>
     </div>
-    ${filters(params, ["q", "status", "scope", "v", "hide"])}
+    ${filters(params, ["q", "status", "v", "hide"])}
     ${resultLine(shown, hidden)}
     ${groups}
     ${unsorted.length ? `<details class="group"><summary><h2>Not yet sorted, ${unsorted.length}</h2></summary><ul class="group-list">${unsorted.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: false })).join("")}</ul></details>` : ""}
@@ -594,20 +595,23 @@ function renderChecklist(state) {
 function renderSources(state) {
   const params = withDoc(state);
   const today = chicagoToday();
-  const all = [...state.data.items, ...state.data.cheats, ...state.data.tips, ...state.data.leads];
+  const catalog = [...state.data.items, ...state.data.cheats, ...state.data.tips, ...state.data.leads];
+  const all = catalog.filter((record) => !isGated(record, state.doc, state.prefs, state.reveals));
   const byDomain = new Map();
-  for (const record of all) {
+  for (const record of catalog) {
+    const gated = isGated(record, state.doc, state.prefs, state.reveals);
     for (const source of record.sources || []) {
       if (!source.source_url) continue;
       const domain = domainOf(source.source_url);
-      if (!byDomain.has(domain)) byDomain.set(domain, { domain, name: source.source_name, rows: [], dates: [] });
+      if (!byDomain.has(domain)) byDomain.set(domain, { domain, name: source.source_name, rows: [], dates: [], hidden: false });
       const bucket = byDomain.get(domain);
+      if (gated) { bucket.hidden = true; continue; }
       bucket.rows.push({ record, source });
       if (source.source_name.length > bucket.name.length) bucket.name = source.source_name;
       bucket.dates.push(source.checked_date);
     }
   }
-  let rows = [...byDomain.values()].map((bucket) => {
+  let rows = [...byDomain.values()].filter((bucket) => bucket.rows.length).map((bucket) => {
     const newest = bucket.dates.slice().sort().pop();
     const verified = bucket.rows.filter((row) => row.record.verification_status === "verified").length;
     const unverified = bucket.rows.length - verified;
@@ -745,7 +749,7 @@ function renderProgress(state) {
     else visible.push(record);
   }
   return `<h1 id="page-title" tabindex="-1">Shared progress</h1>
-    <p>${ids.length} checks in this link. ${hidden ? `${hidden} checks are hidden by spoiler settings.` : ""}</p>
+    <p>${ids.length} ${ids.length === 1 ? "check" : "checks"} in this link.${hidden ? " Some entries are hidden until later chapters." : ""}</p>
     <ul>${visible.map((record) => `<li><a href="#/item/${escapeHtml(record.id)}">${escapeHtml(record.name)}</a></li>`).join("")}</ul>
     <button type="button" class="btn" data-action="import-link">Combine with this device</button>`;
 }

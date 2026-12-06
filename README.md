@@ -62,7 +62,7 @@ Weekly updates only touch `data/`. They do not edit `index.html`, `css/`, `js/`,
 - Set `unlock_chapter` only when the source text names the chapter. Otherwise use null.
 - Cheats and inputs use Xbox tokens only.
 - Leads go in `data/x-leads.json` with `status` `unconfirmed`, one source, `added_date` set to today, and `confirmed_date` null. Newest `added_date` shows first.
-- `verified` means a second page on a different domain states the card's claim. Put that sentence in the confirming source's `evidence` field. A matching title is not enough.
+- `verified` means a second page on a different domain states the card's claim. Copy that sentence verbatim into `evidence`, and set `evidence_url` plus `evidence_checked_date` on that source. A paraphrase or a matching title is not enough.
 - A second opened source from another domain can flip a lead to `confirmed` when that page states the claim and you store the quote. Set `confirmed_date` and `verification_status` to `verified`. The same id stays in the feed.
 - Promotion into Money, Cars, Police, or another section is a separate edit: set `promoted_section`. Do not create a second id.
 - `early_win` is optional. Set it true only on a spoiler-safe row for the current chapter. A missing flag means false.

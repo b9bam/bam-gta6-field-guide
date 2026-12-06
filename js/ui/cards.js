@@ -62,8 +62,8 @@ export function gateCard(record, options = {}) {
   return `<article class="card gate-card"${idAttr}><p class="gate-kicker">${described}</p><button type="button" class="btn" ${action} aria-expanded="false">${escapeHtml(buttonText)}</button></article>`;
 }
 
-export function doneControl(record, checked, disabled) {
-  const id = `done-${record.id.replace(/[^a-z0-9]+/gi, "-")}`;
+export function doneControl(record, checked, disabled, prefix) {
+  const id = `${prefix || "done"}-${record.id.replace(/[^a-z0-9]+/gi, "-")}`;
   const name = disabled ? "Reveal this item before marking it done" : `Mark ${record.name} done`;
   return `<label class="done-check"><input type="checkbox" id="${id}" data-action="toggle-done" data-id="${escapeHtml(record.id)}" ${checked ? "checked" : ""} ${disabled ? "disabled" : ""} aria-label="${escapeHtml(name)}"><span class="box" aria-hidden="true">${checked ? icon("check") : ""}</span>${checked ? `<span class="done-word">Done</span>` : ""}</label>`;
 }
@@ -90,7 +90,7 @@ export function card(record, ctx) {
       </div>
       <div class="card-tools">
         <button type="button" class="icon-btn" data-action="copy-link" data-id="${escapeHtml(record.id)}" aria-label="Copy link to ${shareName}">${icon("copy")}<span class="btn-label">Copy link</span></button>
-        ${record.id.startsWith("tip:") ? "" : doneControl(record, checked, false)}
+        ${record.id.startsWith("tip:") ? "" : doneControl(record, checked, false, ctx.withId === false ? "done-detail" : "done")}
       </div>
     </header>
     ${renderInput(record.input, ctx.showNames)}

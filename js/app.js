@@ -345,12 +345,12 @@ async function importRaw(raw, mode) {
     const answer = await ask("Replace progress", "Replace the progress stored on this device? This keeps a backup for 30 days.", "Replace");
     if (answer !== "ok") return;
     writePremerge(localStorage, CONFIG.premergeKey, state.doc);
-    await persist(incoming);
-    announce("Progress replaced.");
+    const saved = await persist(incoming);
+    if (saved) announce("Progress replaced.");
   } else {
     const merged = mergeProgress(state.doc, incoming).doc;
-    await persist(merged);
-    announce("Progress merged.");
+    const saved = await persist(merged);
+    if (saved) announce("Progress merged.");
   }
   render();
 }
@@ -391,8 +391,8 @@ function bind() {
   document.getElementById("menu-restore").addEventListener("click", async () => {
     const saved = readPremerge(localStorage, CONFIG.premergeKey);
     if (!saved) return;
-    await persist(normalize(saved.doc));
-    announce("Previous progress restored.");
+    const restored = await persist(normalize(saved.doc));
+    if (restored) announce("Previous progress restored.");
     document.getElementById("menu-dialog").close();
     render();
   });
@@ -575,7 +575,7 @@ async function toggleDone(input) {
   }
   const doc = setDone(state.doc, id, input.checked);
   const saved = await persist(doc);
-  if (!saved) return;
+  if (!saved) { render(); return; }
   announce(input.checked ? "Marked done. Progress saved." : "Marked not done. Progress saved.");
   const chapter = record && record.unlock_chapter;
   if (input.checked && chapter && chapter > activeChapter(state.doc)) {

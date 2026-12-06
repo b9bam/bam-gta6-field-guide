@@ -12,23 +12,11 @@ async function fetchJson(path) {
   return data;
 }
 
-const ROUTE_FILES = {
-  "/": ["items", "cheats", "tips", "leads"],
-  "/cheats": ["cheats", "tips"],
-  "/money": ["tips", "leads"],
-  "/cars": ["tips", "leads"],
-  "/police": ["tips", "leads"],
-  "/leads": ["leads"],
-  "/map": ["items"],
-  "/checklist": ["items"],
-  "/sources": ["items", "cheats", "tips", "leads"],
-  "/search": ["items", "cheats", "tips", "leads"],
-  "/progress": ["items"]
-};
+const ALL_RECORDS = ["items", "cheats", "tips", "leads"];
 
 export async function loadForRoute(config, path, itemId, previous) {
-  const keys = new Set(ROUTE_FILES[path] || ["items", "cheats", "tips", "leads"]);
-  if (itemId) ["items", "cheats", "tips", "leads"].forEach((key) => keys.add(key));
+  const keys = new Set(ALL_RECORDS);
+  if (itemId) ALL_RECORDS.forEach((key) => keys.add(key));
   keys.add("chapters");
   keys.add("meta");
   const loaded = {};

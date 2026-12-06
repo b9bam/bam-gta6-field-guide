@@ -53,9 +53,15 @@ def rules(rec, errors, warns, today):
             errors.append(f"{i}: verified needs 2 or more sources")
         elif named < 2 and not nb:
             errors.append(f"{i}: verified needs 2 different domains")
-        quotes = [s.get('evidence', '').strip() for s in src if isinstance(s.get('evidence'), str)]
-        if not any(quotes):
-            errors.append(f"{i}: verified needs an evidence quote from the confirming page")
+        quoted = [s for s in src if isinstance(s.get('evidence'), str) and s.get('evidence').strip()]
+        if not quoted:
+            errors.append(f"{i}: verified needs a verbatim evidence sentence from the confirming page")
+        else:
+            for s in quoted:
+                if not str(s.get('evidence_url') or '').startswith('https://'):
+                    errors.append(f"{i}: verified evidence needs evidence_url")
+                if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(s.get('evidence_checked_date') or '')):
+                    errors.append(f"{i}: verified evidence needs evidence_checked_date")
     if st == 'single_source' and (len(src) != 1 and named != 1):
         errors.append(f"{i}: single_source needs exactly one source domain")
     if st == 'source_missing':

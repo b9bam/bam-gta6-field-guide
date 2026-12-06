@@ -13,6 +13,13 @@ jobs:
         with:
           node-version: "22"
       - run: pip install jsonschema
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
       - run: python3 schema/validate_data_v2.py data --today 2026-12-06
       - run: node tests/logic.mjs
       - run: node tests/review.mjs
+      - name: Browser tests
+        run: |
+          python3 -m http.server 8765 &
+          for i in $(seq 1 50); do curl -sf -o /dev/null http://127.0.0.1:8765/ && break; sleep 0.2; done
+          CI=1 node tests/cold.mjs

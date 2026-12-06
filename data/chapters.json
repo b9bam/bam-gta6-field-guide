@@ -9,7 +9,9 @@
    "next_ids": [
     "quest:get-shirleys-rum",
     "house:party-house",
-    "car:spiderweb-coquette"
+    "car:spiderweb-coquette",
+    "collectible:novak-laurent-alcazar",
+    "house:gun-nut-house"
    ]
   },
   {
