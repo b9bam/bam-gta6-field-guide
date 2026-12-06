@@ -1,5 +1,5 @@
 import { escapeHtml, fold, domainOf, formatChecked, daysBefore, chicagoToday, percent } from "../format.js";
-import { chapterOf, chapterLabel, activeChapter, chapterChosen, laterChapterCount, isGated } from "../gating.js";
+import { chapterOf, chapterLabel, activeChapter, chapterChosen, laterChapterCount, isGated, progressFigures } from "../gating.js";
 import { recordText, pageFor } from "../data.js";
 import { badge, sourceLine, card, checklistRow, gateCard, progressBar } from "./cards.js";
 import { renderInput } from "../glyphs.js";
@@ -26,10 +26,7 @@ function ctxFor(state, record) {
 }
 
 function counts(state) {
-  const done = doneSet(state);
-  const items = state.data.items.filter((item) => !item.retired && !isGated(item, state.doc, state.prefs, state.reveals));
-  const have = items.filter((item) => done.has(item.id)).length;
-  return { done: have, total: items.length };
+  return progressFigures(state.data.items, state.doc, state.prefs, state.reveals);
 }
 
 function chapterCounts(state) {
@@ -86,13 +83,6 @@ function locationPath(params) {
   return params._path || "/";
 }
 
-function scopeOf(state, path) {
-  const value = state.route.params.get("scope");
-  if (value === "all") return "all";
-  if (value === "chapter") return "chapter";
-  return path === "/cheats" ? "all" : "chapter";
-}
-
 function passesQuery(record, params) {
   const q = fold(params.get("q") || "").trim();
   if (q.length >= 2 && !recordText(record).includes(q)) return false;
@@ -116,14 +106,13 @@ function passesQuery(record, params) {
 }
 
 function splitVisibility(records, state, path) {
-  const scope = scopeOf(state, path);
   const open = [];
   const gates = [];
   let hidden = 0;
   for (const record of records) {
     if (!passesQuery(record, withDoc(state))) continue;
     const gated = isGated(record, state.doc, state.prefs, state.reveals);
-    if (gated && scope !== "all" && path !== "/cheats") {
+    if (gated && path !== "/cheats") {
       hidden += 1;
       continue;
     }
@@ -380,21 +369,20 @@ function cheatTableRow(cheat) {
 function renderGuide(state, section, title, blurb) {
   const params = withDoc(state);
   const tips = state.data.tips.filter((tip) => tip.section === section);
-  const { open, gates, hidden } = splitVisibility(tips, state, `/${section === "money" ? "money" : section}`);
+  const { open } = splitVisibility(tips, state, `/${section === "money" ? "money" : section}`);
   const path = section === "money" ? "/money" : section === "cars" ? "/cars" : "/police";
   const tableRows = open.filter((tip) => tip.kind === "table-row");
   const cards = open.filter((tip) => tip.kind !== "table-row");
-  const extras = section === "police" ? [] : state.data.tips.filter((tip) => tip.section === "beginner" || tip.section === "after-story");
+  const extras = section === "police" ? [] : state.data.tips.filter((tip) => (tip.section === "beginner" || tip.section === "after-story") && !isGated(tip, state.doc, state.prefs, state.reveals));
   return `<h1 id="page-title" tabindex="-1">${title}</h1>
     ${guideNav(path)}
     <p class="page-intro">${blurb}</p>
     ${chapterPrompt(state)}
-    ${filters(params, ["q", "v", "scope"])}
-    ${resultLine(cards.length + tableRows.length + gates.length, hidden)}
+    ${filters(params, ["q", "v"])}
+    ${resultLine(cards.length + tableRows.length, 0)}
     <h2>${title} tips</h2>
     <div class="stack">${cards.map((tip) => card(tip, ctxFor(state, tip))).join("")}</div>
     ${tableRows.length ? heatTable(tableRows) : ""}
-    ${gates.map((tip) => gateCard(tip, { groupLabel: tip.section })).join("")}
     ${promotedLeadCards(state, section)}
     ${extras.length ? `<details><summary>Before you start and after the story</summary><div class="stack">${extras.map((tip) => renderRecord(tip, state)).join("")}</div></details>` : ""}`;
 }
@@ -696,7 +684,6 @@ function itemLinks(visible) {
 function renderSearch(state) {
   const q = state.route.params.get("q") || "";
   const folded = fold(q).trim();
-  let hidden = 0;
   let matches = [];
   if (folded.length >= 2) {
     const tokens = folded.split(/\s+/);
@@ -704,8 +691,8 @@ function renderSearch(state) {
     for (const record of all) {
       const hay = recordText(record);
       if (!tokens.every((token) => hay.includes(token))) continue;
-      if (isGated(record, state.doc, state.prefs, state.reveals)) hidden += 1;
-      else matches.push(record);
+      if (isGated(record, state.doc, state.prefs, state.reveals)) continue;
+      matches.push(record);
     }
   }
   const groups = new Map();
@@ -717,7 +704,7 @@ function renderSearch(state) {
   const body = [...groups.entries()].map(([name, rows]) => `<section class="search-group"><h2>${escapeHtml(name)} (${rows.length})</h2><div class="stack">${rows.map((row) => card(row, ctxFor(state, row))).join("")}</div></section>`).join("");
   return `<h1 id="page-title" tabindex="-1">Search</h1>
     <form class="filters" data-filters><div class="field"><label for="search-page-q">Search</label><input id="search-page-q" name="q" type="search" value="${escapeHtml(q)}"></div></form>
-    <p id="result-count">${escapeHtml(folded.length < 2 ? "Type at least 2 characters." : `${matches.length} results for ${q}.`)}${hidden ? " Some entries are hidden until later chapters." : ""}</p>
+    <p id="result-count">${escapeHtml(folded.length < 2 ? "Type at least 2 characters." : `${matches.length} results for ${q}.`)}</p>
     ${body || (folded.length >= 2 ? `<p class="empty">No open results. <a href="#/">Go home</a></p>` : "")}`;
 }
 
@@ -726,9 +713,12 @@ function renderProgress(state) {
   const { done, total } = counts(state);
   if (view !== "details") {
     const chapter = state.route.params.get("chapter") || "";
-    const linkDone = state.route.params.get("done") || String(done);
-    const linkTotal = state.route.params.get("total") || String(total);
-    return `<h1 id="page-title" tabindex="-1">Shared progress</h1><p>${escapeHtml(linkDone)} of ${escapeHtml(linkTotal)} done.${chapter ? ` Chapter ${escapeHtml(chapter)}.` : ""} This link does not list which items are checked.</p><p><a href="#/checklist">Open your checklist</a></p>`;
+    let linkDone = Number(state.route.params.get("done"));
+    let linkTotal = Number(state.route.params.get("total"));
+    if (!Number.isFinite(linkDone)) linkDone = done;
+    if (!Number.isFinite(linkTotal) || linkTotal > total) linkTotal = total;
+    linkDone = Math.min(Math.max(0, linkDone), linkTotal);
+    return `<h1 id="page-title" tabindex="-1">Shared progress</h1><p>${escapeHtml(String(linkDone))} of ${escapeHtml(String(linkTotal))} done.${chapter ? ` Chapter ${escapeHtml(chapter)}.` : ""} This link does not list which items are checked.</p><p><a href="#/checklist">Open your checklist</a></p>`;
   }
   let payload = null;
   try {
@@ -749,7 +739,7 @@ function renderProgress(state) {
     else visible.push(record);
   }
   return `<h1 id="page-title" tabindex="-1">Shared progress</h1>
-    <p>${ids.length} ${ids.length === 1 ? "check" : "checks"} in this link.${hidden ? " Some entries are hidden until later chapters." : ""}</p>
+    <p>${visible.length} ${visible.length === 1 ? "check" : "checks"} in this link.${hidden ? " Some entries are hidden until later chapters." : ""}</p>
     <ul>${visible.map((record) => `<li><a href="#/item/${escapeHtml(record.id)}">${escapeHtml(record.name)}</a></li>`).join("")}</ul>
     <button type="button" class="btn" data-action="import-link">Combine with this device</button>`;
 }

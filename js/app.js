@@ -6,7 +6,7 @@ import {
   readPremerge, writePremerge, normalize, setDone, setChapter, mergeProgress
 } from "./store.js";
 import { renderPage, pageTitle } from "./ui/pages.js";
-import { activeChapter, chapterChosen, laterChapterCount, isGated } from "./gating.js";
+import { activeChapter, chapterChosen, laterChapterCount, isGated, progressFigures, countsShareQuery } from "./gating.js";
 import { icon } from "./ui/icons.js";
 
 let lastAnnounce = "";
@@ -28,8 +28,12 @@ let searchTimer = 0;
 let pending = null;
 
 function announce(message, alert) {
-  const el = document.getElementById(alert ? "alert-live" : "status-live");
-  el.textContent = "";
+  const status = document.getElementById("status-live");
+  const alertEl = document.getElementById("alert-live");
+  if (status) status.textContent = "";
+  if (alertEl) alertEl.textContent = "";
+  const el = alert ? alertEl : status;
+  if (!el) return;
   window.setTimeout(() => { el.textContent = message; }, 30);
 }
 
@@ -107,8 +111,8 @@ function renderNav() {
   const rail = [["/", "Home"], ["/cheats", "Cheats"], ["/money", "Money"], ["/cars", "Cars"], ["/police", "Police"], ["/leads", "Leads"], ["/map", "Maps and pins"], ["/checklist", "Checklist"]];
   const extra = [["/sources", "Sources"], ["/adopt", "Adopt this"]];
   const link = ([href, label]) => `<a href="#${href}"${view === href ? ' aria-current="page"' : ""}>${label}</a>`;
-  const overall = state.data.items.filter((item) => (state.doc.doneIds || []).includes(item.id)).length;
-  document.getElementById("primary-nav").innerHTML = `${rail.map(link).join("")}<div class="rail-gap">${extra.map(link).join("")}<p class="rail-progress">Progress ${overall} of ${state.data.items.length}</p></div>`;
+  const figures = progressFigures(state.data.items, state.doc, state.prefs, state.reveals);
+  document.getElementById("primary-nav").innerHTML = `${rail.map(link).join("")}<div class="rail-gap">${extra.map(link).join("")}<p class="rail-progress">Progress ${figures.done} of ${figures.total}</p></div>`;
   const chip = document.getElementById("chapter-chip");
   const n = activeChapter(state.doc);
   const label = n === 6 && chapterChosen(state.doc) ? "Story complete" : `Chapter ${n}`;
@@ -257,11 +261,10 @@ function fullHashUrl(hash) {
 }
 
 function progressUrl(mode) {
-  const done = (state.doc.doneIds || []).filter((id) => state.data.items.some((item) => item.id === id)).length;
-  const total = state.data.items.length;
+  const figures = progressFigures(state.data.items, state.doc, state.prefs, state.reveals);
   const chapter = chapterChosen(state.doc) ? state.doc.chapter.value : "";
   if (mode !== "details") {
-    return fullHashUrl(`#/progress?view=counts&done=${done}&total=${total}&chapter=${chapter}`);
+    return fullHashUrl(`#/progress?${countsShareQuery(figures, chapter)}`);
   }
   const payload = { version: 2, entries: state.doc.entries, chapter: state.doc.chapter, updated: state.doc.updated };
   const bytes = new TextEncoder().encode(JSON.stringify(payload));
@@ -520,11 +523,21 @@ function bind() {
       render();
     }
   });
-  document.querySelector(".skip[href='#search-input']").addEventListener("click", (event) => {
-    if (window.matchMedia("(max-width: 899px)").matches) {
+  document.querySelectorAll("a.skip").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const id = (link.getAttribute("href") || "").replace(/^#/, "");
+      if (!id) return;
+      if (id === "search-input" && window.matchMedia("(max-width: 899px)").matches) {
+        event.preventDefault();
+        document.getElementById("search-open").click();
+        return;
+      }
+      const target = document.getElementById(id);
+      if (!target) return;
       event.preventDefault();
-      document.getElementById("search-open").click();
-    }
+      if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+      target.focus();
+    });
   });
 }
 

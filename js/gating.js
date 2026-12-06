@@ -52,3 +52,14 @@ export function isGated(record, doc, prefs, reveals) {
 export function inReach(record, doc, prefs, reveals) {
   return !isGated(record, doc, prefs, reveals);
 }
+
+export function progressFigures(items, doc, prefs, reveals) {
+  const visible = (items || []).filter((item) => item && !item.retired && inReach(item, doc, prefs, reveals));
+  const doneIds = new Set((doc && doc.doneIds) || []);
+  return { done: visible.filter((item) => doneIds.has(item.id)).length, total: visible.length };
+}
+
+export function countsShareQuery(figures, chapter) {
+  const chapterValue = chapter == null ? "" : String(chapter);
+  return `view=counts&done=${figures.done}&total=${figures.total}&chapter=${chapterValue}`;
+}
