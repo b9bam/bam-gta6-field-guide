@@ -10,13 +10,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_UP",
@@ -52,13 +45,6 @@
    "unlock": "Spend $2,500 on alcohol",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -112,13 +98,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -155,13 +134,6 @@
    "unlock": "Lose a 3-star Wanted Level 50 times",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -212,13 +184,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -260,13 +225,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -303,13 +261,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_RIGHT",
@@ -345,13 +296,6 @@
    "unlock": "Complete 100 GTA 6 workouts",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -405,13 +349,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_RIGHT",
@@ -447,13 +384,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_RIGHT",
@@ -488,13 +418,6 @@
    "unlock": "Win 25 Bronze medals or higher at shooting ranges (PC Gamer says 20)",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -533,13 +456,6 @@
    "unlock": "Win 25 Silver medals or higher at shooting ranges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -593,13 +509,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -652,13 +561,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_RIGHT",
@@ -710,13 +612,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -753,13 +648,6 @@
    "unlock": "Throw 100 molotovs",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -811,13 +699,6 @@
    "unlock": "Hit 100 enemies with explosive damage",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -871,13 +752,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_RIGHT",
@@ -916,13 +790,6 @@
    "unlock": "Complete the story",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -964,13 +831,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1009,13 +869,6 @@
    "unlock": "Kill 25 enemies (or civilians) with a vehicle",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1068,13 +921,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1109,13 +955,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1149,13 +988,6 @@
    "unlock": "Reveal the entire map",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1206,13 +1038,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1247,13 +1072,6 @@
    "unlock": "Complete 5 survival challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1290,13 +1108,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1332,13 +1143,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1373,13 +1177,6 @@
    "unlock": "Complete 5 shopping challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1431,13 +1228,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1472,13 +1262,6 @@
    "unlock": "Complete all fitness challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1515,13 +1298,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1557,13 +1333,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1598,13 +1367,6 @@
    "unlock": "Discover the MTL Pumper in the Progress menu",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1656,13 +1418,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1698,13 +1453,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1739,13 +1487,6 @@
    "unlock": "Discover the HVY Bulldozer in the Progress menu",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1797,13 +1538,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1838,13 +1572,6 @@
    "unlock": "Complete all sports challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1881,13 +1608,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1922,13 +1642,6 @@
    "unlock": "Complete 5 criminal challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1965,13 +1678,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -2006,13 +1712,6 @@
    "unlock": "Complete 5 combat challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2049,13 +1748,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -2091,13 +1783,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -2132,13 +1817,6 @@
    "unlock": "Spend 4 hours holding hands",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2177,13 +1855,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2220,13 +1891,6 @@
    "unlock": "Clear 25 gang operations with your partner",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2280,13 +1944,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2324,13 +1981,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2367,13 +2017,6 @@
    "unlock": "Discover Martha's Vamos in the Progress menu",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2427,13 +2070,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2485,13 +2121,6 @@
    "unlock": "Make $500,000 selling vehicles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2545,13 +2174,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2588,13 +2210,6 @@
    "unlock": "Spend 8 hours with your partner",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2648,13 +2263,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2691,13 +2299,6 @@
    "unlock": "Complete 50 meditations",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2736,13 +2337,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2779,13 +2373,6 @@
    "unlock": "Rob 50 stores with your partner",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2839,13 +2426,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2882,13 +2462,6 @@
    "unlock": "Steal 100 cop vehicles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
