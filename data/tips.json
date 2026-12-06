@@ -7,7 +7,7 @@
    "name": "Save first",
    "section": "cheats-howto",
    "kind": "callout",
-   "body": "Any cheat turns off saving and achievements for the rest of that session. Quit and reload to get both back.",
+   "body": "Activating a cheat disables saving for the rest of the play session, and you cannot earn achievements while cheats are on. Save before you activate one.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -35,10 +35,10 @@
   },
   {
    "id": "tip:cheats-unlock-finish-story",
-   "name": "Finish every main mission",
+   "name": "Clear the story",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Cheat codes do nothing until you have fully cleared the story, even if you already know the code.",
+   "body": "You cannot use cheat codes until you have fully cleared the story.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -103,7 +103,7 @@
   },
   {
    "id": "tip:cheats-unlock-challenge",
-   "name": "Clear each cheat challenge",
+   "name": "Clear each requirement",
    "section": "cheats-howto",
    "kind": "step",
    "body": "A pop-up tells you when a cheat unlocks, and the menu replaces the requirement with the code.",
@@ -137,7 +137,7 @@
    "name": "Open the phone",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "In free roam, press D-pad Up to take out your phone.",
+   "body": "Press Up on the D-pad to pull out your phone.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -176,7 +176,7 @@
    "name": "Hold LB and RB, assumed on Xbox",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Polygon has not tested Xbox. They held the two shoulder buttons on the phone home screen on the console they tested, and they assume the Xbox hold is LB and RB. Enter the D-pad sequence while still holding both.",
+   "body": "On the phone home screen, the page assumes the Xbox hold is LB and RB. While holding those buttons, enter the unlocked code with the D-pad.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -190,7 +190,7 @@
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-21",
-     "evidence": "Then hold down L1 and R1 on the home screen. (We have only been able to test the PS5 version of the game so far, but our assumption is that you'll need to hold LB and RB on Xbox Series X.)",
+     "evidence": "To activate a cheat code, first pull out your phone by pressing Up on your D-Pad. Then hold down L1 and R1 on the home screen. (We have only been able to test the PS5 version of the game so far, but our assumption is that you'll need to hold LB and RB on Xbox Series X.) While holding those buttons, you'll have to enter the unlocked code with the D-Pad. Based on our testing, you won't be able to activate a code until you've actually beaten the game and unlocked the Cheats menu.",
      "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -213,10 +213,10 @@
   },
   {
    "id": "tip:cheats-enter-sequence",
-   "name": "Enter the sequence",
+   "name": "Enter the code",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Enter the D-pad sequence while holding LB and RB. Your Cheats menu is the final word on each code.",
+   "body": "While holding those buttons, enter the unlocked code with the D-pad.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -230,7 +230,7 @@
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-21",
-     "evidence": "While holding those buttons, you'll have to enter the unlocked code with the D-Pad.",
+     "evidence": "To activate a cheat code, first pull out your phone by pressing Up on your D-Pad. Then hold down L1 and R1 on the home screen. (We have only been able to test the PS5 version of the game so far, but our assumption is that you'll need to hold LB and RB on Xbox Series X.) While holding those buttons, you'll have to enter the unlocked code with the D-Pad. Based on our testing, you won't be able to activate a code until you've actually beaten the game and unlocked the Cheats menu.",
      "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -389,10 +389,10 @@
   },
   {
    "id": "tip:money-focus-loot",
-   "name": "Use Focus to spot cash",
+   "name": "Use Focus to highlight items",
    "section": "money",
    "kind": "tip",
-   "body": "Outside fights, click both sticks. Focus lights up loose cash and loot. It does not drain outside combat.",
+   "body": "Outside of combat, Focus is unlimited. Click both sticks in as you explore to highlight items you can grab.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -998,7 +998,7 @@
    "name": "Vehicle",
    "section": "police",
    "kind": "table-row",
-   "body": "Swap cars, or respray at a Pay 'n' Spray after you lose the cops. The icon can also drop when you step out after an escape.",
+   "body": "After a car chase escape, the red vehicle heat icon is lost as soon as you step out of the car.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -1721,10 +1721,10 @@
   },
   {
    "id": "tip:begin-save-before-cheat",
-   "name": "Save before any cheat",
+   "name": "Cheats disable saving",
    "section": "beginner",
    "kind": "tip",
-   "body": "Using a cheat turns saving off until you reload. Save first, or skip the cheat.",
+   "body": "Once a cheat is activated, saving is disabled and achievements are off for the rest of the play session.",
    "unlock_chapter": 1,
    "sources": [
     {

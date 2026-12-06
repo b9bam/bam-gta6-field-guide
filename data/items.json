@@ -455,11 +455,11 @@
    "id": "quest:climbing-the-cellerichain",
    "name": "Climbing the Cellerichain",
    "category": "Quests",
-   "region": "Leonard County",
-   "grid": "F7",
+   "region": null,
+   "grid": null,
    "unlock_chapter": 3,
    "unlock": "Chapter 3",
-   "how": "Belville. Game8's spelling. Tied to the Cellerica jobs in town.",
+   "how": "Belville. The call comes in Chapter 3.",
    "sources": [
     {
      "source_name": "Game8",
@@ -953,10 +953,10 @@
    "name": "Donnie's Knife",
    "category": "Collectibles and items",
    "region": "Grassrivers",
-   "grid": "I5",
-   "unlock_chapter": 1,
-   "unlock": "During or after the Chapter 1 mission Swamped",
-   "how": "Same Kingfisher hideout at Big Pine. The legendary Bushcraft Knife is on a table by a shed next to the pens. You keep this one.",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Northern Grassrivers.",
+   "how": "On top of a table in a Kingfisher hideout in the northern part of Grassrivers. On a shed on the northwest side of the hideout, next to a bunch of animal pens.",
    "sources": [
     {
      "source_name": "Game Rant",
@@ -1321,18 +1321,9 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-04"
-    },
-    {
-     "source_name": "Radar Leonida",
-     "source_url": "https://radarleonida.com/en/article/how-to-get-the-spider-man-car-in-gta-6/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-12-02",
-     "evidence": "The Spiderweb Coquette is hidden in a Key Lento garage, with a photograph inside the house revealing its 6-digit door code",
-     "evidence_url": "https://radarleonida.com/en/article/how-to-get-the-spider-man-car-in-gta-6/",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -1692,7 +1683,7 @@
    "id": "activity:kenton-treasure-dives",
    "name": "Kenton's treasure dives",
    "category": "Activities",
-   "region": "Leonida Keys",
+   "region": null,
    "grid": null,
    "unlock_chapter": null,
    "unlock": "In the Keys.",
@@ -1852,31 +1843,22 @@
    "id": "activity:focus-loot",
    "name": "Use Focus to spot loot",
    "category": "Activities",
-   "region": "Statewide",
+   "region": null,
    "grid": null,
    "unlock_chapter": null,
-   "unlock": "Free roam. Xbox: click both sticks.",
-   "how": "Outside fights, click both sticks to light up loose cash and loot as you explore interiors. GamesRadar says Focus is unlimited outside combat.",
+   "unlock": "Outside of combat.",
+   "how": "You have unlimited use of Focus, so click both sticks in as you explore to highlight items you can grab.",
    "sources": [
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-22",
-     "evidence": "Press both sticks to enter focus mode (L3 + R3 on PS5, both stick clicks on Xbox). It highlights cash, loot and the beeping packages from crashes, which saves a lot of searching.",
-     "evidence_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "story:prologue",

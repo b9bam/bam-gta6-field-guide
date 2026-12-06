@@ -338,9 +338,9 @@ function renderCheats(state) {
     ${chapterPrompt(state)}
     ${callouts.map((tip) => `<aside class="callout"><h2>${escapeHtml(tip.name)}</h2><p>${escapeHtml(tip.body)}</p></aside>`).join("")}
     <h2>How to unlock</h2>
-    <ol class="stack">${unlocks.map((tip) => `<li class="card"><strong>${escapeHtml(tip.name)}</strong><p>${escapeHtml(tip.body)}</p>${renderInput(tip.input, state.prefs.showButtonNames)}</li>`).join("")}</ol>
+    <ol class="stack">${unlocks.map((tip) => `<li class="card"><strong>${escapeHtml(tip.name)}</strong><p>${escapeHtml(tip.body)}</p>${renderInput(tip.input, state.prefs.showButtonNames)}${badge(tip.verification_status)}</li>`).join("")}</ol>
     <h2>How to enter</h2>
-    <ol class="stack">${enters.map((tip) => `<li class="card"><strong>${escapeHtml(tip.name)}</strong><p>${escapeHtml(tip.body)}</p>${renderInput(tip.input, state.prefs.showButtonNames)}</li>`).join("")}</ol>
+    <ol class="stack">${enters.map((tip) => `<li class="card"><strong>${escapeHtml(tip.name)}</strong><p>${escapeHtml(tip.body)}</p>${renderInput(tip.input, state.prefs.showButtonNames)}${badge(tip.verification_status)}</li>`).join("")}</ol>
     ${filters(params, ["q", "type", "v"])}
     <div class="wide-only view-toggle"><fieldset class="seg"><legend>View</legend><a class="btn ${view === "cards" ? "" : "secondary"}" href="${hashWith(state, { view: "" })}">Cards</a><a class="btn ${view === "table" ? "" : "secondary"}" href="${hashWith(state, { view: "table" })}">Table</a></fieldset></div>
     ${resultLine(shown, hidden)}
@@ -591,9 +591,9 @@ function renderSources(state) {
     for (const source of record.sources || []) {
       if (!source.source_url) continue;
       const domain = domainOf(source.source_url);
-      if (!byDomain.has(domain)) byDomain.set(domain, { domain, name: source.source_name, rows: [], dates: [], hidden: false });
+      if (!byDomain.has(domain)) byDomain.set(domain, { domain, name: source.source_name, rows: [], dates: [] });
       const bucket = byDomain.get(domain);
-      if (gated) { bucket.hidden = true; continue; }
+      if (gated) continue;
       bucket.rows.push({ record, source });
       if (source.source_name.length > bucket.name.length) bucket.name = source.source_name;
       bucket.dates.push(source.checked_date);
