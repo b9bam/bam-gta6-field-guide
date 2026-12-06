@@ -35,10 +35,7 @@
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Up, Right, Down, Left, Up, Left, Down, Right",
-     "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
-     "evidence_checked_date": "2026-12-06"
+     "published_date": "2026-11-27"
     },
     {
      "source_name": "PC Gamer",
@@ -50,13 +47,16 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "$250,000 Instantly gives you $250,000 Make $250,000 from fenced goods",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null,
    "note": "GamesRadar says finish the story. Polygon says make $250,000 from fenced goods. PC Gamer lists no requirement."
   },
@@ -92,11 +92,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Up, Left, Right, Up, Up, Left, Right, Up, Left, Right",
+     "evidence": "Drunk Instantly makes you and your partner drunk. To unlock: Spend $2,500 on alcohol.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -105,18 +111,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -152,27 +152,15 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Left, Down, Right, Down, Up, Down, Up",
+     "evidence": "Raise Heat Level Raises your level of heat across the map. To unlock: Lose a 3-star GTA 6 Wanted Level 25 times.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "PC Gamer",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -204,11 +192,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Left, Down, Right, Down, Up, Right, Up",
+     "evidence": "Raise Wanted Level Raises your Wanted Level across the map. To unlock: Lose a 3-star Wanted Level 50 times.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -222,7 +216,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -261,27 +255,15 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Up, Down, Up, Down, Up, Down, Up, Right",
+     "evidence": "Unlimited Focus Focus never runs out. To unlock: Complete the story.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "PC Gamer",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null,
    "note": "GamesRadar gives the unlock as complete the story. PC Gamer lists the code and no requirement."
   },
@@ -403,11 +385,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Left, Up, Up, Up, Up, Up, Down, Down",
+     "evidence": "Body Armor Adds body armor to your loadout. To unlock: Complete 100 GTA 6 workouts.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -421,7 +409,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -540,11 +528,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Up, Down, Left",
+     "evidence": "Max Ammo Fills all ammo to maximum. To unlock: Win 25 Bronze medals or higher at shooting ranges.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -553,18 +547,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null,
    "note": "GamesRadar and Polygon say 25 bronze medals. PC Gamer says 20."
   },
@@ -600,11 +588,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Down, Down, Down",
+     "evidence": "Infinite Ammo Ammo never runs out. To unlock: Win 25 Silver medals or higher at shooting ranges.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -618,7 +612,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -653,11 +647,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Down, Down, Up",
+     "evidence": "No Reload Ammo never runs out with no need to reload. To unlock: Win 25 Gold medals at shooting ranges.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -671,7 +671,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -705,11 +705,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Right, Up, Left, Up, Right, Up, Left, Up, Left",
+     "evidence": "All Explosive Weapons Adds all explosive weapons to your loadout with full ammo. To unlock: Throw 100 grenades.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -723,7 +729,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -801,11 +807,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Left, Left, Right, Down, Down, Up, Left",
+     "evidence": "Exploding Bottles All bottles explode when damaged. To unlock: Throw 100 molotovs.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -819,7 +831,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -854,11 +866,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Right, Down, Left, Down, Up, Right, Down, Left",
+     "evidence": "Explosive Shotgun Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. To unlock: Hit 100 enemies with explosive damage.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -872,7 +890,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -910,21 +928,15 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Right, Up, Left, Up, Right, Up, Left, Up, Up",
+     "evidence": "Hauners H-AT Adds a Hauners H-AT to your loadout. To unlock: Blow up 100 vehicles.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "PC Gamer",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -962,27 +974,15 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Left, Left, Right, Down, Down, Up, Down",
+     "evidence": "Attack Force Bullets and melee attacks launch targets on impact. To unlock: Complete the story.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "PC Gamer",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null,
    "note": "GamesRadar gives the unlock as complete the story. PC Gamer lists the code and no requirement."
   },
@@ -1021,27 +1021,15 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Left, Left, Right, Down, Down, Up, Right",
+     "evidence": "Exploding Balls Sports balls explode on impact. To unlock: Hit 20 enemies with explosive damage.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "PC Gamer",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -1075,11 +1063,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Up, Left, Left, Right, Down, Left, Up, Down",
+     "evidence": "Vehicle Force Vehicle collisions launch targets. To unlock: Kill 25 enemies (or civilians) with a vehicle.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1093,7 +1087,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -1207,11 +1201,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Right, Up, Down, Right, Up, Right",
+     "evidence": "Cycle Weather Adjusts the weather conditions. To unlock: Reveal the entire map.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1220,18 +1220,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -1432,11 +1426,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Left, Up, Right, Down, Left, Left, Up, Left",
+     "evidence": "Maibatsu Boomazoom Spawns a Maibatsu Boomazoom at your current location. To unlock: Complete 5 shopping challenges.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1450,7 +1450,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -1651,11 +1651,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Left, Up, Right, Down, Left, Right, Right, Up",
+     "evidence": "MTL Pumper Spawns an MTL Pumper. To unlock: Discover the MTL Pumper in the Progress menu.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1664,18 +1670,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -1792,11 +1792,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Left, Up, Right, Down, Left, Right, Right, Down",
+     "evidence": "HVY Bulldozer Spawns an HVY Bulldozer. To unlock: Discover the HVY Bulldozer in the Progress menu.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1805,18 +1811,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -2275,11 +2275,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Up, Down",
+     "evidence": "Pinhole Applies a pinhole camera filter. To unlock: Clear 25 gang operations with your partner.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2293,7 +2299,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -2416,11 +2422,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Right",
+     "evidence": "Cataclysm Fills the world with murky smoke. To unlock: Discover Martha's Vamos in the Progress menu.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2429,18 +2441,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -2475,11 +2481,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Down",
+     "evidence": "Videotape Applies a videotape-style filter. To unlock: Complete 50 activities with your partner.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2493,7 +2505,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -2528,11 +2540,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Left",
+     "evidence": "Dark Mirror Flips the world upside down and turns it black. To unlock: Make $500,000 selling vehicles.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2546,7 +2564,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -2625,11 +2643,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Down, Right",
+     "evidence": "Dollhouse Applies a vivid filter with a narrow aspect ratio. To unlock: Spend 8 hours with your partner.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2638,18 +2662,12 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {
@@ -2816,11 +2834,17 @@
    ],
    "sources": [
     {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Left, Right",
+     "evidence": "Faded Glory Applies a color CRT TV filter. To unlock: Rob 50 stores with your partner.",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2834,7 +2858,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "xbox_input_tested": null
   },
   {

@@ -8,6 +8,7 @@ import {
 import { renderPage, pageTitle } from "./ui/pages.js";
 import { activeChapter, chapterChosen, laterChapterCount, isGated, progressFigures, countsShareQuery } from "./gating.js";
 import { icon } from "./ui/icons.js";
+import { announce as announceTo } from "./announce.js";
 
 let lastAnnounce = "";
 
@@ -28,13 +29,7 @@ let searchTimer = 0;
 let pending = null;
 
 function announce(message, alert) {
-  const status = document.getElementById("status-live");
-  const alertEl = document.getElementById("alert-live");
-  if (status) status.textContent = "";
-  if (alertEl) alertEl.textContent = "";
-  const el = alert ? alertEl : status;
-  if (!el) return;
-  window.setTimeout(() => { el.textContent = message; }, 30);
+  announceTo(document, message, alert);
 }
 
 function showToast(message, extra) {

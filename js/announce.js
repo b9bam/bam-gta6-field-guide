@@ -1,0 +1,12 @@
+let announceTimer = 0;
+
+export function announce(doc, message, alert, timers = { set: setTimeout, clear: clearTimeout }) {
+  const status = doc.getElementById("status-live");
+  const alertEl = doc.getElementById("alert-live");
+  timers.clear(announceTimer);
+  if (status) status.textContent = "";
+  if (alertEl) alertEl.textContent = "";
+  const el = alert ? alertEl : status;
+  if (!el) return;
+  announceTimer = timers.set(() => { el.textContent = message; }, 30);
+}

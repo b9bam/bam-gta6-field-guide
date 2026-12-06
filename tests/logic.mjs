@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { normalize, setDone, setChapter, mergeProgress } from "../schema/progress-store.js";
 import { selectEarlyWins } from "../js/early.js";
 import { renderPage } from "../js/ui/pages.js";
+import { announce } from "../js/announce.js";
 
 const v1 = {
   version: 1,
@@ -129,5 +130,31 @@ const feed = renderPage({ ...state, data: promoted, route: { path: "/leads", par
 assert.match(feed, /CONFIRMED/);
 assert.match(feed, /Also in Cars/);
 assert.match(feed, new RegExp(promoted.leads[0].id));
+
+const regions = {
+  "status-live": { textContent: "Previous progress restored." },
+  "alert-live": { textContent: "" }
+};
+const liveDoc = { getElementById: (id) => regions[id] };
+const pending = [];
+const timers = {
+  set(fn) {
+    const id = pending.length + 1;
+    pending.push({ id, fn });
+    return id;
+  },
+  clear(id) {
+    const index = pending.findIndex((item) => item.id === id);
+    if (index >= 0) pending.splice(index, 1);
+  }
+};
+announce(liveDoc, "Previous progress restored.", false, timers);
+announce(liveDoc, "Progress was not saved.", true, timers);
+assert.equal(regions["status-live"].textContent, "");
+assert.equal(regions["alert-live"].textContent, "");
+assert.equal(pending.length, 1);
+pending[0].fn();
+assert.equal(regions["status-live"].textContent, "");
+assert.equal(regions["alert-live"].textContent, "Progress was not saved.");
 
 console.log("logic tests passed");

@@ -57,11 +57,21 @@ def rules(rec, errors, warns, today):
         if not quoted:
             errors.append(f"{i}: verified needs a verbatim evidence sentence from the confirming page")
         else:
+            primary = domain(src[0]['source_url']) if src and src[0].get('source_url') else ''
             for s in quoted:
                 if not str(s.get('evidence_url') or '').startswith('https://'):
                     errors.append(f"{i}: verified evidence needs evidence_url")
                 if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(s.get('evidence_checked_date') or '')):
                     errors.append(f"{i}: verified evidence needs evidence_checked_date")
+                if domain(s.get('evidence_url') or '') == primary:
+                    errors.append(f"{i}: evidence page is the same domain as the primary source")
+            if i.startswith('cheat:'):
+                blob = ' '.join(s.get('evidence') or '' for s in quoted)
+                name = rec.get('name') or ''
+                if name.lower() not in blob.lower():
+                    errors.append(f"{i}: verified cheat evidence must contain the cheat name")
+                if blob.strip().lower().startswith('to activate'):
+                    errors.append(f"{i}: verified cheat evidence must state the claim, not only the button line")
     if st == 'single_source' and (len(src) != 1 and named != 1):
         errors.append(f"{i}: single_source needs exactly one source domain")
     if st == 'source_missing':
