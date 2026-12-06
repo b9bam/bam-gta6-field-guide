@@ -42,7 +42,8 @@ input[type="search"], input[type="text"], input[type="email"], select {
   padding: 8px 12px;
   background: var(--panel);
 }
-.choice.is-selected { border: 2px solid var(--gold); background: var(--panel-2); font-weight: 700; }
+.choice.is-selected,
+.choice:has(input:checked) { border: 2px solid var(--gold); background: var(--panel-2); font-weight: 700; }
 .choice input { width: 20px; height: 20px; }
 .stack { display: flex; flex-direction: column; gap: 12px; }
 .grid-2 { display: grid; grid-template-columns: 1fr; gap: 12px; }
@@ -291,10 +292,11 @@ caption { text-align: left; font-weight: 700; margin-bottom: 8px; }
 figcaption { margin-top: 8px; }
 .error-text { color: var(--orange); }
 .wide-only { display: none; }
+.cheat-table-wrap { display: none; }
 @media (min-width: 900px) {
   .wide-only { display: block; }
   .cheat-layout[data-view="table"] .card-list { display: none; }
-  .cheat-layout[data-view="table"] .wide-only { display: block; }
+  .cheat-layout[data-view="table"] .cheat-table-wrap { display: block; }
 }
 @media (max-width: 899px) {
   .cheat-layout .wide-only { display: none !important; }

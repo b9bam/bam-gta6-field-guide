@@ -173,7 +173,19 @@ main {
   .only-mobile { display: none; }
 }
 @media (max-width: 899px) {
-  :root { --header-h: 128px; }
+  :root { --header-h: 72px; }
+  .sunset-band { height: 8px; }
+  .header-main {
+    flex-wrap: nowrap;
+    height: 64px;
+    padding: 0 8px;
+    gap: 6px;
+  }
+  .brand { min-height: 0; gap: 6px; flex: 0 1 auto; min-width: 0; }
+  .brand img { height: 32px; }
+  .brand-name { font-size: 0.95rem; white-space: nowrap; }
+  .chapter-chip { padding: 4px 8px; white-space: nowrap; font-size: 0.95rem; }
+  .header-tools { flex-wrap: nowrap; gap: 6px; }
   html, body { height: 100%; }
   body {
     display: flex;

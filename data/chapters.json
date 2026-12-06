@@ -17,27 +17,47 @@
   {
    "number": 2,
    "label": "Chapter 2",
-   "next_ids": []
+   "next_ids": [
+    "quest:check-out-mckittrick-farm",
+    "activity:moses-cars",
+    "house:starlet-motel"
+   ]
   },
   {
    "number": 3,
    "label": "Chapter 3",
-   "next_ids": []
+   "next_ids": [
+    "story:welcome-to-vice-city",
+    "quest:mall-rats",
+    "car:queen-bee-paragon"
+   ]
   },
   {
    "number": 4,
    "label": "Chapter 4",
-   "next_ids": []
+   "next_ids": [
+    "story:ocean-beach",
+    "quest:last-mile-passing-the-torch",
+    "story:lawyer-up"
+   ]
   },
   {
    "number": 5,
    "label": "Chapter 5",
-   "next_ids": []
+   "next_ids": [
+    "story:bird-in-the-hand",
+    "story:taking-liberties",
+    "story:the-end-of-the-road"
+   ]
   },
   {
    "number": 6,
    "label": "Story complete",
-   "next_ids": []
+   "next_ids": [
+    "tip:after-keep-playing",
+    "tip:after-collect",
+    "tip:after-cheat-goals"
+   ]
   }
  ]
 }

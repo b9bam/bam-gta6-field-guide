@@ -181,12 +181,12 @@ async function chooseChapter(value) {
 }
 
 function fillChapterDialog() {
-  const current = chapterChosen(state.doc) ? state.doc.chapter.value : 0;
+  const current = chapterChosen(state.doc) ? state.doc.chapter.value : 1;
   const labels = ["Chapter 1", "Chapter 2", "Chapter 3", "Chapter 4", "Chapter 5", "Story complete"];
   document.getElementById("chapter-options").innerHTML = labels.map((label, index) => {
     const value = index + 1;
     const checked = value === current;
-    return `<label class="choice${checked ? " is-selected" : ""}"><input type="radio" name="dialog-chapter" value="${value}"${checked ? " checked" : ""}><span>${checked ? "Selected " : ""}${label}</span></label>`;
+    return `<label class="choice${checked ? " is-selected" : ""}"><input type="radio" name="dialog-chapter" value="${value}"${checked ? " checked" : ""}><span>${label}</span></label>`;
   }).join("");
 }
 
@@ -540,6 +540,10 @@ async function toggleDone(input) {
 }
 
 async function onMainClick(event) {
+  const chapterInput = event.target.closest("input[name='home-chapter']") || event.target.closest("label")?.querySelector("input[name='home-chapter']");
+  if (chapterInput && !chapterChosen(state.doc) && Number(chapterInput.value) === activeChapter(state.doc)) {
+    chooseChapter(Number(chapterInput.value));
+  }
   const button = event.target.closest("[data-action]");
   if (!button) return;
   const action = button.dataset.action;

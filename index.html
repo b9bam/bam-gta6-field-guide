@@ -45,8 +45,9 @@
       </a>
       <button type="button" class="chapter-chip" id="chapter-chip" aria-haspopup="dialog">Chapter</button>
       <form class="header-search" id="site-search" role="search">
-        <label for="search-input">Search <span class="hint">Press slash</span></label>
-        <input id="search-input" type="search" name="q" autocomplete="off">
+        <label for="search-input">Search</label>
+        <input id="search-input" type="search" name="q" autocomplete="off" aria-describedby="search-hint">
+        <p id="search-hint" class="hint">Press /</p>
       </form>
       <div class="header-tools">
         <button type="button" class="icon-btn only-mobile" id="search-open" aria-label="Search">
@@ -76,7 +77,7 @@
   <dialog id="chapter-dialog" aria-labelledby="chapter-title">
     <h2 id="chapter-title">Where are you in the story?</h2>
     <div id="chapter-options" role="radiogroup" aria-labelledby="chapter-title"></div>
-    <label class="choice" for="spoiler-pref"><input id="spoiler-pref" type="checkbox"> Show later chapters (spoilers)</label>
+    <label class="choice spoiler-choice" for="spoiler-pref"><input id="spoiler-pref" type="checkbox"> <span>Show later chapters (spoilers)</span></label>
     <div class="row-actions">
       <button type="button" class="btn" id="chapter-done">Done</button>
     </div>

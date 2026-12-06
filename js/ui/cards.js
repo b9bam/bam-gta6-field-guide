@@ -39,10 +39,11 @@ export function moreSources(record) {
   return `<button type="button" class="btn quiet more-sources" data-action="more-sources" data-id="${escapeHtml(record.id)}" aria-expanded="false" aria-label="Show ${extra.length} more sources for ${name}">+${extra.length} more</button><div class="more-list" hidden></div>`;
 }
 
-export function progressBar(done, total, label) {
-  const value = total ? Math.round((done / total) * 100) : 0;
-  const text = `${done} of ${total}`;
-  return `<div class="progress-block"><div class="progress-top"><span>${escapeHtml(label)}</span><span>${escapeHtml(text)}</span></div><div class="track" role="progressbar" aria-label="${escapeHtml(label)}" aria-valuenow="${value}" aria-valuemin="0" aria-valuemax="100" aria-valuetext="${escapeHtml(text)}, ${value} percent"><span class="fill" style="width:${value}%"></span></div></div>`;
+export function progressBar(done, total, label, options = {}) {
+  const pct = total ? Math.round((done / total) * 100) : 0;
+  const valueText = `${done} of ${total} done, ${pct} percent`;
+  const visible = options.hideLabel ? "" : `<p class="progress-label">${escapeHtml(label)}</p>`;
+  return `<div class="progress-block">${visible}<div class="track" role="progressbar" aria-label="${escapeHtml(label)}" aria-valuenow="${done}" aria-valuemin="0" aria-valuemax="${total}" aria-valuetext="${escapeHtml(valueText)}"><span class="fill" style="width:${pct}%"></span></div></div>`;
 }
 
 export function gateCard(record, options = {}) {

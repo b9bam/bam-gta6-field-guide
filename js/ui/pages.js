@@ -44,8 +44,8 @@ function radio(name, value, label, current) {
   return `<label class="choice${checked ? " is-selected" : ""}"><input type="radio" name="${name}" value="${escapeHtml(value)}"${checked ? " checked" : ""}>${checked ? icon("check") : ""}<span>${escapeHtml(label)}</span></label>`;
 }
 
-function filters(params, fields) {
-  const parts = ['<form class="filters" data-filters>'];
+function filterFields(params, fields) {
+  const parts = [];
   if (fields.includes("q")) {
     parts.push(`<div class="field"><label for="filter-q">Search</label><input id="filter-q" type="search" name="q" value="${escapeHtml(params.get("q") || "")}"></div>`);
   }
@@ -70,8 +70,16 @@ function filters(params, fields) {
     parts.push(`<label class="choice${on ? " is-selected" : ""}"><input type="checkbox" name="hide" value="1"${on ? " checked" : ""}> Hide done</label>`);
   }
   parts.push(`<a class="btn secondary" href="#${escapeHtml(locationPath(params))}">Clear filters</a>`);
-  parts.push("</form>");
   return parts.join("");
+}
+
+function filtersOpen() {
+  return typeof window !== "undefined" && window.matchMedia("(min-width: 900px)").matches;
+}
+
+function filters(params, fields) {
+  const open = filtersOpen() ? " open" : "";
+  return `<details class="filter-drawer"${open}><summary>Filters</summary><form class="filters" data-filters>${filterFields(params, fields)}</form></details>`;
 }
 
 function locationPath(params) {
@@ -206,11 +214,20 @@ function taskTiles(state) {
   return `<h2 class="visually-hidden">Tasks</h2><div class="tiles">${tiles.map(([href, label, metaText]) => `<a class="tile" href="${href}"><span class="tile-title">${label}</span><span class="tile-meta">${escapeHtml(metaText)}</span></a>`).join("")}</div>`;
 }
 
-function frontProgress(state, heading) {
+function frontProgress(state) {
   const overall = counts(state);
   const chapter = chapterCounts(state);
-  const line = `${overall.done} of ${overall.total} done, ${percent(overall.done, overall.total)} percent`;
-  return `<section class="card progress-front"><h2>${escapeHtml(heading)}</h2>${progressBar(overall.done, overall.total, line)}${chapterChosen(state.doc) ? progressBar(chapter.done, chapter.total, `This chapter: ${chapter.done} of ${chapter.total}`) : ""}</section>`;
+  const sentence = `Your progress: ${overall.done} of ${overall.total} done, ${percent(overall.done, overall.total)} percent`;
+  const chapterLine = `This chapter: ${chapter.done} of ${chapter.total}`;
+  return `<section class="card progress-front"><h2>${escapeHtml(sentence)}</h2>${progressBar(overall.done, overall.total, sentence, { hideLabel: true })}<p class="chapter-line">${escapeHtml(chapterLine)}</p>${progressBar(chapter.done, chapter.total, chapterLine, { hideLabel: true })}</section>`;
+}
+
+function supportLine(record) {
+  const raw = String(record.body || record.how || "").trim();
+  if (!raw) return "";
+  const sentence = raw.split(/(?<=\.)\s/)[0];
+  const line = sentence.length > 110 ? `${sentence.slice(0, 107).trim()}...` : sentence;
+  return `<p class="win-line">${escapeHtml(line)}</p>`;
 }
 
 function earlyWinCards(state) {
@@ -218,10 +235,9 @@ function earlyWinCards(state) {
   if (!picks.length) return "";
   const labels = { money: "Money", cars: "Cars", cheats: "Cheats" };
   const cardsHtml = picks.map(({ slot, record }) => {
-    const line = record.body || record.how || record.name;
-    return `<article class="card early-card"><p class="win-chip">${labels[slot]}</p><h3><a href="#/item/${escapeHtml(record.id)}">${escapeHtml(line)}</a></h3>${badge(record.verification_status)}${sourceLine(record)}<p><a href="#/item/${escapeHtml(record.id)}">Open the full card</a></p></article>`;
+    return `<article class="card early-card"><p class="win-chip">${labels[slot]}</p><h3><a href="#/item/${escapeHtml(record.id)}">${escapeHtml(record.name)}</a></h3>${supportLine(record)}${badge(record.verification_status)}${sourceLine(record)}<p><a href="#/item/${escapeHtml(record.id)}">Open the full card</a></p></article>`;
   }).join("");
-  return `<section><h2>Best early wins</h2><p>Safe for Chapter ${activeChapter(state.doc)}. Money, a car, and how cheats work.</p><div class="wins">${cardsHtml}</div></section>`;
+  return `<section class="early-wins"><h2>Best early wins</h2><p>Safe for Chapter ${activeChapter(state.doc)}. Money, a car, and how cheats work.</p><div class="wins">${cardsHtml}</div></section>`;
 }
 
 function laterTeaser() {
@@ -237,8 +253,8 @@ function renderHome(state) {
   const all = state.data.items.length + state.data.cheats.length + state.data.tips.length + state.data.leads.length;
   const freshness = `<p class="freshness">Last refresh ${escapeHtml(meta.last_refresh || "")}. ${verified} verified and ${all - verified} unverified. <a href="#/sources">Sources</a></p>`;
   if (mode === "first") {
-    return `<section class="hero"><img src="assets/bam-logo.svg" alt="BAM" width="64" height="64"><h1 id="page-title" tabindex="-1">Your <span class="gold">Xbox</span> field guide to Leonida</h1><p>Starts at Chapter 1. Later story stays hidden until you pick a chapter.</p><p>Unofficial fan guide. Xbox only.</p></section>
-      ${frontProgress(state, "Your progress")}
+    return `<section class="hero"><img src="assets/bam-logo.svg" alt="BAM" width="40" height="40"><h1 id="page-title" tabindex="-1">Your <span class="gold">Xbox</span> field guide to Leonida</h1><p>Starts at Chapter 1. Later story stays hidden until you pick a chapter. Unofficial fan guide. Xbox only.</p></section>
+      ${frontProgress(state)}
       ${chapterPicker(1)}
       ${earlyWinCards(state)}
       ${laterTeaser()}
@@ -248,7 +264,7 @@ function renderHome(state) {
   }
   if (mode === "progress") {
     return `<h1 id="page-title" tabindex="-1">Your progress so far</h1>
-      ${frontProgress(state, "Your progress")}
+      ${frontProgress(state)}
       ${chapterPicker(1)}
       ${earlyWinCards(state)}
       ${laterTeaser()}
@@ -262,7 +278,7 @@ function renderHome(state) {
   const title = n === 6 ? "Story complete: your next moves" : `Chapter ${n}: your next moves`;
   return `<h1 id="page-title" tabindex="-1">${escapeHtml(title)}</h1>
     <p class="home-lead">Showing what is open now. ${later ? "Later chapters stay hidden." : "Nothing later is hidden."}</p>
-    ${frontProgress(state, "Your progress")}
+    ${frontProgress(state)}
     <section><h2>Next up</h2>${next.length ? `<ul class="group-list">${next.map((item) => `<li class="check-row">${renderMini(item, state)}</li>`).join("")}</ul><p><a href="#/checklist?scope=chapter">See all</a></p>` : `<p>No next steps are listed for this chapter yet. <a href="#/checklist">Open the checklist</a>.</p>`}</section>
     ${earlyWinCards(state)}
     ${later ? `<section class="card"><p>${later} later ${later === 1 ? "chapter" : "chapters"} hidden.</p><button type="button" class="btn" data-action="spoilers-on">Reveal spoilers</button></section>` : ""}
@@ -275,9 +291,9 @@ function chapterPicker(visualDefault) {
   const labels = [[1, "Chapter 1"], [2, "Chapter 2"], [3, "Chapter 3"], [4, "Chapter 4"], [5, "Chapter 5"], [6, "Story complete"]];
   const buttons = labels.map(([value, label]) => {
     const selected = value === visualDefault;
-    return `<label class="choice${selected ? " is-selected" : ""}"><input type="radio" name="home-chapter" value="${value}"><span>${label}</span>${selected ? `<span class="visually-hidden">, selected</span>` : ""}</label>`;
+    return `<label class="choice${selected ? " is-selected" : ""}"><input type="radio" name="home-chapter" value="${value}"${selected ? " checked" : ""}><span>${label}</span></label>`;
   }).join("");
-  return `<section class="card"><h2>Where are you in the story?</h2><p>One tap. You can change this any time.</p><fieldset class="chapter-pick">${buttons}</fieldset></section>`;
+  return `<section class="card picker-card"><h2>Where are you in the story?</h2><p class="picker-note">One tap. You can change this any time.</p><fieldset class="chapter-fieldset"><legend class="visually-hidden">Chapter</legend><div class="chapter-pick">${buttons}</div></fieldset></section>`;
 }
 
 function renderMini(item, state) {
@@ -337,7 +353,7 @@ function renderCheats(state) {
     ${resultLine(shown, hidden)}
     <div class="cheat-layout" data-view="${view}">
       <div class="card-list stack">${cardsHtml || `<p class="empty">No cheats match these filters. <a href="#/cheats">Clear filters</a></p>`}</div>
-      <div class="wide-only cheat-table-wrap"><table class="cheat-table"><caption>Cheats</caption><thead><tr><th scope="col">Input</th><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Unlock</th><th scope="col">Verification</th><th scope="col">Source</th></tr></thead><tbody>${tableRows}</tbody></table></div>
+      ${view !== "table" ? "" : (tableRows ? `<div class="cheat-table-wrap"><table class="cheat-table"><caption>Cheats</caption><thead><tr><th scope="col">Input</th><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Unlock</th><th scope="col">Verification</th><th scope="col">Source</th></tr></thead><tbody>${tableRows}</tbody></table></div>` : `<p class="empty">No cheats are open to list yet.</p>`)}
     </div>
     ${notes.length ? `<details><summary>Where the outlets disagree</summary><ul>${notes.map((cheat) => `<li><a href="#/item/${escapeHtml(cheat.id)}">${escapeHtml(cheat.name)}</a>: ${escapeHtml(cheat.note)}</li>`).join("")}</ul></details>` : ""}`;
 }
@@ -454,7 +470,7 @@ function renderLeads(state) {
     ${guideNav("/leads")}
     <p class="page-intro">A rolling feed, newest first. Tips from the web. Unconfirmed until a second source is opened.</p>
     <form class="filters" data-filters>
-      <fieldset class="seg"><legend>Status</legend>${radio("feed", "", "All", feed)}${radio("feed", "confirmed", "Confirmed", feed)}${radio("feed", "unconfirmed", "Unconfirmed", feed)}</fieldset>
+      <fieldset class="seg feed-status"><legend>Status</legend>${radio("feed", "", "All", feed)}${radio("feed", "confirmed", "Confirmed", feed)}${radio("feed", "unconfirmed", "Unconfirmed", feed)}</fieldset>
     </form>
     <p id="result-count">${summary}. Showing ${rows.length}.</p>
     <h2>Newest first</h2>
@@ -473,11 +489,12 @@ function renderGuides() {
 
 function renderMap(state) {
   const params = withDoc(state);
-  const regions = [...new Set(state.data.items.map((item) => item.region).filter(Boolean))].sort();
-  const categories = [...new Set(state.data.items.map((item) => item.category))].sort();
+  const inReach = state.data.items.filter((item) => (item.grid || item.region) && !isGated(item, state.doc, state.prefs, state.reveals));
+  const regions = [...new Set(inReach.map((item) => item.region).filter(Boolean))].sort();
+  const categories = [...new Set(inReach.map((item) => item.category).filter(Boolean))].sort();
   const view = params.get("view") === "map" ? "map" : "list";
-  const rows = state.data.items.filter((item) => item.grid || item.region);
-  const { open, gates, hidden } = splitVisibility(rows, state, "/map");
+  const open = inReach.filter((item) => passesQuery(item, params));
+  const hidden = state.data.items.filter((item) => (item.grid || item.region) && isGated(item, state.doc, state.prefs, state.reveals) && passesQuery(item, params)).length;
   const groups = new Map();
   for (const item of open) {
     const key = item.region || "No region";
@@ -487,14 +504,14 @@ function renderMap(state) {
   const regionField = `<div class="field"><label for="map-region">Region</label><select id="map-region" name="region"><option value="">All regions</option>${regions.map((region) => `<option value="${escapeHtml(region)}"${params.get("region") === region ? " selected" : ""}>${escapeHtml(region)}</option>`).join("")}</select></div>`;
   const categoryField = `<div class="field"><label for="map-category">Category</label><select id="map-category" name="category"><option value="">All categories</option>${categories.map((category) => `<option value="${escapeHtml(category)}"${params.get("category") === category ? " selected" : ""}>${escapeHtml(category)}</option>`).join("")}</select></div>`;
   const list = [...groups.entries()].map(([region, items]) => `<section><h2>${escapeHtml(region)}</h2><ul class="group-list">${items.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: false })).join("")}</ul></section>`).join("");
+  const drawer = filtersOpen() ? " open" : "";
   return `<h1 id="page-title" tabindex="-1">Maps and pins</h1>
     <p class="page-intro">List first. The grid is a schematic of sourced places, not a street map.</p>
     ${chapterPrompt(state)}
-    <form class="filters" data-filters>${regionField}${categoryField}${filters(params, ["q", "v"]).replace("<form class=\"filters\" data-filters>", "").replace("</form>", "")}</form>
-    <div class="row-actions"><a class="btn ${view === "list" ? "" : "secondary"}" href="${hashWith({ ...state, route: { ...state.route, path: "/map" } }, { view: "" })}">List</a><a class="btn ${view === "map" ? "" : "secondary"}" href="${hashWith({ ...state, route: { ...state.route, path: "/map" } }, { view: "map" })}">Map</a></div>
-    ${resultLine(open.length + gates.length, hidden)}
+    <div class="row-actions view-switch"><a class="btn ${view === "list" ? "" : "secondary"}" href="${hashWith({ ...state, route: { ...state.route, path: "/map" } }, { view: "" })}">List</a><a class="btn ${view === "map" ? "" : "secondary"}" href="${hashWith({ ...state, route: { ...state.route, path: "/map" } }, { view: "map" })}">Map</a></div>
+    <details class="filter-drawer"${drawer}><summary>Filters</summary><form class="filters" data-filters>${regionField}${categoryField}${filterFields(params, ["q", "v"])}</form></details>
+    ${resultLine(open.length, hidden)}
     <div id="map-list">${list || `<p class="empty">No places match. <a href="#/map">Clear filters</a></p>`}</div>
-    ${gates.length ? `<h2>Hidden until you reveal them</h2><div class="stack">${gates.map((item) => gateCard(item, { groupLabel: item.category || "Place" })).join("")}</div>` : ""}
     <div class="map-panel" ${view === "map" ? "" : "hidden"}>
       <a href="#map-list">Skip map</a>
       ${renderGrid(state, open)}
@@ -504,7 +521,7 @@ function renderMap(state) {
 
 function renderGrid(state, open) {
   const byCell = new Map();
-  for (const item of state.data.items.filter((row) => row.grid)) {
+  for (const item of open.filter((row) => row.grid)) {
     if (!byCell.has(item.grid)) byCell.set(item.grid, []);
     byCell.get(item.grid).push(item);
   }
@@ -525,8 +542,8 @@ function renderCellDetail(state, open) {
   const cell = state.route.params.get("cell");
   if (!cell) return `<p>Choose a marked cell. Arrow keys move between cells. Enter opens the list.</p>`;
   const items = open.filter((item) => item.grid === cell);
-  const gated = state.data.items.filter((item) => item.grid === cell && isGated(item, state.doc, state.prefs, state.reveals));
-  return `<h2>Cell ${escapeHtml(cell)}</h2><div class="stack">${items.map((item) => card(item, ctxFor(state, item))).join("")}${gated.map((item) => gateCard(item, { groupLabel: item.category || "Place" })).join("")}</div>`;
+  if (!items.length) return `<p>Nothing in this cell is open for your chapter.</p>`;
+  return `<h2>Cell ${escapeHtml(cell)}</h2><div class="stack">${items.map((item) => card(item, ctxFor(state, item))).join("")}</div>`;
 }
 
 function renderChecklist(state) {
@@ -549,10 +566,12 @@ function renderChecklist(state) {
       + gates.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: true })).join("");
     return `<details class="group"><summary><h2>${escapeHtml(category)}, ${done} of ${items.length}</h2></summary><ul class="group-list">${rows}</ul></details>`;
   }).join("");
-  const unsorted = state.data.items.filter((item) => chapterOf(item) == null);
+  const unsorted = state.data.items.filter((item) => chapterOf(item) == null && passesQuery(item, withDoc(state)));
+  shown += unsorted.length;
+  const chapter = chapterCounts(state);
   return `<h1 id="page-title" tabindex="-1">Checklist</h1>
-    ${progressBar(overall.done, overall.total, `Overall ${overall.done} of ${overall.total}`)}
-    ${progressBar(chapterCounts(state).done, chapterCounts(state).total, `This chapter`)}
+    ${progressBar(overall.done, overall.total, `Overall: ${overall.done} of ${overall.total} done, ${percent(overall.done, overall.total)} percent`)}
+    ${progressBar(chapter.done, chapter.total, `This chapter: ${chapter.done} of ${chapter.total}`)}
     <div class="row-actions">
       <button type="button" class="btn secondary" data-action="export">Export progress</button>
       <button type="button" class="btn secondary" data-action="import">Import progress</button>
@@ -561,7 +580,7 @@ function renderChecklist(state) {
     ${filters(params, ["q", "status", "scope", "v", "hide"])}
     ${resultLine(shown, hidden)}
     ${groups}
-    <details class="group"><summary><h2>Not yet sorted, ${unsorted.length}</h2></summary><ul class="group-list">${unsorted.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: false })).join("")}</ul></details>
+    ${unsorted.length ? `<details class="group"><summary><h2>Not yet sorted, ${unsorted.length}</h2></summary><ul class="group-list">${unsorted.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: false })).join("")}</ul></details>` : ""}
     ${progressShare(state, false)}`;
 }
 
@@ -716,14 +735,14 @@ function renderProgress(state) {
 
 function renderAdopt() {
   const steps = [
-    ["Make a GitHub account", "Go to github.com and sign up. Skip this if you already have one.", "assets/adopt/step-1-signup.png", "The GitHub sign up page with the email field highlighted"],
-    ["Fork the repo", "Open b9bam/bam-gta6-field-guide. Select Fork, then Create fork. A free account needs the repo to stay public for Pages.", "assets/adopt/step-2-fork.png", "The Fork button at the top right of the repository page"],
-    ["Turn on GitHub Pages", "In your fork, open Settings, then Pages. Under Build and deployment, set Source to Deploy from a branch. Choose branch main and folder root, then Save.", "assets/adopt/step-3-pages.png", "The Pages settings with Deploy from a branch, branch main and folder root selected"],
+    ["Make a GitHub account", "Go to github.com and sign up. Skip this if you already have one.", "assets/adopt/step-1-signup.png", "The GitHub sign up page with the email field highlighted", "This picture is still a placeholder. The public sign up page blocked the capture from this environment."],
+    ["Fork the repo", "Open b9bam/bam-gta6-field-guide. Select Fork, then Create fork. A free account needs the repo to stay public for Pages.", "assets/adopt/step-2-fork.png", "Public repository page for bam-gta6-field-guide. The Fork button is at the top right, next to Star."],
+    ["Turn on GitHub Pages", "In your fork, open Settings, then Pages. Under Build and deployment, set Source to Deploy from a branch. Choose branch main and folder root, then Save.", "assets/adopt/step-3-pages.png", "GitHub docs page, Publishing from a branch. GitHub's own picture points at the Settings tab.", "This picture is the public GitHub docs page. The signed-in Settings then Pages screen was not captured."],
     ["Open your site", "Wait 1 to 2 minutes. Your address is https://YOUR-NAME.github.io/REPO-NAME/. If it does not publish, make a small edit and commit it to main.", "assets/adopt/step-4-url-diagram.svg", "Diagram: your fork leads to GitHub Pages leads to your site address"],
-    ["Make it yours", "Edit js/config.js (title, pagesUrl, storageKey, accounts), the head meta tags, the logo, favicon, and og-image, and the README.", "assets/adopt/step-5-config.png", "The config.js file open in the GitHub editor with the title line highlighted"],
+    ["Make it yours", "Edit js/config.js (title, pagesUrl, storageKey, accounts), the head meta tags, the logo, favicon, and og-image, and the README.", "assets/adopt/step-5-config.png", "js/config.js open on GitHub. The highlighted block includes the title line."],
     ["Keep your progress separate", "A fork at your-name.github.io is a different site from the original, so progress is already separate. Two forks under the same username share one site address, so change storageKey in js/config.js to a unique value. Leave accounts off unless you add your own backend.", "assets/adopt/step-6-keys-diagram.svg", "Diagram: two sites, each with its own storage key"]
   ];
-  const articles = steps.map((step, index) => `<article><h2>${index + 1}. ${step[0]}</h2><p>${step[1]}</p><figure class="figure-card"><img src="${step[2]}" alt="${escapeHtml(step[3])}" width="640" height="360"><figcaption>${step[1]}</figcaption></figure></article>`).join("");
+  const articles = steps.map((step, index) => `<article><h2>${index + 1}. ${step[0]}</h2><p>${step[1]}</p><figure class="figure-card"><img src="${step[2]}" alt="${escapeHtml(step[3])}" width="640" height="360"><figcaption>${step[1]}</figcaption>${step[4] ? `<p>${escapeHtml(step[4])}</p>` : ""}</figure></article>`).join("");
   return `<h1 id="page-title" tabindex="-1">Adopt this for yourself</h1>
     <p class="page-intro">Make your own copy of this guide on GitHub. About 10 minutes. No code is required to publish it.</p>
     <div class="adopt-steps">${articles}</div>

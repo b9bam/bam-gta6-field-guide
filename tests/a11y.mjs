@@ -63,6 +63,8 @@ for (const [name, path] of routes) {
 }
 
 await page.goto(base + "/#/cheats", { waitUntil: "networkidle" });
+const filterSummary = page.locator("details.filter-drawer summary");
+if (await filterSummary.count()) await filterSummary.click();
 await page.locator("input[name='v'][value='verified']").check();
 await page.waitForTimeout(100);
 const filterMessage = await page.locator("#status-live").innerText();

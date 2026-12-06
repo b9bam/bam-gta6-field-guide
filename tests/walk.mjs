@@ -37,6 +37,9 @@ async function axe(page, name) {
 for (const width of [390, 1280]) {
   const page = await context.newPage();
   await page.setViewportSize({ width, height: 900 });
+  await page.goto(base + "/#/", { waitUntil: "networkidle" });
+  await page.evaluate(() => localStorage.clear());
+  await page.reload({ waitUntil: "networkidle" });
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   for (const [name, path] of routes) {
