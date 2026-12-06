@@ -1,0 +1,721 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://b9bam.github.io/bam-gta6-field-guide/schema/gta6-data.schema.json",
+  "title": "BAM GTA 6 Field Guide data, schema_version 2 (v2 addenda: early_win, leads feed)",
+  "description": "Use $defs/ItemsFile, CheatsFile, TipsFile, LeadsFile, ChaptersFile and Progress as validation roots. Cross-field rules live in validate_data.py (SPEC section 12). Version addenda, December 6, 2026: optional early_win on common records; leads use status (confirmed or unconfirmed), added_date, confirmed_date, and optional promoted_section. validation root names are unchanged. Use this file (gta6-data.schema_v2.json) for v2 work. The v1 schema file is unchanged.",
+  "$defs": {
+    "ChapterNumber": {
+      "description": "Story chapter in which the content first becomes available. 1 to 5 are chapters. 6 means after the story is complete. null means not yet sorted (see SPEC section 8).",
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "VerificationStatus": {
+      "enum": [
+        "verified",
+        "single_source",
+        "rumor",
+        "source_missing"
+      ],
+      "description": "verified: 2 or more independent named sources. single_source: exactly 1 source domain. rumor: social post, video only, or unopened preview. source_missing: no usable source (placeholder source entry)."
+    },
+    "Source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_name",
+        "source_url",
+        "checked_date"
+      ],
+      "properties": {
+        "source_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Outlet or author name only. No dates, no counts, no 'and'."
+        },
+        "source_url": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Canonical https URL of the page opened. null only when verification_status is source_missing, or during migration with needs_backfill true."
+        },
+        "checked_date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Date (America/Chicago) a person or the routine last opened this URL and confirmed it still supports the item."
+        },
+        "published_date": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Optional date shown on the source page."
+        },
+        "source_type": {
+          "enum": [
+            "outlet",
+            "wiki",
+            "community",
+            "social",
+            "video",
+            "in_game",
+            "other"
+          ],
+          "default": "outlet"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "needs_backfill": {
+          "type": "boolean",
+          "default": false,
+          "description": "Migration only. Release gate: must be 0 rows before launch."
+        }
+      }
+    },
+    "Sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "description": "At least 1 entry. Several sources per item allowed. First entry is the primary source shown on the card."
+    },
+    "InputToken": {
+      "enum": [
+        "A",
+        "B",
+        "X",
+        "Y",
+        "LB",
+        "RB",
+        "LT",
+        "RT",
+        "LS",
+        "RS",
+        "LS_CLICK",
+        "RS_CLICK",
+        "DPAD_UP",
+        "DPAD_DOWN",
+        "DPAD_LEFT",
+        "DPAD_RIGHT",
+        "VIEW",
+        "MENU"
+      ]
+    },
+    "InputStep": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "buttons"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "press",
+            "hold",
+            "click"
+          ],
+          "description": "press: tap in order. hold: keep held while the next step happens. click: press the stick in."
+        },
+        "buttons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/InputToken"
+          }
+        }
+      }
+    },
+    "Input": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/InputStep"
+      },
+      "description": "Xbox only. Read in order. Rendered as glyphs plus visually hidden text."
+    },
+    "Id": {
+      "type": "string",
+      "pattern": "^[a-z]+:[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stable, immutable, never reused. Format kind:slug."
+    },
+    "Common": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "unlock_chapter",
+        "sources",
+        "verification_status",
+        "added",
+        "updated"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/Id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "unlock_chapter": {
+          "$ref": "#/$defs/ChapterNumber"
+        },
+        "sources": {
+          "$ref": "#/$defs/Sources"
+        },
+        "verification_status": {
+          "$ref": "#/$defs/VerificationStatus"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "uniqueItems": true
+        },
+        "added": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "retired": {
+          "type": "boolean",
+          "default": false,
+          "description": "Rows are never deleted. Retire to hide. The id stays reserved and progress for it is kept."
+        },
+        "early_win": {
+          "type": "boolean",
+          "default": false,
+          "description": "Optional. When true, the row is a candidate for the Home quick-start (Best early wins). The weekly routine may omit it. Missing is treated as false."
+        }
+      }
+    },
+    "Item": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/Common"
+        },
+        {
+          "type": "object",
+          "required": [
+            "category"
+          ],
+          "properties": {
+            "id": {
+              "pattern": "^(story|quest|npc|collectible|car|house|activity):"
+            },
+            "category": {
+              "enum": [
+                "Main story",
+                "Quests",
+                "NPC and events",
+                "Collectibles and items",
+                "Rare cars",
+                "Houses and interiors",
+                "Activities"
+              ]
+            },
+            "region": {
+              "oneOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Map region. null when not on the map. No longer holds Chapter N."
+            },
+            "grid": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-M][1-9]$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Schematic map cell. null means list only."
+            },
+            "how": {
+              "type": "string",
+              "maxLength": 400
+            },
+            "unlock": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "input": {
+              "$ref": "#/$defs/Input"
+            }
+          }
+        }
+      ]
+    },
+    "Cheat": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/Common"
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "input"
+          ],
+          "properties": {
+            "id": {
+              "pattern": "^cheat:"
+            },
+            "type": {
+              "enum": [
+                "Player",
+                "Combat",
+                "Vehicle",
+                "Environment",
+                "Screen filter"
+              ]
+            },
+            "unlock": {
+              "type": "string"
+            },
+            "input": {
+              "$ref": "#/$defs/Input"
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "xbox_input_tested": {
+              "oneOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "true only when a person typed it on an Xbox. Shown as text in details."
+            }
+          }
+        }
+      ]
+    },
+    "Tip": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/Common"
+        },
+        {
+          "type": "object",
+          "required": [
+            "section",
+            "body"
+          ],
+          "properties": {
+            "id": {
+              "pattern": "^tip:"
+            },
+            "section": {
+              "enum": [
+                "money",
+                "cars",
+                "police",
+                "beginner",
+                "after-story",
+                "safety",
+                "cheats-howto"
+              ]
+            },
+            "body": {
+              "type": "string",
+              "maxLength": 320,
+              "description": "One idea. Longer text goes in details."
+            },
+            "details": {
+              "type": "string",
+              "maxLength": 900
+            },
+            "kind": {
+              "enum": [
+                "tip",
+                "callout",
+                "step",
+                "table-row"
+              ],
+              "default": "tip"
+            },
+            "input": {
+              "$ref": "#/$defs/Input"
+            },
+            "focus_chapter": {
+              "$ref": "#/$defs/ChapterNumber",
+              "description": "Chapter where this tip matters most. Used for Home ranking."
+            }
+          }
+        }
+      ]
+    },
+    "Lead": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/Common"
+        },
+        {
+          "type": "object",
+          "required": [
+            "status",
+            "added_date",
+            "sources"
+          ],
+          "properties": {
+            "id": {
+              "pattern": "^lead:"
+            },
+            "status": {
+              "enum": [
+                "confirmed",
+                "unconfirmed"
+              ],
+              "description": "Feed badge wording. confirmed = two or more linked sources (maps to verification_status verified). unconfirmed = one linked source (maps to the UNVERIFIED family). The lead badge always reads Confirmed or Unconfirmed, never VERIFIED or UNVERIFIED."
+            },
+            "added_date": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "Date the lead was added to the feed (America/Chicago). Used to sort newest first. May match Common.added; both should be kept in sync."
+            },
+            "confirmed_date": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Date a second independent source was opened and the status flipped to confirmed. Required (as a date) when status is confirmed. Must be null when status is unconfirmed."
+            },
+            "promoted_section": {
+              "oneOf": [
+                {
+                  "enum": [
+                    "money",
+                    "cars",
+                    "police",
+                    "beginner",
+                    "after-story",
+                    "safety",
+                    "cheats-howto",
+                    "Quests",
+                    "NPC and events",
+                    "Collectibles and items",
+                    "Rare cars",
+                    "Houses and interiors",
+                    "Activities"
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "When set, this lead also appears in that main section. The same stable id (lead:slug) is used in both places, and each view links to the other. Null means feed only."
+            },
+            "posted": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "Optional original post date, if different from added_date."
+            },
+            "detail": {
+              "type": "string",
+              "maxLength": 320
+            }
+          }
+        }
+      ]
+    },
+    "ItemsFile": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "updated",
+        "items"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 2
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Item"
+          }
+        },
+        "regionLabels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "grid"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "grid": {
+                "type": "string",
+                "pattern": "^[A-M][1-9]$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "CheatsFile": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "updated",
+        "cheats"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 2
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "cheats": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Cheat"
+          }
+        }
+      }
+    },
+    "TipsFile": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "updated",
+        "tips"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 2
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Tip"
+          }
+        }
+      }
+    },
+    "LeadsFile": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "updated",
+        "leads"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 2
+        },
+        "updated": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "leads": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Lead"
+          }
+        }
+      }
+    },
+    "ChaptersFile": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "default_chapter",
+        "cheats_unlock_chapter",
+        "chapters"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 2
+        },
+        "default_chapter": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "cheats_unlock_chapter": {
+          "const": 6
+        },
+        "chapters": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "number",
+              "label",
+              "next_ids"
+            ],
+            "properties": {
+              "number": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6
+              },
+              "label": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string",
+                "maxLength": 160
+              },
+              "next_ids": {
+                "type": "array",
+                "maxItems": 5,
+                "items": {
+                  "$ref": "#/$defs/Id"
+                },
+                "description": "Ordered Next up steps. Ids must exist in items or tips."
+              }
+            }
+          }
+        }
+      }
+    },
+    "Progress": {
+      "type": "object",
+      "required": [
+        "version",
+        "site",
+        "updated",
+        "entries"
+      ],
+      "properties": {
+        "version": {
+          "const": 2
+        },
+        "site": {
+          "const": "bam-gta6-field-guide"
+        },
+        "updated": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "entries": {
+          "type": "object",
+          "description": "Keyed by stable item id. Unknown ids are kept, never dropped.",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "done",
+              "t"
+            ],
+            "properties": {
+              "done": {
+                "type": "boolean"
+              },
+              "t": {
+                "type": "string",
+                "format": "date-time"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "doneIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Mirror of entries where done is true. Written for older readers (v1 compatible). Never read when entries exists."
+        },
+        "chapter": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": [
+                "value",
+                "t"
+              ],
+              "properties": {
+                "value": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 6
+                },
+                "t": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        },
+        "owner": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "description": "Opaque account id this copy last synced with, or null for device only."
+        }
+      }
+    }
+  }
+}

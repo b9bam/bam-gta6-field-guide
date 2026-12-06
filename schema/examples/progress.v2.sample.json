@@ -1,0 +1,23 @@
+{
+ "version": 2,
+ "site": "bam-gta6-field-guide",
+ "updated": "2026-12-06T10:15:00.000Z",
+ "entries": {
+  "quest:get-shirleys-rum": {
+   "done": true,
+   "t": "2026-12-06T10:15:00.000Z"
+  },
+  "car:truffade-thrax": {
+   "done": false,
+   "t": "2026-12-05T21:00:00.000Z"
+  }
+ },
+ "doneIds": [
+  "quest:get-shirleys-rum"
+ ],
+ "chapter": {
+  "value": 2,
+  "t": "2026-12-06T09:00:00.000Z"
+ },
+ "owner": null
+}

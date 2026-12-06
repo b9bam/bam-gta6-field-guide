@@ -1,0 +1,1814 @@
+{
+ "schema_version": 2,
+ "updated": "2026-12-06",
+ "tips": [
+  {
+   "id": "tip:cheats-save-first",
+   "name": "Save first",
+   "section": "cheats-howto",
+   "kind": "callout",
+   "body": "Any cheat turns off saving and achievements for the rest of that session. Quit and reload to get both back.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:cheats-unlock-finish-story",
+   "name": "Finish every main mission",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "Cheats do nothing until the story is complete, even if you already know the code. PC Gamer counts 91 story missions.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "PC Gamer",
+     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-30"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "early_win": true
+  },
+  {
+   "id": "tip:cheats-unlock-open-menu",
+   "name": "Open the Cheats menu",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "Open the pause menu, press RB to reach the Progress tab, then open Cheats. The menu is not there before the story ends.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "press",
+     "buttons": [
+      "RB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:cheats-unlock-challenge",
+   "name": "Clear each cheat challenge",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "A pop-up tells you when a cheat unlocks, and the menu swaps the requirement for the code. Progress from before the ending counts.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:cheats-enter-phone",
+   "name": "Open the phone",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "In free roam, press D-pad Up to take out your phone.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "press",
+     "buttons": [
+      "DPAD_UP"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:cheats-enter-hold",
+   "name": "Hold LB and RB",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "On the phone home screen, hold LB and RB together. Then enter the D-pad sequence while still holding both.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "hold",
+     "buttons": [
+      "LB",
+      "RB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:cheats-enter-sequence",
+   "name": "Enter the sequence",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "Enter the D-pad sequence while holding LB and RB. Read the arrows from left to right. Your Cheats menu is the final word on each code.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:money-bank-it",
+   "name": "Bank it, or lose it",
+   "section": "money",
+   "kind": "callout",
+   "body": "Dying or getting busted costs the cash in your pocket. Stash it under the bedroom floor, then use an ATM once BuckMe is open.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-check-the-mailbox",
+   "name": "Check the mailbox outside Jason's house",
+   "section": "money",
+   "kind": "tip",
+   "body": "Mission pay and money from Donnie and Brian often lands in the mailbox. Check it every time you leave the house.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1,
+   "early_win": true
+  },
+  {
+   "id": "tip:money-kenton-dives",
+   "name": "Kenton treasure dives",
+   "section": "money",
+   "kind": "tip",
+   "body": "After Island Dreams, purple chest icons mark wrecks. The first pays about $1,400 in cash and nobody shoots at you.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    },
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-side-activities/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-24"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-shirleys-rum",
+   "name": "Cash at the rum store",
+   "section": "money",
+   "kind": "tip",
+   "body": "At the liquor store, go around the left wall into the backyard, deal with the guards, and talk to the parrot. About $1,300 is in a wall vent by the generator.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    },
+    {
+     "source_name": "Game8",
+     "source_url": "https://game8.co/games/GTA-6/archives/639814",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-24"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-random-events",
+   "name": "Random events pay well",
+   "section": "money",
+   "kind": "tip",
+   "body": "A smuggler plane crashes near the long bridge toward Hamlet, and exploding boats drop packages worth about $1,500 to $2,000.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-brian-lockup",
+   "name": "Sell to Brian, then check the mailbox",
+   "section": "money",
+   "kind": "tip",
+   "body": "Sell drugs, jewelry and marked bills at Brian's lockup. He pays later at the house. The keypad code 7700 is from one source.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-focus-loot",
+   "name": "Use Focus to spot cash",
+   "section": "money",
+   "kind": "tip",
+   "body": "Outside fights, click both sticks. Focus lights up loose cash and loot. It does not drain outside combat.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    },
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-04"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1,
+   "input": [
+    {
+     "mode": "click",
+     "buttons": [
+      "LS_CLICK",
+      "RS_CLICK"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:money-skip-mugging",
+   "name": "Skip mugging",
+   "section": "money",
+   "kind": "tip",
+   "body": "Mugging pays about $100 to $200. In a store, ignore customers, go to the register, then look for a safe.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-family-savings",
+   "name": "Move cash before Tourist Trap",
+   "section": "money",
+   "kind": "tip",
+   "body": "Before Tourist Trap, move money into BuckMe Family Savings. Cash, the floor stash and the main balance do not carry into Chapter 2.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:money-moses",
+   "name": "Moses buys untracked cars",
+   "section": "money",
+   "kind": "tip",
+   "body": "In Chapter 2, Moses in Port Gellhorn buys untracked cars for about $1,000 to $2,000. Scan first. He refuses tracked cars and cars stolen nearby.",
+   "unlock_chapter": 2,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    },
+    {
+     "source_name": "Game8",
+     "source_url": "https://game8.co/games/GTA-6/archives/638560",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 2
+  },
+  {
+   "id": "tip:money-jewelry",
+   "name": "Back door jewelry stores",
+   "section": "money",
+   "kind": "tip",
+   "body": "In Chapter 3, back door jewelry stores pay about $20,000. Polygon names Victoria Lee Jeweler in Capri and Blanc and Giroux in the Decor District.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:money-pay-n-spray",
+   "name": "Pay 'n' Spray cash",
+   "section": "money",
+   "kind": "tip",
+   "body": "In Chapter 3, steal a valuable untracked car next to a Pay 'n' Spray and drive it in. Ocean Beach paid about $7,000 in one test, with a short cooldown.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:money-banks",
+   "name": "Bank robberies",
+   "section": "money",
+   "kind": "tip",
+   "body": "At the end of Chapter 3, bank robberies pay about $15,000. Aim at a guard as you walk in, bring your partner, and leave when you hear sirens.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:cars-thrax",
+   "name": "Fastest car: Truffade Thrax",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Andrew Node's Truffade Thrax is in the garage of his mansion, south Starfish Island. Follow the NoFlusher tags. About $70,000 to register.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-01"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:cars-emerus",
+   "name": "Honeycomb Progen Emerus",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Under a yellow tent at a car rental lot in Crosstown, Vice City. Needs the Key Cloner and has an Advanced Tracker. You may need to reload for it to spawn.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-01"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:cars-elegy",
+   "name": "Annis Drifter Elegy",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Best handling in the GameSpot set. Garage on the north side of Gellhorn International Raceway. A Slim Jim opens it.",
+   "unlock_chapter": 2,
+   "sources": [
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-01"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 2
+  },
+  {
+   "id": "tip:cars-alvino",
+   "name": "Principe Burnished Alvino",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Fastest bike in the GameSpot set. Garage of the house just right of Node's mansion on central Starfish Island. Two guards walk the grounds.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-01"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 1
+  },
+  {
+   "id": "tip:cars-vitello",
+   "name": "Dante's Pegassi Vitello",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Garage of Dante Fresh's mansion, west Starfish Island. Key Cloner, Advanced Tracker, and guards. About $43,750 to register.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-01"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:cars-vespucci",
+   "name": "Red supercar on Vespucci Island",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Middle of the three islands on the Rialto Causeway. In the driveway of a gated house, beside a black SUV.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:cars-casanova",
+   "name": "Gold SUV on Casanova Island",
+   "section": "cars",
+   "kind": "tip",
+   "body": "In the garage of the big house in the middle of Casanova Island. The front plate reads CASHTLKS.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:cars-crimson",
+   "name": "Gold supercar at Crimson Palms",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Beachfront tower north of the Vice Beach label. Take the curved ramp to the covered upper level.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:cars-fountain",
+   "name": "Mansion with a fountain",
+   "section": "cars",
+   "kind": "tip",
+   "body": "East side of the island above the word County on the Vice-Dale County label. The game offers Break In and Clone Key.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:cars-scan-first",
+   "name": "Scan the car first",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Scan with WAiNK before you take a car. It shows how to get in, the tracker, the value and the registration price.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "early_win": true
+  },
+  {
+   "id": "tip:cars-key-cloner",
+   "name": "Keyless cars need the Key Cloner",
+   "section": "cars",
+   "kind": "tip",
+   "body": "Keyless cars need the Key Cloner from Randy in Chapter 3, mission Clonin' Keys, Makin' Gs. Cloning does not remove the tracker.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3
+  },
+  {
+   "id": "tip:cars-advanced-tracker",
+   "name": "Plan around an advanced tracker",
+   "section": "cars",
+   "kind": "tip",
+   "body": "An advanced tracker lets police see you when you slow down or stop. Plan the route before you leave the property.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:cars-register",
+   "name": "Register it to keep it",
+   "section": "cars",
+   "kind": "tip",
+   "body": "No tracker: Moses in Port Gellhorn, from Chapter 2. A standard tracker: any Pay 'n' Spray, from early Chapter 3. You also need a free vehicle slot.",
+   "unlock_chapter": 2,
+   "sources": [
+    {
+     "source_name": "Games.gg",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "cars"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 2
+  },
+  {
+   "id": "tip:police-get-away",
+   "name": "Get away first",
+   "section": "police",
+   "kind": "step",
+   "body": "Use your fastest vehicle, leave the highway, then go off road. Swapping vehicles, diving, or ducking into a building also breaks the chase.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-watch-stars",
+   "name": "Watch the stars",
+   "section": "police",
+   "kind": "step",
+   "body": "Flashing stars mean they are losing you. Transparent stars mean a crime was reported but they do not know who did it, so leave before they arrive.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-clear-icons",
+   "name": "Clear every heat icon",
+   "section": "police",
+   "kind": "step",
+   "body": "Icons under the stars show what the cops know. Fixing one removes that icon at once. The fixes are in the table on this page.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    },
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-red-zone",
+   "name": "Leave the red zone",
+   "section": "police",
+   "kind": "step",
+   "body": "No wanted level applies outside the red zone on the map, and the status fades with time. Do not shoot cops or hit civilians while you leave.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-face",
+   "name": "Face",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Put on a cap and sunglasses or get a haircut. Keep a spare pair on you.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-clothes",
+   "name": "Clothes",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Change outfits. Any clothing store changing room works. You do not have to buy anything.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-vehicle",
+   "name": "Vehicle",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Swap cars, or respray at a Pay 'n' Spray after you lose the cops. The icon can also drop when you step out after an escape.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    },
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-weapon",
+   "name": "Weapon",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Holster your sidearm. Long guns must be dropped or put in the trunk.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-partner",
+   "name": "Partner",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Split Jason and Lucia up. If either one gets caught, you are busted.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-23"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-camera",
+   "name": "Camera",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Destroy the recorder at the scene, usually behind the counter. A cloud icon means the footage is backed up and cannot be wiped.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-duck",
+   "name": "Duck while driving",
+   "section": "police",
+   "kind": "tip",
+   "body": "Press B to duck while you drive.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "press",
+     "buttons": [
+      "B"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:police-shoot-back",
+   "name": "Shoot from a vehicle",
+   "section": "police",
+   "kind": "tip",
+   "body": "Hold LB and press RB to shoot back from a vehicle.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "hold",
+     "buttons": [
+      "LB"
+     ]
+    },
+    {
+     "mode": "press",
+     "buttons": [
+      "RB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:police-bike-kick",
+   "name": "Kick from a bike",
+   "section": "police",
+   "kind": "tip",
+   "body": "On a bike, press X to kick sideways.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "press",
+     "buttons": [
+      "X"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:police-uturn",
+   "name": "Sudden U-turn",
+   "section": "police",
+   "kind": "tip",
+   "body": "Hold A, the handbrake, and steer to make a sudden U-turn.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "input": [
+    {
+     "mode": "hold",
+     "buttons": [
+      "A"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:police-pull-driver",
+   "name": "Pull a driver out",
+   "section": "police",
+   "kind": "tip",
+   "body": "No car nearby? Block a driver's path and pull them out. It is faster than breaking into a parked car.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-scooter",
+   "name": "Call the impound car",
+   "section": "police",
+   "kind": "tip",
+   "body": "Left a car at the scene? Open the Scooter Bros app and have it delivered from the impound. It costs a bit extra.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-zombix",
+   "name": "Carry zombix",
+   "section": "police",
+   "kind": "tip",
+   "body": "Zombix is your health item. Buy it at grocery stores, or find it in hideouts and bathrooms. Open your loadout and press the prompt.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-focus-aim",
+   "name": "Focus in a fight",
+   "section": "police",
+   "kind": "tip",
+   "body": "Focus slows time in a shootout so you can hit weak spots. Outside combat it does not drain.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-limbs",
+   "name": "Aim for arms and legs",
+   "section": "police",
+   "kind": "tip",
+   "body": "Hit arms and legs to put people down without raising your wanted level.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-mask",
+   "name": "Wear a mask before the crime",
+   "section": "police",
+   "kind": "tip",
+   "body": "Put a mask on before a crime and take it off after. A mask put on after the crime looks suspicious.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-long-gun",
+   "name": "Keep long guns hidden",
+   "section": "police",
+   "kind": "tip",
+   "body": "Carrying a long gun in the open can get you arrested even with no stars. Keep two sidearms hidden on you.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:police-quiet",
+   "name": "Stay where nobody is watching",
+   "section": "police",
+   "kind": "tip",
+   "body": "Crimes with no witnesses, or only other criminals watching, raise no heat. Quiet shops and remote spots work best.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:after-keep-playing",
+   "name": "You keep playing after the ending",
+   "section": "after-story",
+   "kind": "tip",
+   "body": "The game puts you back just before the final mission, with Jason and Lucia both playable. Money, cars, weapons and properties carry over.",
+   "unlock_chapter": 6,
+   "sources": [
+    {
+     "source_name": "Dot Esports",
+     "source_url": "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-24"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "after-story"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 6
+  },
+  {
+   "id": "tip:after-replay-ending",
+   "name": "The ending stays on the map",
+   "section": "after-story",
+   "kind": "tip",
+   "body": "The final mission marker stays, so you can replay the ending. There is no menu to replay earlier missions and no New Game Plus.",
+   "unlock_chapter": 6,
+   "sources": [
+    {
+     "source_name": "Dot Esports",
+     "source_url": "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-24"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "after-story"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 6
+  },
+  {
+   "id": "tip:after-collect",
+   "name": "Use the free roam list",
+   "section": "after-story",
+   "kind": "tip",
+   "body": "Hunt collectibles, vehicle scans, stunt jumps and shooting range medals. Pool, mini golf, kayaking, scuba, parachuting and the gym are all still there.",
+   "unlock_chapter": 6,
+   "sources": [
+    {
+     "source_name": "Dot Esports",
+     "source_url": "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-24"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "after-story"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 6
+  },
+  {
+   "id": "tip:after-cheat-goals",
+   "name": "Cheat unlocks make a goal list",
+   "section": "after-story",
+   "kind": "tip",
+   "body": "The cheat list asks for things like 50 stunt jumps, 100 fish, 50 meditations and 20 watches. Treat that as a goal list, not an outlet's advice.",
+   "unlock_chapter": 6,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "after-story"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 6
+  },
+  {
+   "id": "tip:after-scoop",
+   "name": "Open yellow Scoop containers",
+   "section": "after-story",
+   "kind": "tip",
+   "body": "Meet the Heders in Chapter 3 gives you the Cut-Off Tool. Press Y at the doors, then hold RT and keep the gauge in the pink band.",
+   "unlock_chapter": 3,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "after-story"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06",
+   "focus_chapter": 3,
+   "input": [
+    {
+     "mode": "press",
+     "buttons": [
+      "Y"
+     ]
+    },
+    {
+     "mode": "hold",
+     "buttons": [
+      "RT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tip:after-random",
+   "name": "Stop for street events",
+   "section": "after-story",
+   "kind": "tip",
+   "body": "Random events are not on the map. Stop when you see one. They can lead to odd side activities.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "after-story"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-cash",
+   "name": "Do not carry cash",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "You lose the cash you are carrying if you die. Bank it or stash it.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-tourist-trap",
+   "name": "Do not enter Tourist Trap with a full stash",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Only Family Savings carries into Chapter 2. The stash and the main BuckMe balance do not.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-saves",
+   "name": "Keep a manual save each chapter",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "You cannot replay missions from a menu. There are 15 manual slots. Keep a save at the start of each chapter.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Dot Esports",
+     "source_url": "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-24"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-sirens",
+   "name": "Leave when you hear sirens",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Getting greedy in a robbery is how you get caught. When you hear sirens, stop looting and leave.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-outfit",
+   "name": "Change outfits between robberies",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Police remember the clothes you wore last time. Do not rob a store in the same outfit.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-register-not-mug",
+   "name": "Hit the register, not pedestrians",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Mugging civilians pays poorly. The register and the safe are the point of a store robbery.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-zombix",
+   "name": "Restock zombix before a fight",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Running out of zombix before a fight is a common way to fail it. Buy a spare at a grocery store.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-helmet",
+   "name": "Wear a helmet on a bike",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Pick the helmet in your loadout once you are on the bike, or turn on auto equip helmet in the gameplay settings.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-save-before-cheat",
+   "name": "Save before any cheat",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Using a cheat turns saving off until you reload. Save first, or skip the cheat.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    },
+    {
+     "source_name": "PC Gamer",
+     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-30"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "beginner",
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:safety-no-login",
+   "name": "Never give out your console login",
+   "section": "safety",
+   "kind": "callout",
+   "body": "Every cheat is unlocked inside the game's own Cheats menu. Do not enter your Xbox login on a cheat site, and do not download a code generator.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "tip:begin-enter-buildings",
+   "name": "Spot a building you can enter",
+   "section": "beginner",
+   "kind": "tip",
+   "body": "Zoom the in-game map and look for a darker footprint. Entering is often trespassing. This map only lists places with a source.",
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-12-04"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "beginner"
+   ],
+   "added": "2026-12-06",
+   "updated": "2026-12-06"
+  }
+ ]
+}

@@ -4,397 +4,140 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Unofficial Xbox fan guide for GTA 6 in Leonida: cheats, money tips, cars, police help, region maps, and a completion tracker.">
-  <title></title>
+  <title>BAM's GTA 6 Leonida Field Guide: Xbox Edition</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/config.js"></script>
-  <script>document.title = (window.SITE_CONFIG && SITE_CONFIG.title) || "GTA 6 Field Guide";</script>
+  <link rel="canonical" href="https://b9bam.github.io/bam-gta6-field-guide/">
+  <meta name="theme-color" content="#1A1033">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BAM's GTA 6 Leonida Field Guide">
+  <meta property="og:title" content="BAM's GTA 6 Leonida Field Guide: Xbox Edition">
+  <meta property="og:description" content="Unofficial Xbox fan guide for GTA 6: cheats, money tips, cars, police help, map pins and a progress tracker. Every tip links to its source.">
+  <meta property="og:url" content="https://b9bam.github.io/bam-gta6-field-guide/">
+  <meta property="og:image" content="https://b9bam.github.io/bam-gta6-field-guide/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BAM's GTA 6 Leonida Field Guide, Xbox Edition: the BAM logo, a cheat card with Xbox button glyphs and a progress bar.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BAM's GTA 6 Leonida Field Guide: Xbox Edition">
+  <meta name="twitter:description" content="Unofficial Xbox fan guide for GTA 6: cheats, money tips, cars, police help, map pins and a progress tracker. Every tip links to its source.">
+  <meta name="twitter:image" content="https://b9bam.github.io/bam-gta6-field-guide/assets/og-image.png">
+  <meta name="twitter:image:alt" content="BAM's GTA 6 Leonida Field Guide, Xbox Edition: the BAM logo, a cheat card with Xbox button glyphs and a progress bar.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to main</a>
+  <a class="skip" href="#primary-nav">Skip to navigation</a>
+  <a class="skip" href="#search-input">Skip to search</a>
 
   <header class="site-header">
     <div class="sunset-band" aria-hidden="true"></div>
     <div class="header-main">
-      <div class="brand">
-        <img id="brand-logo" class="brand-logo" alt="" width="64" height="64" hidden>
-        <span id="brand-badge" class="brand-badge">BAM</span>
-        <div class="brand-text">
-          <h1 class="site-title" id="site-title"></h1>
-          <p class="site-meta">Last checked <span id="last-checked"></span> · <span class="xbox-pill">Xbox only</span></p>
-        </div>
+      <a class="brand" href="#/">
+        <img src="assets/bam-logo.svg" alt="BAM" width="40" height="40">
+        <span class="brand-name">Field guide</span>
+      </a>
+      <button type="button" class="chapter-chip" id="chapter-chip" aria-haspopup="dialog">Chapter</button>
+      <form class="header-search" id="site-search" role="search">
+        <label for="search-input">Search <span class="hint">Press slash</span></label>
+        <input id="search-input" type="search" name="q" autocomplete="off">
+      </form>
+      <div class="header-tools">
+        <button type="button" class="icon-btn only-mobile" id="search-open" aria-label="Search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="btn secondary only-desktop" id="share-open">Share</button>
+        <button type="button" class="icon-btn" id="menu-open" aria-label="Menu" aria-haspopup="dialog">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
       </div>
     </div>
-    <nav class="toc" aria-label="On this page">
-      <a href="#cheats">1. Cheats</a>
-      <a href="#money">2. Making money early</a>
-      <a href="#cars">3. Cars</a>
-      <a href="#combat">4. Combat and police</a>
-      <a href="#after-story">5. After the story, and beginner mistakes</a>
-      <a href="#safety">6. Safety note</a>
-      <a href="#leonida-map">7. Leonida map</a>
-      <a href="#completion-tracker">8. Completion tracker</a>
-      <a href="#seen-on-x">Seen on X, unconfirmed</a>
-    </nav>
   </header>
 
-  <main id="main">
-    <p id="app-loading" class="loading">Loading cheats, map pins, and the completion tracker.</p>
-    <p id="app-error" class="error" hidden></p>
-    <div id="app-ready" hidden>
-
-    <section id="cheats">
-      <h2>1. Cheats</h2>
-      <p class="caption">Sources: GamesRadar (updated Nov 27, 2026), PC Gamer (updated Nov 30, 2026), Polygon (updated Nov 21, 2026).</p>
-      <div class="callout">
-        <strong>Save first</strong>
-        Any cheat turns off saving and achievements for the rest of that session. Quit and reload to get both back.
-      </div>
-
-      <h3>Unlock the Cheats menu</h3>
-      <ol class="steps">
-        <li><strong>Finish every main mission.</strong> PC Gamer counts all 91 story missions. Cheats do nothing on a save that is not story complete, even if you know the code.</li>
-        <li><strong>Open the pause menu, press RB to the Progress tab, open Cheats.</strong> Polygon describes the same menu as Map, then Progression, scroll to the end.</li>
-        <li><strong>Clear each cheat's challenge.</strong> A pop-up tells you when one unlocks, and the menu swaps the requirement for the code. Progress you made before the ending counts (Polygon, PC Gamer).</li>
-      </ol>
-
-      <h3>Enter a cheat</h3>
-      <ol class="steps">
-        <li><strong>In free roam, press D-pad Up for your phone.</strong></li>
-        <li><strong>On the phone home screen, hold LB and RB together.</strong> Polygon assumed LB and RB on Xbox; GamesRadar lists LB and RB. UNVERIFIED on Xbox by me.</li>
-        <li><strong>Enter the D-pad sequence while holding both buttons.</strong> Arrows read left to right.</li>
-      </ol>
-
-      <h3>All 61 cheats</h3>
-      <p>Check column: how many outlets list the same D-pad code. GamesRadar lists all 61, PC Gamer and Polygon list some. Single source means only GamesRadar gives that code. I have not typed any of these in game.</p>
-      <div class="seg" id="cheat-types" role="group" aria-label="Cheat type"></div>
-      <div class="seg" id="cheat-checks" role="group" aria-label="Confirmation filter"></div>
-      <div class="toolbar">
-        <div class="field grow">
-          <label for="cheat-search">Search a cheat name</label>
-          <input id="cheat-search" type="search" placeholder="Search a cheat name">
-        </div>
-        <div class="field">
-          <label for="cheat-sort">Sort</label>
-          <select id="cheat-sort">
-            <option value="game">Menu order</option>
-            <option value="az">A to Z</option>
-            <option value="checked">Most confirmed first</option>
-          </select>
-        </div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Cheat</th><th>Type</th><th>D-pad</th><th>Unlock</th><th>Check</th></tr>
-          </thead>
-          <tbody id="cheats-body"></tbody>
-        </table>
-      </div>
-      <p id="cheats-count" class="muted"></p>
-
-      <h3>Where the outlets disagree</h3>
-      <ul>
-        <li>$250,000: GamesRadar says finish the story, Polygon says make $250,000 from fenced goods, PC Gamer lists no requirement.</li>
-        <li>Max Ammo: 25 Bronze medals at shooting ranges in GamesRadar and Polygon, 20 in PC Gamer.</li>
-        <li>Unlimited Focus and Attack Force: only GamesRadar gives the unlock (finish the story).</li>
-        <li>Your own Cheats menu is the final word on every requirement.</li>
-      </ul>
-      <ul class="links">
-        <li><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/">All GTA 6 cheats</a> · GamesRadar · Nov 27, 2026</li>
-        <li><a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/">All GTA 6 cheats and how to unlock them</a> · PC Gamer · Nov 30, 2026</li>
-        <li><a href="https://www.polygon.com/gta-6-cheat-codes-list-unlock/">All cheat codes in GTA 6</a> · Polygon · Nov 21, 2026</li>
-      </ul>
-    </section>
-
-    <section id="money">
-      <h2>2. Making money early</h2>
-      <p class="caption">Sources: Output Lag (updated Nov 22, 2026) and Polygon (Nov 19, 2026). Payouts are the outlets' figures and can change with patches.</p>
-      <div class="callout">
-        <strong>Bank it, or lose it</strong>
-        Dying or getting busted costs the cash in your pocket for good. Stash it under Jason's bedroom floor, then use any ATM once the Buck Me mission opens your account (Output Lag, Polygon).
-      </div>
-
-      <h3>Chapter 1</h3>
-      <ul>
-        <li>Check the mailbox outside Jason's house every time you leave. Mission pay and money from Donnie and Brian often lands there (Output Lag).</li>
-        <li>Kenton's treasure dives, after the Island Dreams mission: purple chest icons on the map, about $1,400 for the first wreck, no police (Output Lag). Polygon calls it slow, so do it when you want a calm session.</li>
-        <li>Get Shirley's Rum: go around the left wall of the liquor store into the backyard, clear the guards, talk to the parrot. About $1,300 is in the small white wall vent by the yellow generator. It can be missed, so do it early (Output Lag; two X videos show it too).</li>
-        <li>Random events pay well: a smuggler plane crashes near the long bridge toward Hamlet, and exploding boats at sea drop packages worth about $1,500 to $2,000 (Output Lag).</li>
-        <li>Sell drugs, jewelry and marked bills at Brian's lockup. He pays later at Jason's house, so check the mailbox. Keypad code 7700 is single source (Output Lag).</li>
-        <li>Use focus outside fights to light up loose cash and loot (Polygon). Xbox: click both sticks (Output Lag).</li>
-        <li>Skip mugging. It pays about $100 to $200 (Output Lag). In stores, ignore customers and go straight to the register, then look for a safe (Polygon).</li>
-        <li>Before you start Tourist Trap, move money into BuckMe Family Savings. Cash, the floor stash and the main BuckMe balance do not carry into Chapter 2 (Output Lag; other sites agree in search previews, not opened).</li>
-      </ul>
-
-      <h3>Chapter 2 and 3</h3>
-      <ul>
-        <li>Chapter 2: Moses in Port Gellhorn buys untracked cars for about $1,000 to $2,000. Scan the car first. He refuses tracked cars and cars stolen near his garage, with about a two minute cooldown (Output Lag).</li>
-        <li>Chapter 3, back door jewelry stores: about $20,000 each. Polygon names Victoria Lee Jeweler in Capri and Blanc and Giroux in the Decor District. Go in the back, find the safe code on a monitor or note, and skip the main shop floor.</li>
-        <li>Chapter 3, Pay 'N' Spray cash: steal a valuable untracked car next to one and drive it in. The Ocean Beach shop paid about $7,000 in Polygon's test, with a short cooldown between sales.</li>
-        <li>End of Chapter 3, bank robberies: about $15,000 each. Aim at a guard as you walk in, bring your partner, empty the registers, and leave when you hear sirens (Polygon).</li>
-      </ul>
-      <ul class="links">
-        <li><a href="https://outputlag.com/guides/gta-6-make-money-fast/">GTA 6 money guide: how to make money fast early on</a> · Output Lag · Nov 22, 2026</li>
-        <li><a href="https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/">The best ways to make money fast in GTA 6</a> · Polygon · Nov 19, 2026</li>
-      </ul>
-    </section>
-
-    <section id="cars">
-      <h2>3. Cars</h2>
-      <p class="caption">Sources: GameSpot (Dec 1, 2026) and Games.gg (updated Nov 23, 2026). Locations come from the outlets; I have not driven to them.</p>
-
-      <h3>Best standout cars</h3>
-      <div class="rows">
-        <article class="card"><div class="lead">Fastest car</div><h3>Andrew Node's Truffade Thrax</h3><p>Garage of Andrew Node's mansion, south Starfish Island. Follow the NoFlusher tags to open the garage. $70K to register.</p><p class="meta">GameSpot</p></article>
-        <article class="card"><div class="lead">2nd fastest</div><h3>Honeycomb Progen Emerus</h3><p>Under a yellow tent at a car rental lot in Crosstown, Vice City. Needs the Key Cloner and has an Advanced Tracker. You may have to reload your save for it to spawn.</p><p class="meta">GameSpot</p></article>
-        <article class="card"><div class="lead">Best handling</div><h3>Annis Drifter Elegy</h3><p>Garage on the north side of Gellhorn International Raceway, from Chapter 2. A Slim Jim opens it.</p><p class="meta">GameSpot</p></article>
-        <article class="card"><div class="lead">Fastest bike</div><h3>Principe Burnished Alvino</h3><p>Garage of the house just right of Node's mansion on central Starfish Island. Free, no security on the bike, but two guards walk the grounds.</p><p class="meta">GameSpot</p></article>
-        <article class="card"><div class="lead">Luxury pick</div><h3>Dante's Pegassi Vitello</h3><p>Garage of Dante Fresh's mansion, west Starfish Island. Key Cloner, Advanced Tracker, guards. $43,750 to register.</p><p class="meta">GameSpot</p></article>
-      </div>
-
-      <h3>Luxury spots</h3>
-      <div class="rows">
-        <article class="card"><div class="lead">Red supercar</div><h3>Gated house on Vespucci Island</h3><p>Middle of the three islands on the Rialto Causeway. In the driveway beside a black SUV.</p><p class="meta">Games.gg</p></article>
-        <article class="card"><div class="lead">Gold SUV</div><h3>Big house on Casanova Island</h3><p>In the garage, front plate reads CASHTLKS.</p><p class="meta">Games.gg</p></article>
-        <article class="card"><div class="lead">Gold supercar</div><h3>Crimson Palms Condominiums</h3><p>Beachfront tower north of the Vice Beach label. Take the curved ramp to the covered upper level.</p><p class="meta">Games.gg</p></article>
-        <article class="card"><div class="lead">Several supercars</div><h3>Mansion with a fountain</h3><p>East side of the island directly above the word County on the Vice-Dale County label. The game offers Break In and Clone Key.</p><p class="meta">Games.gg</p></article>
-      </div>
-
-      <h3>Taking and keeping one</h3>
-      <ul>
-        <li>Scan the car with WAiNK first. It shows how to get in, the tracker, its value and the registration price (Games.gg).</li>
-        <li>Keyless cars need the Key Cloner from Randy in Chapter 3, mission Clonin' Keys, Makin' Gs (Games.gg). Cloning does not remove the tracker.</li>
-        <li>An advanced tracker lets police see you when you slow down or stop, so plan your route (Games.gg).</li>
-        <li>Registering makes it yours. No tracker: Moses in Port Gellhorn, from Chapter 2. Standard tracker: any Pay 'n' Spray, from early Chapter 3. You also need a free vehicle slot (Games.gg).</li>
-      </ul>
-
-      <h3>Waning Sands pink house: Queen Bee Paragon and Cotton Candy Devanity</h3>
-      <p class="caption">The house and both cars are confirmed by guides that predate the clip. Details that appear only in the video stay labeled below.</p>
-      <div class="callout ok"><strong>Pink house confirmed, not just one video</strong></div>
-      <dl class="props">
-        <dt>Where</dt>
-        <dd>Southern Waning Sands, Leonard County, on the coast near the Flamingo Island label. Guides describe a large walled waterfront property with a pink house at the south end of the island. The clip's narrator calls it Barbie's pink house.</dd>
-        <dt>Rose gold coupe</dt>
-        <dd>Parked in the front driveway of the building directly next door to the pink house. In-game name: Ascot Queen Bee Paragon, a Blinged Up standout based on a 2018 Bentley Continental GT (Game8, Games.gg, GTABase, Radar Leonida). The clip names it a 2018 Bentley Continental GT, no in-game name popped up, and it cuts before he gets in. Game8: climb the front gate; you need the Key Cloner from Chapter 3 to start it.</dd>
-        <dt>Pink garage car</dt>
-        <dd>Hop the gate into the pink house garage for the Albany Cotton Candy Devanity, a Girlypop standout '59 Albany Devanity (Game8, last updated Dec 4, 2026).</dd>
-      </dl>
-
-      <h4>From the same video, not confirmed elsewhere</h4>
-      <ul>
-        <li>A white Lamborghini-style car sits beside the rose gold coupe in the driveway.</li>
-        <li>The on-screen panel for the Cotton Candy Devanity says Locked and Alarmed, sell $3,500, register $21,750, even though the narrator says there is no alarm.</li>
-        <li>Behind the pink car is a collectible card, Harold Toye Flamingos 47.</li>
-        <li>Shooting flamingo statues in the garage and the backyard drops contraband pickups.</li>
-        <li>On the beach behind the houses is a collectible card named Meghan.</li>
-      </ul>
-
-      <h4>Also in the clip, and confirmed: Donnie's Knife and hat</h4>
-      <p>Big Pine in Grassrivers. After Chapter 1, Donnie's Hat is in the pig pen and Donnie's Knife (a legendary Bushcraft Knife you keep) is on a table by a shed next to the pens. Game8 and Game Rant both place this at the Kingfisher hideout in northern Grassrivers, available during or after the Swamped mission. The clip's "North Mariana County" label is UNVERIFIED.</p>
-      <ul class="links">
-        <li><a href="https://x.com/Void_Forc/status/2129259085451178188">Void_Forc post with the location video</a> · X · Dec 5, 2026</li>
-        <li><a href="https://game8.co/games/GTA-6/archives/645799">How to get the Queen Bee Paragon</a> · Game8 · Dec 4, 2026</li>
-        <li><a href="https://game8.co/games/GTA-6/archives/642446">How to get the Cotton Candy Devanity</a> · Game8 · Dec 4, 2026</li>
-        <li><a href="https://games.gg/grand-theft-auto-vi/guides/where-to-find-ascot-queen-bee-paragon-gta-6/">Where to find the Ascot Queen Bee Paragon</a> · Games.gg</li>
-        <li><a href="https://gamerant.com/gta-6-where-find-donnie-hat-knife-legendary-variant-location-how-get/">Where to find Donnie's legendary knife and hat</a> · Game Rant · Nov 28, 2026</li>
-      </ul>
-      <ul class="links">
-        <li><a href="https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/">Best standout vehicles to find in GTA 6</a> · GameSpot · Dec 1, 2026</li>
-        <li><a href="https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/">GTA 6 luxury car locations and how to get them</a> · Games.gg · Nov 23, 2026</li>
-      </ul>
-    </section>
-
-    <section id="combat">
-      <h2>4. Combat and police</h2>
-      <p class="caption">Sources: Polygon (Nov 19, 2026) and GamesRadar (Nov 23, 2026).</p>
-
-      <h3>Lose the cops</h3>
-      <ol class="steps">
-        <li><strong>Get away first, worry about icons later.</strong> Use your fastest vehicle, cut off the highway, then go off-road. Swapping vehicles, diving underwater or ducking into a building also breaks the chase (Polygon).</li>
-        <li><strong>Watch the stars.</strong> Flashing stars mean they are losing you. Transparent stars mean a crime was reported but they do not know who did it, so just leave before they arrive (Polygon).</li>
-        <li><strong>Clear every heat icon.</strong> Icons sit under the stars and show what the cops know. Fixes are in the table below. Fixing one removes its icon at once (GamesRadar).</li>
-        <li><strong>Leave the red zone on the map.</strong> No wanted level applies outside it, and the status fades with time. Do not shoot cops or hit civilians while escaping, since that adds stars (Polygon).</li>
-      </ol>
-
-      <h3>Heat icons and the fix</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Icon</th><th>Fix</th></tr></thead>
-          <tbody>
-            <tr><td>Face</td><td>Put on a cap and sunglasses or get a haircut. Keep a spare pair on you (Polygon).</td></tr>
-            <tr><td>Clothes</td><td>Change outfits. Any clothing store changing room works, no purchase needed (Polygon).</td></tr>
-            <tr><td>Vehicle</td><td>Swap cars, or respray at a Pay 'N' Spray after you lose the cops (Polygon). The icon drops when you step out of the car after an escape (GamesRadar).</td></tr>
-            <tr><td>Weapon</td><td>Holster your sidearm. Long guns must be dropped or put in the trunk (Polygon).</td></tr>
-            <tr><td>Partner</td><td>Split Jason and Lucia up. If either one gets caught, you are busted (GamesRadar).</td></tr>
-            <tr><td>Camera</td><td>Destroy the recorder at the scene, usually behind the counter. A cloud icon means the footage is backed up and cannot be wiped (Polygon).</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>In a chase</h3>
-      <ul>
-        <li>Duck while driving: B. Shoot back from a vehicle: hold LB and press RB (Polygon).</li>
-        <li>On a bike, kick sideways: X. Sudden U-turn: hold the handbrake, A, while steering (Polygon).</li>
-        <li>No car? Block a driver's path and pull them out. It is faster than breaking into a parked one (Polygon).</li>
-        <li>Left your car at the scene? Open the Scooter Bros app to have it delivered from the impound for a few hundred dollars extra (Polygon).</li>
-      </ul>
-
-      <h3>Fights and staying quiet</h3>
-      <ul>
-        <li>Zombix is your health item. Buy it at grocery stores, or find it in hideouts and bathrooms. Open your loadout and press the prompt shown in the lower left (Polygon).</li>
-        <li>Focus slows time in a shootout so you can hit weak spots. Outside combat it does not drain (Polygon).</li>
-        <li>Hit arms and legs to put enemies down without raising your wanted level (Polygon).</li>
-        <li>Wear a mask before a crime and take it off after. A mask put on after the crime looks suspicious (Polygon).</li>
-        <li>Carrying a long gun in the open can get you arrested even with no stars. Keep two sidearms hidden on you (Polygon).</li>
-        <li>Crimes with no witnesses, or only other criminals watching, raise no heat. Quiet shops and remote spots work best (Polygon).</li>
-      </ul>
-      <ul class="links">
-        <li><a href="https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/">How to lower your wanted and heat level in GTA 6</a> · Polygon · Nov 19, 2026</li>
-        <li><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/">GTA 6 Wanted Levels and Heat system explained</a> · GamesRadar · Nov 23, 2026</li>
-        <li><a href="https://www.polygon.com/gta-6-grand-theft-auto-beginners-tips-tricks/">12 GTA 6 beginner's tips</a> · Polygon · Nov 19, 2026</li>
-      </ul>
-    </section>
-
-    <section id="after-story">
-      <h2>5. After the story, and beginner mistakes</h2>
-      <p class="caption">Sources: Dot Esports (Nov 24, 2026), GamesRadar (Nov 21 and Nov 27, 2026), Output Lag, Polygon.</p>
-
-      <h3>After the story</h3>
-      <ul>
-        <li>The game puts you back just before the final mission with Jason and Lucia both playable. Money, cars, weapons and properties carry over (Dot Esports). GamesRadar and GameSpot previews agree, not opened in full.</li>
-        <li>The final mission marker stays on the map, so you can replay the ending later. There is no menu to replay earlier missions and no New Game Plus (Dot Esports).</li>
-        <li>Hunt collectibles, vehicle scans, stunt jumps and shooting range medals. Try pool, mini golf, kayaking, scuba diving, parachuting and the gym (Dot Esports).</li>
-        <li>Use the cheat unlock list as a goal list. It asks for things like 50 stunt jumps, 100 fish, 50 meditations and 20 collectible watches (GamesRadar). That is my idea, not an outlet's.</li>
-        <li>Open the yellow Scoop containers for cars and weapon caches. Meet the Heders in Chapter 3 gives you the Cut-Off Tool. Press Y at the doors, then hold RT and keep the gauge in the pink band (GamesRadar).</li>
-        <li>Stop for random events you see on the street. They are not on the map and can lead to odd side activities (Polygon).</li>
-      </ul>
-
-      <h3>Beginner mistakes</h3>
-      <ul>
-        <li>Carrying cash around. You lose it for good if you die (Polygon).</li>
-        <li>Going into Tourist Trap with money in the stash or main BuckMe balance. Only Family Savings carries to Chapter 2 (Output Lag).</li>
-        <li>Playing without manual saves. You cannot replay missions from a menu, and there are 15 manual slots, so keep a save at the start of each chapter (Dot Esports).</li>
-        <li>Getting greedy in a robbery. When you hear sirens, stop looting and leave (Polygon).</li>
-        <li>Robbing a store in the same outfit as last time. Police remember your clothes (Output Lag).</li>
-        <li>Mugging civilians instead of hitting the register and safe (Polygon).</li>
-        <li>Running out of zombix before a fight (Polygon).</li>
-        <li>Riding without a helmet. Pick it in your loadout once on the bike, or turn on auto equip helmet in the gameplay settings (Polygon).</li>
-        <li>Using a cheat before saving. It turns saving off until you reload (Polygon, PC Gamer).</li>
-      </ul>
-      <ul class="links">
-        <li><a href="https://dotesports.com/gta/guides/gta-6-free-roam-after-story">Can you keep playing after finishing GTA 6's story?</a> · Dot Esports · Nov 24, 2026</li>
-        <li><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/">How to unlock the Cut-Off Tool in GTA 6</a> · GamesRadar · Nov 21, 2026</li>
-      </ul>
-    </section>
-
-    <section id="safety">
-      <h2>6. Safety note</h2>
-      <p class="caption">General advice, not tied to one outlet. The cheat facts come from GamesRadar and Polygon.</p>
-      <div class="callout">
-        <strong>Never give out your console login</strong>
-        Every cheat is unlocked inside the game's own Cheats menu, so no outside site can unlock one for you. Do not enter your Xbox login on a cheat site, and do not download a code generator. The real codes are free and listed above.
-      </div>
-    </section>
-
-    <section id="leonida-map">
-      <h2>7. Leonida map</h2>
-      <p class="caption">Sourced locations only, last checked Dec 5, 2026. Pins use official Visit Leonida map grid squares reported by multiple guides, not street coordinates. Items without a named town square appear in the list only.</p>
-      <p>This map is a first pass for Xbox play, not a full 100 percent list. Guides report well over 1,000 enterable buildings, 34 luxury watches, 480 collectible cards, and 130 stunt jumps. Only spots with a named place and a source I opened are here. Mount Kalaga has no sourced pins yet.</p>
-      <p>To spot a building you can enter, zoom the in-game map and look for a darker blue-gray footprint (GamesRadar, Dec 4, 2026). Entering is often trespassing. Outside combat, click both sticks to use Focus and highlight loot.</p>
-      <div class="toolbar">
-        <div class="field">
-          <label for="map-region">Region</label>
-          <select id="map-region"></select>
-        </div>
-        <div class="field">
-          <label for="map-category">Category</label>
-          <select id="map-category"></select>
-        </div>
-        <label class="switch"><input id="map-confirmed" type="checkbox"> Confirmed by two or more sources only</label>
-      </div>
-      <div class="legend">
-        <span><i class="swatch" style="background:#FFC94A"></i> Quests and rare cars</span>
-        <span><i class="swatch" style="background:#19D3C5"></i> NPC events and houses</span>
-        <span><i class="swatch" style="background:#FF3E9A"></i> Collectibles</span>
-        <span><i class="swatch" style="background:#FF8A3D"></i> Activities</span>
-      </div>
-      <div class="map-wrap">
-        <svg id="leonida-map-svg" viewBox="0 0 700 920" width="100%" role="img" aria-label="Stylized Leonida region grid with location pins"></svg>
-      </div>
-      <div id="map-selected"></div>
-      <div id="map-list" class="rows"></div>
-      <ul class="links">
-        <li><a href="https://game8.co/games/GTA-6/archives/638130">List of all optional missions</a> · Game8 · Nov 30, 2026</li>
-        <li><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/">How to tell which buildings you can enter</a> · GamesRadar · Dec 4, 2026</li>
-        <li><a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-side-activities/">GTA 6 side activities list</a> · GamesRadar · Nov 24, 2026</li>
-        <li><a href="https://radarleonida.com/en/article/how-to-find-gta-6-s-pink-garage-with-2-cars-inspired-by-porsche/">Vespucci Island pink garage</a> · Radar Leonida · Nov 28, 2026</li>
-      </ul>
-    </section>
-
-    <section id="completion-tracker">
-      <h2>8. Completion tracker</h2>
-      <p class="caption">Every mapped item, plus Game8's 94 named main story missions. Checks you tick are saved in this browser, last checked Dec 5, 2026.</p>
-      <p>Tick a box to mark something done. Your checks stay in this browser after a reload. Weekly updates only add new items; existing checks stay. Use Export and Import to move progress between your Xbox browser, phone, and PC.</p>
-      <div class="progress-actions">
-        <button type="button" class="btn" id="export-progress">Export progress</button>
-        <button type="button" class="btn secondary" id="import-progress">Import progress</button>
-        <input id="import-file" type="file" accept="application/json,.json" hidden>
-        <span id="progress-status" class="status-msg" role="status"></span>
-      </div>
-      <div class="metrics">
-        <div class="metric"><span class="num" id="metric-done">0</span><span class="lbl">Done</span></div>
-        <div class="metric"><span class="num" id="metric-total">0</span><span class="lbl">Total items</span></div>
-        <div class="metric"><span class="num" id="metric-percent">0%</span><span class="lbl">Complete</span></div>
-        <div class="metric"><span class="num" id="metric-left">0</span><span class="lbl">Remaining</span></div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Category</th><th>Done</th><th>Total</th><th>Percent</th></tr></thead>
-          <tbody id="cat-stats-body"></tbody>
-        </table>
-      </div>
-
-      <div id="next-box">
-        <h3>What to do next</h3>
-        <p>A Chapter 1 first pass, in a useful order. Shirley's Rum is missable if you start Tourist Trap too early. Before that mission, move money into BuckMe Family Savings.</p>
-        <div id="next-list"></div>
-      </div>
-
-      <div class="toolbar">
-        <div class="field">
-          <label for="track-region">Region or chapter</label>
-          <select id="track-region"></select>
-        </div>
-        <div class="field">
-          <label for="track-category">Category</label>
-          <select id="track-category"></select>
-        </div>
-        <label class="switch"><input id="track-hide-done" type="checkbox"> Hide items already recorded as done</label>
-        <div class="field grow">
-          <label for="track-search">Search</label>
-          <input id="track-search" type="search" placeholder="Name or id">
-        </div>
-      </div>
-      <div id="tracker-groups"></div>
-    </section>
-
-    <section id="seen-on-x">
-      <h2>Seen on X, unconfirmed</h2>
-      <p class="caption">High-engagement posts I found on X on Dec 5, 2026. None has a second source, so treat each as a lead, not a fact. I did not watch the videos.</p>
-      <div id="x-leads" class="rows"></div>
-      <ul class="links" id="x-lead-links"></ul>
-    </section>
-
-    </div>
-  </main>
+  <div class="layout">
+    <nav class="rail" id="primary-nav" aria-label="Primary"></nav>
+    <main id="main" tabindex="-1">
+      <p>Loading the field guide.</p>
+    </main>
+  </div>
+  <nav class="tabbar" id="tab-nav" aria-label="Primary"></nav>
 
   <footer class="site-footer">
-    <p><span data-site-title></span> is an unofficial fan guide for Xbox. It is not affiliated with, endorsed by, or connected to Rockstar Games, Take-Two Interactive, or Xbox. Grand Theft Auto and GTA are trademarks of their owners.</p>
-    <p class="disclaimer">Facts here are short summaries with links to the original reporting. Read those pages for the full writeups. Cheat codes, locations, and payouts can change with patches. Your Cheats menu in the game is the final word.</p>
+    <p id="footer-safety"></p>
+    <p><span data-site-title>BAM's GTA 6 Leonida Field Guide: Xbox Edition</span> is an unofficial fan guide for Xbox. It is not affiliated with, endorsed by, or connected to Rockstar Games, Take-Two Interactive, or Xbox. Grand Theft Auto and GTA are trademarks of their owners.</p>
+    <p>Facts here are short summaries with links to the original reporting. Read those pages for the full writeups. Cheat codes, locations, and payouts can change with patches. Your Cheats menu in the game is the final word.</p>
   </footer>
 
-  <script src="js/app.js"></script>
+  <dialog id="chapter-dialog" aria-labelledby="chapter-title">
+    <h2 id="chapter-title">Where are you in the story?</h2>
+    <div id="chapter-options" role="radiogroup" aria-labelledby="chapter-title"></div>
+    <label class="choice" for="spoiler-pref"><input id="spoiler-pref" type="checkbox"> Show later chapters (spoilers)</label>
+    <div class="row-actions">
+      <button type="button" class="btn" id="chapter-done">Done</button>
+    </div>
+  </dialog>
+
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <h2 id="search-title">Search</h2>
+    <form role="search" id="search-dialog-form">
+      <div class="field">
+        <label for="search-dialog-input">Search cheats, tips, and pins</label>
+        <input id="search-dialog-input" type="search" autocomplete="off">
+      </div>
+      <div class="row-actions">
+        <button type="submit" class="btn">Search</button>
+        <button type="button" class="btn secondary" id="search-close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="menu-dialog" aria-labelledby="menu-title">
+    <h2 id="menu-title">Menu</h2>
+    <div class="menu-list">
+      <a href="#/sources">Sources</a>
+      <a href="#/adopt">Adopt this</a>
+      <button type="button" class="btn secondary" id="menu-share">Share</button>
+      <p id="menu-account">Progress is saved on this device only.</p>
+      <button type="button" class="btn secondary" id="menu-export">Export progress</button>
+      <button type="button" class="btn secondary" id="menu-import">Import progress</button>
+      <label class="choice" for="names-pref"><input id="names-pref" type="checkbox"> Show button names</label>
+      <button type="button" class="btn secondary" id="menu-restore" hidden>Restore previous progress</button>
+    </div>
+    <div class="row-actions">
+      <button type="button" class="btn" id="menu-close">Close</button>
+    </div>
+  </dialog>
+
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">Please confirm</h2>
+    <p id="confirm-text"></p>
+    <div class="row-actions">
+      <button type="button" class="btn secondary" id="confirm-cancel">Cancel</button>
+      <button type="button" class="btn" id="confirm-ok">Continue</button>
+    </div>
+  </dialog>
+
+  <dialog id="copy-fallback" aria-labelledby="copy-title">
+    <h2 id="copy-title">Copy this link</h2>
+    <input id="copy-fallback-input" type="text" readonly>
+    <button type="button" class="btn" id="copy-fallback-close">Close</button>
+  </dialog>
+
+  <div id="share-menu" class="menu" role="menu" hidden></div>
+  <div id="toast" class="toast" hidden>
+    <p id="toast-text"></p>
+    <button type="button" class="btn secondary" id="toast-close">Dismiss</button>
+  </div>
+  <div id="status-live" class="visually-hidden" role="status"></div>
+  <div id="alert-live" class="visually-hidden" role="alert"></div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>

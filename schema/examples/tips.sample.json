@@ -1,0 +1,95 @@
+{
+ "schema_version": 2,
+ "updated": "2026-12-05",
+ "tips": [
+  {
+   "id": "tip:money-check-the-mailbox",
+   "name": "Check the mailbox outside Jason's house",
+   "section": "money",
+   "kind": "tip",
+   "body": "Mission pay and money from Donnie and Brian often lands in the mailbox. Check it every time you leave the house.",
+   "unlock_chapter": 1,
+   "focus_chapter": 1,
+   "sources": [
+    {
+     "source_name": "Output Lag",
+     "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "checked_date": "2026-12-05",
+     "published_date": "2026-11-22"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "early-money"
+   ],
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "tip:police-clothes-fix-face",
+   "name": "Face heat icon fix",
+   "section": "police",
+   "kind": "table-row",
+   "body": "Put on a cap and sunglasses or get a haircut. Keep a spare pair on you.",
+   "unlock_chapter": 1,
+   "focus_chapter": null,
+   "sources": [
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
+     "checked_date": "2026-12-05",
+     "published_date": "2026-11-19"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "heat"
+   ],
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "tip:cheats-howto-open-phone",
+   "name": "Enter a cheat: open the phone",
+   "section": "cheats-howto",
+   "kind": "step",
+   "body": "In free roam, press D-pad Up for your phone. Then hold LB and RB together and enter the sequence.",
+   "input": [
+    {
+     "mode": "press",
+     "buttons": [
+      "DPAD_UP"
+     ]
+    },
+    {
+     "mode": "hold",
+     "buttons": [
+      "LB",
+      "RB"
+     ]
+    }
+   ],
+   "unlock_chapter": 1,
+   "sources": [
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-05",
+     "published_date": "2026-11-27"
+    },
+    {
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "checked_date": "2026-12-05",
+     "published_date": "2026-11-21"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "cheats"
+   ],
+   "added": "2026-12-05",
+   "updated": "2026-12-05"
+  }
+ ]
+}

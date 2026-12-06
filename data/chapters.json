@@ -1,0 +1,43 @@
+{
+ "schema_version": 2,
+ "default_chapter": 1,
+ "cheats_unlock_chapter": 6,
+ "chapters": [
+  {
+   "number": 1,
+   "label": "Chapter 1",
+   "next_ids": [
+    "quest:get-shirleys-rum",
+    "house:party-house",
+    "car:spiderweb-coquette",
+    "collectible:novak-laurent-alcazar",
+    "house:gun-nut-house"
+   ]
+  },
+  {
+   "number": 2,
+   "label": "Chapter 2",
+   "next_ids": []
+  },
+  {
+   "number": 3,
+   "label": "Chapter 3",
+   "next_ids": []
+  },
+  {
+   "number": 4,
+   "label": "Chapter 4",
+   "next_ids": []
+  },
+  {
+   "number": 5,
+   "label": "Chapter 5",
+   "next_ids": []
+  },
+  {
+   "number": 6,
+   "label": "Story complete",
+   "next_ids": []
+  }
+ ]
+}
