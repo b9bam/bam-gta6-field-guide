@@ -25,14 +25,31 @@ export const KEY = "bam-gta6-field-guide-progress";
 export function normalize(raw, nowIso = new Date().toISOString()) {
   if (!raw) return emptyDoc(nowIso);
   if (Array.isArray(raw)) raw = { version: 1, doneIds: raw, updated: null };
-  if (raw.version === 2 && raw.entries) return { ...emptyDoc(nowIso), ...raw, entries: { ...raw.entries } };
+  if (raw.version === 2 && Object.prototype.hasOwnProperty.call(raw, "entries")) {
+    const entries = raw.entries && typeof raw.entries === "object" && !Array.isArray(raw.entries) ? raw.entries : {};
+    return finish({ ...emptyDoc(nowIso), ...raw, entries });
+  }
   const t = raw.updated || "1970-01-01T00:00:00.000Z";           // v1 had one stamp for everything
   const entries = {};
-  for (const id of raw.doneIds || []) if (typeof id === "string" && id) entries[id] = { done: true, t };
+  const ids = Array.isArray(raw.doneIds) ? raw.doneIds : [];
+  for (const id of ids) if (typeof id === "string" && id) entries[id] = { done: true, t };
   return finish({ version: 2, site: "bam-gta6-field-guide", updated: t, entries, chapter: null, owner: null });
 }
 export function emptyDoc(nowIso) { return finish({ version: 2, site: "bam-gta6-field-guide", updated: nowIso, entries: {}, chapter: null, owner: null }); }
-function finish(doc) { doc.doneIds = Object.keys(doc.entries).filter(id => doc.entries[id].done).sort(); return doc; }
+function finish(doc) {
+  const entries = {};
+  const raw = doc.entries;
+  if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+    for (const [id, value] of Object.entries(raw)) {
+      if (!value || typeof value !== "object" || Array.isArray(value)) continue;
+      if (typeof value.done !== "boolean") continue;
+      entries[id] = { done: value.done, t: typeof value.t === "string" ? value.t : "1970-01-01T00:00:00.000Z" };
+    }
+  }
+  doc.entries = entries;
+  doc.doneIds = Object.keys(entries).filter((id) => entries[id].done).sort();
+  return doc;
+}
 
 export function setDone(doc, id, done, nowIso = new Date().toISOString()) {
   const next = { ...doc, entries: { ...doc.entries, [id]: { done, t: nowIso } }, updated: nowIso };

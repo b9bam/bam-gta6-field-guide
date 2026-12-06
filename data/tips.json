@@ -7,7 +7,7 @@
    "name": "Save first",
    "section": "cheats-howto",
    "kind": "callout",
-   "body": "Any cheat turns off saving and achievements for the rest of that session. Quit and reload to get both back.",
+   "body": "Activating a cheat disables saving for the rest of the play session, and you cannot earn achievements while cheats are on. Save before you activate one.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -20,7 +20,10 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "Note that activating a cheat code will disable saving for the rest of your play session. You also won't be able to earn achievements while cheats are on. Always remember to save before activating a cheat so you don't lose any progress.",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -32,10 +35,10 @@
   },
   {
    "id": "tip:cheats-unlock-finish-story",
-   "name": "Finish every main mission",
+   "name": "Clear the story",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Cheats do nothing until the story is complete, even if you already know the code. PC Gamer counts 91 story missions.",
+   "body": "You cannot use cheat codes until you have fully cleared the story.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -54,7 +57,10 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "If you're looking for a way to enter cheat codes the moment you start GTA 6, you're going to be disappointed. You won't be able to use them until you have fully cleared the story. Once you finish the game and return to your save file, you'll find a new Cheat tab. Open your Map, tab over to Progression, and scroll to the end to find the Cheats menu.",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -78,15 +84,9 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "cheats"
    ],
@@ -103,10 +103,10 @@
   },
   {
    "id": "tip:cheats-unlock-challenge",
-   "name": "Clear each cheat challenge",
+   "name": "Clear each requirement",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "A pop-up tells you when a cheat unlocks, and the menu swaps the requirement for the code. Progress from before the ending counts.",
+   "body": "A pop-up tells you when a cheat unlocks, and the menu replaces the requirement with the code.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -119,7 +119,10 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "You won't get the actual cheat codes immediately. Each one is locked behind a requirement. That can be as simple as finding a specific car to earn the ability to summon it, or as demanding as having Jason and Lucia hold hands for four hours. Once you clear a condition, a pop-up message will tell you that you've unlocked a new Cheat code, and the unlock requirement in the Cheats menu will be replaced with the code.",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -134,7 +137,7 @@
    "name": "Open the phone",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "In free roam, press D-pad Up to take out your phone.",
+   "body": "Press Up on the D-pad to pull out your phone.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -147,7 +150,10 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "To activate a cheat code, first pull out your phone by pressing Up on your D-Pad.",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -167,10 +173,10 @@
   },
   {
    "id": "tip:cheats-enter-hold",
-   "name": "Hold LB and RB",
+   "name": "Hold LB and RB, assumed on Xbox",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "On the phone home screen, hold LB and RB together. Then enter the D-pad sequence while still holding both.",
+   "body": "On the phone home screen, the page assumes the Xbox hold is LB and RB. While holding those buttons, enter the unlocked code with the D-pad.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -183,7 +189,10 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "To activate a cheat code, first pull out your phone by pressing Up on your D-Pad. Then hold down L1 and R1 on the home screen. (We have only been able to test the PS5 version of the game so far, but our assumption is that you'll need to hold LB and RB on Xbox Series X.) While holding those buttons, you'll have to enter the unlocked code with the D-Pad. Based on our testing, you won't be able to activate a code until you've actually beaten the game and unlocked the Cheats menu.",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -204,10 +213,10 @@
   },
   {
    "id": "tip:cheats-enter-sequence",
-   "name": "Enter the sequence",
+   "name": "Enter the code",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Enter the D-pad sequence while holding LB and RB. Read the arrows from left to right. Your Cheats menu is the final word on each code.",
+   "body": "While holding those buttons, enter the unlocked code with the D-pad.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -220,7 +229,10 @@
      "source_name": "Polygon",
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
+     "published_date": "2026-11-21",
+     "evidence": "To activate a cheat code, first pull out your phone by pressing Up on your D-Pad. Then hold down L1 and R1 on the home screen. (We have only been able to test the PS5 version of the game so far, but our assumption is that you'll need to hold LB and RB on Xbox Series X.) While holding those buttons, you'll have to enter the unlocked code with the D-Pad. Based on our testing, you won't be able to activate a code until you've actually beaten the game and unlocked the Cheats menu.",
+     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -242,16 +254,13 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19"
+     "published_date": "2026-11-22",
+     "evidence": "Death or arrest takes the cash you carry. Put it in the stash under Jason\u2019s bedroom floor, then in BuckMe once the Buck Me mission opens your account.",
+     "evidence_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -295,16 +304,13 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "GamesRadar",
-     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-side-activities/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-24"
+     "published_date": "2026-11-22",
+     "evidence": "Kenton\u2019s treasure dives in the Keys. Your first wreck pays about $1,400, the first two about $2,400, paid in cash on the spot, and nobody shoots at you.",
+     "evidence_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -325,15 +331,9 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Game8",
-     "source_url": "https://game8.co/games/GTA-6/archives/639814",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-24"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -389,10 +389,10 @@
   },
   {
    "id": "tip:money-focus-loot",
-   "name": "Use Focus to spot cash",
+   "name": "Use Focus to highlight items",
    "section": "money",
    "kind": "tip",
-   "body": "Outside fights, click both sticks. Focus lights up loose cash and loot. It does not drain outside combat.",
+   "body": "Outside of combat, Focus is unlimited. Click both sticks in as you explore to highlight items you can grab.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -405,7 +405,10 @@
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-12-04"
+     "published_date": "2026-12-04",
+     "evidence": "Outside of combat you have unlimited use of your Focus power, so periodically click both sticks in as you explore to highlight items you can grab.",
+     "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -438,15 +441,9 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -490,15 +487,9 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Game8",
-     "source_url": "https://game8.co/games/GTA-6/archives/638560",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -577,10 +568,10 @@
   },
   {
    "id": "tip:cars-thrax",
-   "name": "Fastest car: Truffade Thrax",
+   "name": "Fastest standout car",
    "section": "cars",
    "kind": "tip",
-   "body": "Andrew Node's Truffade Thrax is in the garage of his mansion, south Starfish Island. Follow the NoFlusher tags. About $70,000 to register.",
+   "body": "The car is in the garage of his mansion, south Starfish Island. Follow the NoFlusher tags. About $70,000 to register.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -916,18 +907,12 @@
   },
   {
    "id": "tip:police-clear-icons",
-   "name": "Clear every heat icon",
+   "name": "Heat icons",
    "section": "police",
    "kind": "step",
-   "body": "Icons under the stars show what the cops know. Fixing one removes that icon at once. The fixes are in the table on this page.",
+   "body": "Heat icons indicate what information the cops have. Wanted levels go up to six stars.",
    "unlock_chapter": 1,
    "sources": [
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19"
-    },
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
@@ -935,7 +920,7 @@
      "published_date": "2026-11-23"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "heat"
    ],
@@ -1013,7 +998,7 @@
    "name": "Vehicle",
    "section": "police",
    "kind": "table-row",
-   "body": "Swap cars, or respray at a Pay 'n' Spray after you lose the cops. The icon can also drop when you step out after an escape.",
+   "body": "After a car chase escape, the red vehicle heat icon is lost as soon as you step out of the car.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -1026,7 +1011,10 @@
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-23"
+     "published_date": "2026-11-23",
+     "evidence": "After a car chase escape, for instance, your red vehicle heat icon will be lost as soon as you step out of the car.",
+     "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -1733,10 +1721,10 @@
   },
   {
    "id": "tip:begin-save-before-cheat",
-   "name": "Save before any cheat",
+   "name": "Cheats disable saving",
    "section": "beginner",
    "kind": "tip",
-   "body": "Using a cheat turns saving off until you reload. Save first, or skip the cheat.",
+   "body": "Once a cheat is activated, saving is disabled and achievements are off for the rest of the play session.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -1750,6 +1738,15 @@
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-30"
+    },
+    {
+     "source_name": "GamesRadar",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "checked_date": "2026-12-06",
+     "published_date": "2026-11-27",
+     "evidence": "As expected, once you've activated a cheat you will be locked out of the GTA 6 Trophy and Achievement list as virtual awards are disabled for the duration of the play session \u2013 the ability to save the game will be disabled too.",
+     "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+     "evidence_checked_date": "2026-12-06"
     }
    ],
    "verification_status": "verified",
@@ -1773,15 +1770,9 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "cheats"
    ],

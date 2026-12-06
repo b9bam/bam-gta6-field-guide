@@ -53,6 +53,31 @@ def rules(rec, errors, warns, today):
             errors.append(f"{i}: verified needs 2 or more sources")
         elif named < 2 and not nb:
             errors.append(f"{i}: verified needs 2 different domains")
+        quoted = [s for s in src if isinstance(s.get('evidence'), str) and s.get('evidence').strip()]
+        if not quoted:
+            errors.append(f"{i}: verified needs a verbatim evidence sentence from the confirming page")
+        else:
+            primary = domain(src[0]['source_url']) if src and src[0].get('source_url') else ''
+            for s in quoted:
+                if not str(s.get('evidence_url') or '').startswith('https://'):
+                    errors.append(f"{i}: verified evidence needs evidence_url")
+                if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(s.get('evidence_checked_date') or '')):
+                    errors.append(f"{i}: verified evidence needs evidence_checked_date")
+                if domain(s.get('evidence_url') or '') == primary:
+                    errors.append(f"{i}: evidence page is the same domain as the primary source")
+            if i.startswith('cheat:'):
+                blob = ' '.join(s.get('evidence') or '' for s in quoted)
+                name = rec.get('name') or ''
+                parts = re.split(r'\s+', name.strip())
+                title = r'(?<!\w)' + r'\s+'.join(re.escape(part) for part in parts) + r'(?!\w)'
+                if not re.search(title, blob):
+                    errors.append(f"{i}: verified cheat evidence must contain the cheat title as a word")
+                if blob.strip().lower().startswith('to activate'):
+                    errors.append(f"{i}: verified cheat evidence must state the claim, not only the button line")
+            for s in quoted:
+                ev = s.get('evidence') or ''
+                if '...' in ev or '…' in ev or '[' in ev or ']' in ev:
+                    errors.append(f"{i}: evidence must be one passage, with no ellipsis or bracketed splice")
     if st == 'single_source' and (len(src) != 1 and named != 1):
         errors.append(f"{i}: single_source needs exactly one source domain")
     if st == 'source_missing':
@@ -128,6 +153,29 @@ def main():
             for n in ch['next_ids']:
                 if n not in ids:
                     errors.append(f"chapters.json: next_ids unknown id {n}")
+    meta_path = os.path.join(a.data, 'meta.json')
+    if os.path.exists(meta_path):
+        meta = json.load(open(meta_path))
+        counts = meta.get('counts') or {}
+        loaded = {}
+        for k, (fn, rd, key) in files.items():
+            p = os.path.join(a.data, fn)
+            loaded[k] = json.load(open(p)).get(key, []) if os.path.exists(p) else []
+        all_rows = loaded['items'] + loaded['cheats'] + loaded['tips'] + loaded['leads']
+        expected = {
+            'items': len(loaded['items']),
+            'cheats': len(loaded['cheats']),
+            'tips': len(loaded['tips']),
+            'leads': len(loaded['leads']),
+            'verified': sum(r.get('verification_status') == 'verified' for r in all_rows),
+            'single_source': sum(r.get('verification_status') == 'single_source' for r in all_rows),
+            'rumor': sum(r.get('verification_status') == 'rumor' for r in all_rows),
+            'source_missing': sum(r.get('verification_status') == 'source_missing' for r in all_rows),
+            'needs_backfill': sum(any(s.get('needs_backfill') for s in (r.get('sources') or [])) for r in all_rows),
+        }
+        for key, value in expected.items():
+            if counts.get(key) != value:
+                errors.append(f"meta.json counts.{key} is {counts.get(key)}, data has {value}")
     if a.previous:
         for k, (fn, rd, key) in files.items():
             pp = os.path.join(a.previous, fn)

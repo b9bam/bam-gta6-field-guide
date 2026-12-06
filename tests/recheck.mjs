@@ -1,11 +1,11 @@
-import playwright from "/tmp/node_modules/playwright/index.js";
-import axePkg from "/tmp/node_modules/@axe-core/playwright/dist/index.js";
+import playwright from "playwright";
+import axePkg from "@axe-core/playwright";
 
 const { chromium } = playwright;
 const AxeBuilder = axePkg.default || axePkg;
 const base = "http://127.0.0.1:8765";
 const out = "/opt/cursor/artifacts";
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: "chrome" });
 const context = await browser.newContext();
 const problems = [];
 

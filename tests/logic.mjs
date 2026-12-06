@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { normalize, setDone, setChapter, mergeProgress } from "../schema/progress-store.js";
 import { selectEarlyWins } from "../js/early.js";
 import { renderPage } from "../js/ui/pages.js";
+import { announce } from "../js/announce.js";
 
 const v1 = {
   version: 1,
@@ -19,6 +20,33 @@ assert.deepEqual(fromV1.doneIds, ["car:truffade-thrax", "quest:get-shirleys-rum"
 const fromArray = normalize(["npc:mailbox-jasons-house"]);
 assert.equal(fromArray.entries["npc:mailbox-jasons-house"].t, "1970-01-01T00:00:00.000Z");
 assert.deepEqual(fromArray.doneIds, ["npc:mailbox-jasons-house"]);
+
+const rebuilt = normalize({
+  version: 2,
+  site: "bam-gta6-field-guide",
+  updated: "2026-12-06T00:00:00.000Z",
+  entries: { "a:one": { done: true, t: "2026-12-06T00:00:00.000Z" }, "b:two": { done: false, t: "2026-12-06T00:00:00.000Z" } },
+  doneIds: "not-an-array",
+  chapter: null,
+  owner: null
+});
+assert.deepEqual(rebuilt.doneIds, ["a:one"]);
+const guarded = normalize({ version: 1, updated: "2026-12-01T00:00:00.000Z", doneIds: "nope" });
+assert.deepEqual(guarded.doneIds, []);
+const messy = normalize({
+  version: 2,
+  updated: "2026-12-06T00:00:00.000Z",
+  entries: { "ok:one": { done: true, t: "2026-12-06T00:00:00.000Z" }, "bad:null": null, "bad:text": "done", "bad:list": ["x"] },
+  doneIds: [],
+  chapter: null,
+  owner: null
+});
+assert.deepEqual(messy.doneIds, ["ok:one"]);
+assert.equal(messy.entries["bad:null"], undefined);
+assert.equal(messy.entries["bad:text"], undefined);
+const fromList = normalize({ version: 2, updated: "2026-12-06T00:00:00.000Z", entries: [null, "done", { done: true }], doneIds: null, chapter: null, owner: null });
+assert.deepEqual(fromList.doneIds, []);
+assert.deepEqual(fromList.entries, {});
 
 const saved = setDone(fromV1, "house:party-house", true, "2026-12-06T12:00:00.000Z");
 assert.equal(saved.version, 2);
@@ -84,7 +112,7 @@ assert.ok(fallback.every((win) => !String(win.record.id).startsWith("cheat:")));
 const state = { data, doc, prefs, reveals: new Set(), route: { path: "/", params: new URLSearchParams(), itemId: "" } };
 const home = renderPage(state);
 assert.match(home, /Your <span class="gold">Xbox<\/span> field guide to Leonida/);
-assert.match(home, /0 of 177 done, 0 percent/);
+assert.match(home, /0 of 63 done, 0 percent/);
 assert.match(home, /What unlocks later/);
 assert.match(home, /Follow the GTA 6 Field Guide list on X/);
 assert.doesNotMatch(home, /Hellscape|DPAD_|cheat:/);
@@ -94,7 +122,7 @@ assert.doesNotMatch(leadsPage, /VERIFIED|UNVERIFIED/);
 assert.ok(leadsPage.indexOf("Scuba suit") < leadsPage.indexOf("Five advanced"));
 const sources = renderPage({ ...state, route: { path: "/sources", params: new URLSearchParams(), itemId: "" } });
 assert.match(sources, /https:\/\/x\.com\/i\/lists\/2129624635427729555/);
-assert.match(sources, /rel="noopener"/);
+assert.match(sources, /rel="noopener noreferrer"/);
 
 const promoted = structuredClone(data);
 promoted.leads[0] = { ...promoted.leads[0], status: "confirmed", verification_status: "verified", confirmed_date: "2026-12-06", promoted_section: "cars", sources: [...promoted.leads[0].sources, { source_name: "Example", source_url: "https://example.com/a", checked_date: "2026-12-06" }] };
@@ -102,5 +130,31 @@ const feed = renderPage({ ...state, data: promoted, route: { path: "/leads", par
 assert.match(feed, /CONFIRMED/);
 assert.match(feed, /Also in Cars/);
 assert.match(feed, new RegExp(promoted.leads[0].id));
+
+const regions = {
+  "status-live": { textContent: "Previous progress restored." },
+  "alert-live": { textContent: "" }
+};
+const liveDoc = { getElementById: (id) => regions[id] };
+const pending = [];
+const timers = {
+  set(fn) {
+    const id = pending.length + 1;
+    pending.push({ id, fn });
+    return id;
+  },
+  clear(id) {
+    const index = pending.findIndex((item) => item.id === id);
+    if (index >= 0) pending.splice(index, 1);
+  }
+};
+announce(liveDoc, "Previous progress restored.", false, timers);
+announce(liveDoc, "Progress was not saved.", true, timers);
+assert.equal(regions["status-live"].textContent, "");
+assert.equal(regions["alert-live"].textContent, "");
+assert.equal(pending.length, 1);
+pending[0].fn();
+assert.equal(regions["status-live"].textContent, "");
+assert.equal(regions["alert-live"].textContent, "Progress was not saved.");
 
 console.log("logic tests passed");

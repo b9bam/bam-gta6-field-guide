@@ -1,5 +1,5 @@
-import playwright from "/tmp/node_modules/playwright/index.js";
-import axePkg from "/tmp/node_modules/@axe-core/playwright/dist/index.js";
+import playwright from "playwright";
+import axePkg from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
 
 const { chromium } = playwright;
@@ -24,7 +24,7 @@ const routes = [
   ["search", "/#/search?q=car"]
 ];
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: "chrome" });
 const context = await browser.newContext();
 const problems = [];
 
