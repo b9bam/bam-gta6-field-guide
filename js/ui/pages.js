@@ -141,8 +141,12 @@ function withDoc(state) {
 }
 
 function resultLine(shown, hidden) {
-  const hiddenText = hidden ? ` ${hidden} more ${hidden === 1 ? "match is" : "matches are"} hidden by spoiler settings.` : "";
-  return `<p id="result-count">${shown} shown.${escapeHtml(hiddenText)}</p>`;
+  const extra = hidden ? " Some entries are hidden until later chapters." : "";
+  return `<p id="result-count">${shown} shown.${extra}</p>`;
+}
+
+function showWideTable() {
+  return typeof window !== "undefined" && window.matchMedia("(min-width: 600px)").matches;
 }
 
 function guideNav(current) {
@@ -333,7 +337,6 @@ function renderCheats(state) {
       shown += 1;
       cardsHtml += gateCard(closed[0], {
         groupLabel: `${type} cheats`,
-        count: `${closed.length} cheats`,
         groupKey: `cheat-type:${type}`,
         buttonText: "Reveal"
       });
@@ -352,7 +355,7 @@ function renderCheats(state) {
     <div class="wide-only view-toggle"><fieldset class="seg"><legend>View</legend><a class="btn ${view === "cards" ? "" : "secondary"}" href="${hashWith(state, { view: "" })}">Cards</a><a class="btn ${view === "table" ? "" : "secondary"}" href="${hashWith(state, { view: "table" })}">Table</a></fieldset></div>
     ${resultLine(shown, hidden)}
     <div class="cheat-layout" data-view="${view}">
-      <div class="card-list stack">${cardsHtml || `<p class="empty">No cheats match these filters. <a href="#/cheats">Clear filters</a></p>`}</div>
+      ${view === "table" ? "" : `<div class="card-list stack">${cardsHtml || `<p class="empty">No cheats match these filters. <a href="#/cheats">Clear filters</a></p>`}</div>`}
       ${view !== "table" ? "" : (tableRows ? `<div class="cheat-table-wrap"><table class="cheat-table"><caption>Cheats</caption><thead><tr><th scope="col">Input</th><th scope="col">Name</th><th scope="col">Type</th><th scope="col">Unlock</th><th scope="col">Verification</th><th scope="col">Source</th></tr></thead><tbody>${tableRows}</tbody></table></div>` : `<p class="empty">No cheats are open to list yet.</p>`)}
     </div>
     ${notes.length ? `<details><summary>Where the outlets disagree</summary><ul>${notes.map((cheat) => `<li><a href="#/item/${escapeHtml(cheat.id)}">${escapeHtml(cheat.name)}</a>: ${escapeHtml(cheat.note)}</li>`).join("")}</ul></details>` : ""}`;
@@ -398,7 +401,8 @@ function renderGuide(state, section, title, blurb) {
 function heatTable(rows) {
   const body = rows.map((tip) => `<tr><th scope="row">${escapeHtml(tip.name)}</th><td>${escapeHtml(tip.body)}</td><td>${sourceLine(tip)}</td></tr>`).join("");
   const cardsHtml = rows.map((tip) => card(tip, { done: new Set(), showNames: false })).join("");
-  return `<h2>Heat icons and the fix</h2><div class="stack-switch"><div class="table-cards stack">${cardsHtml}</div><div class="table-wide"><table><caption>Heat icons and the fix</caption><thead><tr><th scope="col">Icon</th><th scope="col">Fix</th><th scope="col">Source</th></tr></thead><tbody>${body}</tbody></table></div></div>`;
+  const table = `<table><caption>Heat icons and the fix</caption><thead><tr><th scope="col">Icon</th><th scope="col">Fix</th><th scope="col">Source</th></tr></thead><tbody>${body}</tbody></table>`;
+  return `<h2>Heat icons and the fix</h2>${showWideTable() ? table : `<div class="stack">${cardsHtml}</div>`}`;
 }
 
 function leadStamp(iso) {
@@ -543,7 +547,7 @@ function renderCellDetail(state, open) {
   if (!cell) return `<p>Choose a marked cell. Arrow keys move between cells. Enter opens the list.</p>`;
   const items = open.filter((item) => item.grid === cell);
   if (!items.length) return `<p>Nothing in this cell is open for your chapter.</p>`;
-  return `<h2>Cell ${escapeHtml(cell)}</h2><div class="stack">${items.map((item) => card(item, ctxFor(state, item))).join("")}</div>`;
+  return `<h2>Cell ${escapeHtml(cell)}</h2><div class="stack">${items.map((item) => card(item, { ...ctxFor(state, item), withId: false })).join("")}</div>`;
 }
 
 function renderChecklist(state) {
@@ -558,13 +562,16 @@ function renderChecklist(state) {
   let shown = 0;
   let hidden = 0;
   const groups = [...byCategory.entries()].map(([category, items]) => {
-    const { open, gates, hidden: hideCount } = splitVisibility(items, state, "/checklist");
-    hidden += hideCount;
-    shown += open.length + gates.length;
+    const reachable = items.filter((item) => !isGated(item, state.doc, state.prefs, state.reveals));
+    const hiddenHere = items.length - reachable.length;
+    if (hiddenHere) hidden += hiddenHere;
+    const open = reachable.filter((item) => passesQuery(item, withDoc(state)));
+    if (!open.length && !reachable.length) return "";
+    shown += open.length;
     const done = open.filter((item) => doneSet(state).has(item.id)).length;
-    const rows = open.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: false })).join("")
-      + gates.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: true })).join("");
-    return `<details class="group"><summary><h2>${escapeHtml(category)}, ${done} of ${items.length}</h2></summary><ul class="group-list">${rows}</ul></details>`;
+    const rows = open.map((item) => checklistRow(item, { ...ctxFor(state, item), gated: false })).join("");
+    if (!open.length) return "";
+    return `<details class="group"><summary><h2>${escapeHtml(category)}, ${done} of ${open.length}</h2></summary><ul class="group-list">${rows}</ul></details>`;
   }).join("");
   const unsorted = state.data.items.filter((item) => chapterOf(item) == null && passesQuery(item, withDoc(state)));
   shown += unsorted.length;
@@ -620,8 +627,8 @@ function renderSources(state) {
   };
   rows.sort(sorters[sort] || sorters.az);
   const openDomain = params.get("open") || "";
-  const body = rows.map((row) => sourceRow(row, today, openDomain)).join("");
-  const cardsHtml = rows.map((row) => sourceCard(row, today, openDomain)).join("");
+  const body = rows.map((row) => sourceRow(row, today, openDomain, state)).join("");
+  const cardsHtml = rows.map((row) => sourceCard(row, today, openDomain, state)).join("");
   return `<h1 id="page-title" tabindex="-1">Sources</h1>
     <p class="page-intro">Every source used by an item, cheat, tip, or lead. ${all.length} records in total. Last refresh ${escapeHtml((state.data.meta || {}).last_refresh || "")}.</p>
     <p>${followLink()}</p>
@@ -636,39 +643,49 @@ function renderSources(state) {
       </select></div>
     </form>
     <p id="result-count">${rows.length} sources. ${all.length} records across items, cheats, tips, and leads.</p>
-    <div class="stack-switch">
-      <div class="table-cards stack">${cardsHtml}</div>
-      <div class="table-wide"><table><caption>Sources</caption><thead><tr>
+    ${showWideTable() ? `<table><caption>Sources</caption><thead><tr>
         <th scope="col" aria-sort="${sort === "az" ? "ascending" : "none"}"><a href="${hashWith(state, { sort: "az" })}">Source</a></th>
         <th scope="col">Domain</th>
         <th scope="col" aria-sort="${sort === "items" ? "descending" : "none"}"><a href="${hashWith(state, { sort: "items" })}">Items</a></th>
         <th scope="col">Mix</th>
         <th scope="col" aria-sort="${sort === "new" ? "descending" : sort === "old" ? "ascending" : "none"}"><a href="${hashWith(state, { sort: sort === "old" ? "new" : "old" })}">Last checked</a></th>
-      </tr></thead><tbody>${body}</tbody></table></div>
-    </div>`;
+      </tr></thead><tbody>${body}</tbody></table>` : `<div class="stack">${cardsHtml}</div>`}`;
 }
 
-function sourceRow(row, today, openDomain) {
-  const stale = daysBefore(row.newest, today) > 30;
-  const open = openDomain === row.domain;
-  const list = open ? `<div class="source-items">${itemLinks(row)}</div>` : "";
-  return `<tr><th scope="row">${escapeHtml(row.name)}</th><td><a href="https://${escapeHtml(row.domain)}/" target="_blank" rel="noopener noreferrer">${escapeHtml(row.domain)}</a></td><td><button type="button" class="btn secondary" data-action="expand-source" data-domain="${escapeHtml(row.domain)}" aria-expanded="${open ? "true" : "false"}">${row.count}</button></td><td>${row.verified} verified, ${row.unverified} unverified</td><td>${escapeHtml(formatChecked(row.newest))} ${stale ? `<span class="stale">Stale: over 30 days</span>` : ""}${list}</td></tr>`;
-}
-
-function sourceCard(row, today, openDomain) {
-  const stale = daysBefore(row.newest, today) > 30;
-  const open = openDomain === row.domain;
-  return `<article class="card"><h2>${escapeHtml(row.name)}</h2><p><a href="https://${escapeHtml(row.domain)}/" target="_blank" rel="noopener noreferrer">${escapeHtml(row.domain)}</a></p><p><button type="button" class="btn secondary" data-action="expand-source" data-domain="${escapeHtml(row.domain)}" aria-expanded="${open ? "true" : "false"}">${row.count} items</button></p><p>${row.verified} verified, ${row.unverified} unverified</p><p>Last checked ${escapeHtml(formatChecked(row.newest))} ${stale ? `<span class="stale">Stale: over 30 days</span>` : ""}</p>${open ? `<div class="source-items">${itemLinks(row)}</div>` : ""}</article>`;
-}
-
-function itemLinks(row) {
+function sourceEntries(row, state) {
   const seen = new Set();
-  const links = [];
+  const open = [];
+  let hidden = false;
   for (const entry of row.rows) {
     if (seen.has(entry.record.id)) continue;
     seen.add(entry.record.id);
-    links.push(`<li><a href="#/item/${escapeHtml(entry.record.id)}">${escapeHtml(entry.record.name)}</a></li>`);
+    if (isGated(entry.record, state.doc, state.prefs, state.reveals)) hidden = true;
+    else open.push(entry);
   }
+  return { open, hidden };
+}
+
+function sourceRow(row, today, openDomain, state) {
+  const stale = daysBefore(row.newest, today) > 30;
+  const open = openDomain === row.domain;
+  const visible = sourceEntries(row, state);
+  const list = open ? `<div class="source-items">${itemLinks(visible)}</div>` : "";
+  const note = visible.hidden ? " Some entries are hidden until later chapters." : "";
+  const verified = visible.open.filter((entry) => entry.record.verification_status === "verified").length;
+  return `<tr><th scope="row">${escapeHtml(row.name)}</th><td><a href="https://${escapeHtml(row.domain)}/" target="_blank" rel="noopener noreferrer">${escapeHtml(row.domain)}</a></td><td><button type="button" class="btn secondary" data-action="expand-source" data-domain="${escapeHtml(row.domain)}" aria-expanded="${open ? "true" : "false"}">${visible.open.length}</button></td><td>${verified} verified, ${visible.open.length - verified} unverified</td><td>${escapeHtml(formatChecked(row.newest))} ${stale ? `<span class="stale">Stale: over 30 days</span>` : ""}${note}${list}</td></tr>`;
+}
+
+function sourceCard(row, today, openDomain, state) {
+  const stale = daysBefore(row.newest, today) > 30;
+  const open = openDomain === row.domain;
+  const visible = sourceEntries(row, state);
+  const note = visible.hidden ? "<p>Some entries are hidden until later chapters.</p>" : "";
+  const verified = visible.open.filter((entry) => entry.record.verification_status === "verified").length;
+  return `<article class="card"><h2>${escapeHtml(row.name)}</h2><p><a href="https://${escapeHtml(row.domain)}/" target="_blank" rel="noopener noreferrer">${escapeHtml(row.domain)}</a></p><p><button type="button" class="btn secondary" data-action="expand-source" data-domain="${escapeHtml(row.domain)}" aria-expanded="${open ? "true" : "false"}">${visible.open.length} items</button></p><p>${verified} verified, ${visible.open.length - verified} unverified</p><p>Last checked ${escapeHtml(formatChecked(row.newest))} ${stale ? `<span class="stale">Stale: over 30 days</span>` : ""}</p>${note}${open ? `<div class="source-items">${itemLinks(visible)}</div>` : ""}</article>`;
+}
+
+function itemLinks(visible) {
+  const links = visible.open.map((entry) => `<li><a href="#/item/${escapeHtml(entry.record.id)}">${escapeHtml(entry.record.name)}</a></li>`);
   return `<ul>${links.join("")}</ul>`;
 }
 
@@ -696,7 +713,7 @@ function renderSearch(state) {
   const body = [...groups.entries()].map(([name, rows]) => `<section class="search-group"><h2>${escapeHtml(name)} (${rows.length})</h2><div class="stack">${rows.map((row) => card(row, ctxFor(state, row))).join("")}</div></section>`).join("");
   return `<h1 id="page-title" tabindex="-1">Search</h1>
     <form class="filters" data-filters><div class="field"><label for="search-page-q">Search</label><input id="search-page-q" name="q" type="search" value="${escapeHtml(q)}"></div></form>
-    <p id="result-count">${folded.length < 2 ? "Type at least 2 characters." : `${matches.length} results for ${q}.${hidden ? ` ${hidden} hidden by spoiler settings.` : ""}`}</p>
+    <p id="result-count">${escapeHtml(folded.length < 2 ? "Type at least 2 characters." : `${matches.length} results for ${q}.`)}${hidden ? " Some entries are hidden until later chapters." : ""}</p>
     ${body || (folded.length >= 2 ? `<p class="empty">No open results. <a href="#/">Go home</a></p>` : "")}`;
 }
 

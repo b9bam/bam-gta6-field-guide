@@ -62,7 +62,8 @@ Weekly updates only touch `data/`. They do not edit `index.html`, `css/`, `js/`,
 - Set `unlock_chapter` only when the source text names the chapter. Otherwise use null.
 - Cheats and inputs use Xbox tokens only.
 - Leads go in `data/x-leads.json` with `status` `unconfirmed`, one source, `added_date` set to today, and `confirmed_date` null. Newest `added_date` shows first.
-- A second opened source from another domain can flip a lead to `confirmed`. Set `confirmed_date` and `verification_status` to `verified`. The same id stays in the feed.
+- `verified` means a second page on a different domain states the card's claim. Put that sentence in the confirming source's `evidence` field. A matching title is not enough.
+- A second opened source from another domain can flip a lead to `confirmed` when that page states the claim and you store the quote. Set `confirmed_date` and `verification_status` to `verified`. The same id stays in the feed.
 - Promotion into Money, Cars, Police, or another section is a separate edit: set `promoted_section`. Do not create a second id.
 - `early_win` is optional. Set it true only on a spoiler-safe row for the current chapter. A missing flag means false.
 - Run `python3 schema/validate_data_v2.py data --previous PATH_TO_PREVIOUS --today YYYY-MM-DD` before you commit. Any error stops the commit.
@@ -81,7 +82,7 @@ Launch does not sign anyone in. When a backend is added later:
 
 ## Fonts and look
 
-Headings use self-hosted Roboto Condensed, licensed under the SIL Open Font License 1.1. The license is in `fonts/OFL.txt`. Body text uses a system sans-serif stack. The colors are an original night-purple and sunset palette. The guide does not use Rockstar art, the GTA wordmark, or Xbox logo artwork. Button glyphs are simple original shapes.
+Headings and body text use a system font stack. No font file is downloaded with the page. The colors are an original night-purple and sunset palette. The guide does not use Rockstar art, the GTA wordmark, or Xbox logo artwork. Button glyphs are simple original shapes.
 
 ## Run it locally
 

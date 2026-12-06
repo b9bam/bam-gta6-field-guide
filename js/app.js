@@ -1,5 +1,5 @@
 import { CONFIG } from "./config.js";
-import { loadAll, pageFor } from "./data.js";
+import { loadForRoute, pageFor } from "./data.js";
 import { parseHash, buildHash } from "./router.js";
 import {
   LocalStore, loadPrefs, savePrefs, loadReveals, saveReveals,
@@ -8,6 +8,8 @@ import {
 import { renderPage, pageTitle } from "./ui/pages.js";
 import { activeChapter, chapterChosen, laterChapterCount, isGated } from "./gating.js";
 import { icon } from "./ui/icons.js";
+
+let lastAnnounce = "";
 
 const state = {
   data: null,
@@ -52,23 +54,32 @@ async function persist(doc) {
     const saved = await state.store.save(doc, state.revision);
     state.doc = doc;
     state.revision = saved.revision;
+    return true;
   } catch (error) {
     if (error && error.name === "ConflictError") {
-      const loaded = await state.store.load();
-      const merged = mergeProgress(doc, loaded ? loaded.doc : doc).doc;
-      state.revision = loaded ? loaded.revision : null;
-      const saved = await state.store.save(merged, state.revision);
-      state.doc = merged;
-      state.revision = saved.revision;
-      announce("Combined with changes from another device.");
-      return;
+      try {
+        const loaded = await state.store.load();
+        const merged = mergeProgress(doc, loaded ? loaded.doc : doc).doc;
+        state.revision = loaded ? loaded.revision : null;
+        const saved = await state.store.save(merged, state.revision);
+        state.doc = merged;
+        state.revision = saved.revision;
+        announce("Combined with changes from another device.");
+        return true;
+      } catch {
+        announce("Progress was not saved.", true);
+        return false;
+      }
     }
-    if (error && error.name === "QuotaError") {
-      announce("Sync is not available right now. Saved on this device only.", true);
-      return;
-    }
-    throw error;
+    announce("Progress was not saved.", true);
+    return false;
   }
+}
+
+function pageScroller() {
+  const layout = document.querySelector(".layout");
+  if (layout && window.matchMedia("(max-width: 899px)").matches) return layout;
+  return document.scrollingElement || document.documentElement;
 }
 
 function viewPath() {
@@ -105,6 +116,8 @@ function renderNav() {
   const safety = state.data.tips.find((tip) => tip.section === "safety");
   document.getElementById("footer-safety").textContent = safety ? `${safety.name}. ${safety.body}` : "";
   document.querySelectorAll("[data-site-title]").forEach((node) => { node.textContent = CONFIG.title; });
+  const skip = document.getElementById("skip-nav");
+  if (skip) skip.href = window.matchMedia("(max-width: 899px)").matches ? "#tab-nav" : "#primary-nav";
   document.getElementById("names-pref").checked = !!state.prefs.showButtonNames;
   document.getElementById("spoiler-pref").checked = !!state.prefs.showSpoilers;
   const restore = document.getElementById("menu-restore");
@@ -120,7 +133,10 @@ function render() {
   const title = pageTitle(state.route.itemId ? path : state.route.path);
   document.title = `${title} | ${CONFIG.title}`;
   const count = document.getElementById("result-count");
-  if (count && navIntent === "query") announce(count.textContent);
+  if (count && navIntent === "query" && count.textContent !== lastAnnounce) {
+    lastAnnounce = count.textContent;
+    announce(count.textContent);
+  }
   focusAfterRender(activeId);
 }
 
@@ -147,10 +163,10 @@ function focusAfterRender(activeId) {
   if (navIntent === "push") {
     const h1 = document.getElementById("page-title");
     if (h1) h1.focus();
-    window.scrollTo({ top: 0, behavior: motion });
+    pageScroller().scrollTo({ top: 0, behavior: motion });
   } else if (navIntent === "restore") {
     const y = scrolls.get(location.hash) || 0;
-    window.scrollTo({ top: y, behavior: "auto" });
+    pageScroller().scrollTo({ top: y, behavior: "auto" });
   } else if (navIntent === "query" && activeId) {
     const el = document.getElementById(activeId);
     if (el) {
@@ -173,7 +189,8 @@ function go(path, params, intent) {
 
 async function chooseChapter(value) {
   const doc = setChapter(state.doc, value);
-  await persist(doc);
+  const saved = await persist(doc);
+  if (!saved) return;
   const later = laterChapterCount(value);
   const label = value === 6 ? "6" : String(value);
   announce(later ? `Chapter set to ${label}. ${later} later chapters hidden.` : `Chapter set to ${label}.`);
@@ -400,8 +417,8 @@ function bind() {
     clearTimeout(searchTimer);
     searchTimer = window.setTimeout(() => {
       const q = event.target.value.trim();
-      if (q.length >= 2) go("/search", new URLSearchParams({ q }), "push");
-    }, 200);
+      if (q.length >= 2) go("/search", new URLSearchParams({ q }), "query");
+    }, 400);
   });
   document.getElementById("toast-close").addEventListener("click", () => { document.getElementById("toast").hidden = true; });
   document.getElementById("copy-fallback-close").addEventListener("click", () => document.getElementById("copy-fallback").close());
@@ -432,6 +449,10 @@ function bind() {
     const items = [...document.querySelectorAll("#share-menu [role='menuitem']")];
     const index = items.indexOf(document.activeElement);
     if (event.key === "Escape") { event.preventDefault(); closeShare(); }
+    if (event.key === "Tab") {
+      const leaving = index === -1 || (!event.shiftKey && index >= items.length - 1) || (event.shiftKey && index <= 0);
+      if (leaving) closeShare();
+    }
     if (event.key === "ArrowDown") { event.preventDefault(); items[(index + 1) % items.length].focus(); }
     if (event.key === "ArrowUp") { event.preventDefault(); items[(index - 1 + items.length) % items.length].focus(); }
   });
@@ -463,14 +484,42 @@ function bind() {
     }
     if (event.key === "Escape" && !document.getElementById("share-menu").hidden) closeShare();
   });
-  window.addEventListener("hashchange", () => {
+  window.addEventListener("hashchange", async () => {
     state.route = parseHash(location.hash);
+    try {
+      state.data = await loadForRoute(CONFIG, state.route.path || "/", state.route.itemId, state.data);
+    } catch {
+      document.getElementById("main").innerHTML = `<h1 id="page-title" tabindex="-1">The guide did not load</h1><p class="error-text">Check your connection and reload.</p><p><a href="#/">Home</a></p>`;
+      announce("The guide did not load.", true);
+      return;
+    }
     render();
   });
-  window.addEventListener("scroll", () => {
-    scrolls.set(location.hash || "#/", window.scrollY);
-    document.querySelector(".site-header").classList.toggle("is-scrolled", window.scrollY > 4);
-  }, { passive: true });
+  const rememberScroll = () => {
+    scrolls.set(location.hash || "#/", pageScroller().scrollTop || 0);
+    document.querySelector(".site-header").classList.toggle("is-scrolled", (pageScroller().scrollTop || 0) > 4);
+  };
+  window.addEventListener("scroll", rememberScroll, { passive: true });
+  document.querySelector(".layout").addEventListener("scroll", rememberScroll, { passive: true });
+  window.addEventListener("storage", (event) => {
+    if (event.key !== CONFIG.storageKey || !event.newValue) return;
+    state.store.load().then((loaded) => {
+      if (!loaded) return;
+      state.doc = loaded.doc;
+      state.revision = loaded.revision;
+      render();
+    }).catch(() => announce("Progress from the other tab could not be read.", true));
+  });
+  let wideTables = window.matchMedia("(min-width: 600px)").matches;
+  window.addEventListener("resize", () => {
+    const skip = document.getElementById("skip-nav");
+    if (skip) skip.href = window.matchMedia("(max-width: 899px)").matches ? "#tab-nav" : "#primary-nav";
+    const nextWide = window.matchMedia("(min-width: 600px)").matches;
+    if (nextWide !== wideTables) {
+      wideTables = nextWide;
+      render();
+    }
+  });
   document.querySelector(".skip[href='#search-input']").addEventListener("click", (event) => {
     if (window.matchMedia("(max-width: 899px)").matches) {
       event.preventDefault();
@@ -497,7 +546,7 @@ function exportProgress() {
   link.href = URL.createObjectURL(blob);
   link.download = "bam-gta6-progress.json";
   link.click();
-  URL.revokeObjectURL(link.href);
+  window.setTimeout(() => URL.revokeObjectURL(link.href), 1500);
   announce("Progress exported.");
 }
 
@@ -525,7 +574,8 @@ async function toggleDone(input) {
     return;
   }
   const doc = setDone(state.doc, id, input.checked);
-  await persist(doc);
+  const saved = await persist(doc);
+  if (!saved) return;
   announce(input.checked ? "Marked done. Progress saved." : "Marked not done. Progress saved.");
   const chapter = record && record.unlock_chapter;
   if (input.checked && chapter && chapter > activeChapter(state.doc)) {
@@ -627,7 +677,8 @@ async function onMainClick(event) {
     const previous = state.doc;
     let doc = state.doc;
     ids.forEach((id) => { doc = setDone(doc, id, true); });
-    await persist(doc);
+    const saved = await persist(doc);
+    if (!saved) return;
     const undo = document.createElement("button");
     undo.type = "button";
     undo.className = "btn";
@@ -691,16 +742,12 @@ function movePin(current, key) {
 }
 
 async function boot() {
+  try {
   state.store = new LocalStore(localStorage, CONFIG.storageKey);
   state.prefs = loadPrefs(localStorage, CONFIG.prefsKey);
   state.reveals = loadReveals(sessionStorage, CONFIG.revealsKey);
-  try {
-    state.data = await loadAll(CONFIG);
-  } catch (error) {
-    document.getElementById("main").innerHTML = `<h1 id="page-title" tabindex="-1">The guide did not load</h1><p class="error-text">Check your connection and reload.</p><p><a href="#/">Home</a></p>`;
-    announce("The guide did not load.", true);
-    return;
-  }
+  state.route = parseHash(location.hash);
+  state.data = await loadForRoute(CONFIG, state.route.path || "/", state.route.itemId);
   const rawText = localStorage.getItem(CONFIG.storageKey);
   let raw = null;
   try { raw = rawText ? JSON.parse(rawText) : null; } catch { raw = null; }
@@ -726,9 +773,13 @@ async function boot() {
     document.querySelector("#confirm-dialog .row-actions").insertBefore(alt, document.getElementById("confirm-ok"));
   }
   bind();
-  state.route = parseHash(location.hash);
   navIntent = "load";
   render();
+  } catch (error) {
+    const main = document.getElementById("main");
+    if (main) main.innerHTML = `<h1 id="page-title" tabindex="-1">The guide did not load</h1><p class="error-text">Check your connection and reload.</p><p><a href="#/">Home</a></p>`;
+    announce("The guide did not load.", true);
+  }
 }
 
 boot();

@@ -1,17 +1,52 @@
 import { fold } from "./format.js";
 import { chapterOf } from "./gating.js";
 
-export async function loadAll(config) {
-  const entries = await Promise.all(Object.entries(config.data).map(async ([key, path]) => {
-    const response = await fetch(path);
-    if (!response.ok) throw new Error(`Could not load ${path}`);
-    return [key, await response.json()];
+const fileCache = new Map();
+
+async function fetchJson(path) {
+  if (fileCache.has(path)) return fileCache.get(path);
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load ${path}`);
+  const data = await response.json();
+  fileCache.set(path, data);
+  return data;
+}
+
+const ROUTE_FILES = {
+  "/": ["items", "cheats", "tips", "leads"],
+  "/cheats": ["cheats", "tips"],
+  "/money": ["tips", "leads"],
+  "/cars": ["tips", "leads"],
+  "/police": ["tips", "leads"],
+  "/leads": ["leads"],
+  "/map": ["items"],
+  "/checklist": ["items"],
+  "/sources": ["items", "cheats", "tips", "leads"],
+  "/search": ["items", "cheats", "tips", "leads"],
+  "/progress": ["items"]
+};
+
+export async function loadForRoute(config, path, itemId, previous) {
+  const keys = new Set(ROUTE_FILES[path] || ["items", "cheats", "tips", "leads"]);
+  if (itemId) ["items", "cheats", "tips", "leads"].forEach((key) => keys.add(key));
+  keys.add("chapters");
+  keys.add("meta");
+  const loaded = {};
+  await Promise.all([...keys].map(async (key) => {
+    loaded[key] = await fetchJson(config.data[key]);
   }));
-  const files = Object.fromEntries(entries);
-  const items = (files.items.items || []).map(prepare);
-  const cheats = (files.cheats.cheats || []).map(prepare);
-  const tips = (files.tips.tips || []).map(prepare);
-  const leads = (files.leads.leads || []).map(prepare);
+  return assemble({ ...(previous && previous.files), ...loaded });
+}
+
+export async function loadAll(config) {
+  return loadForRoute(config, "/sources");
+}
+
+function assemble(files) {
+  const items = ((files.items && files.items.items) || []).map(prepare);
+  const cheats = ((files.cheats && files.cheats.cheats) || []).map(prepare);
+  const tips = ((files.tips && files.tips.tips) || []).map(prepare);
+  const leads = ((files.leads && files.leads.leads) || []).map(prepare);
   const byId = new Map();
   for (const record of [...items, ...cheats, ...tips, ...leads]) {
     if (byId.has(record.id)) console.warn("Duplicate id", record.id);
@@ -25,7 +60,8 @@ export async function loadAll(config) {
     byId,
     chapters: files.chapters,
     meta: files.meta,
-    regionLabels: files.items.regionLabels || []
+    regionLabels: (files.items && files.items.regionLabels) || [],
+    files
   };
 }
 

@@ -1,10 +1,10 @@
-import playwright from "/tmp/node_modules/playwright/index.js";
+import playwright from "playwright";
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const { chromium } = playwright;
 const base = "http://127.0.0.1:8765";
 mkdirSync("/tmp/a11y", { recursive: true });
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: "chrome" });
 const page = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
 const findings = [];
 

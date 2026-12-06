@@ -25,10 +25,13 @@ export const KEY = "bam-gta6-field-guide-progress";
 export function normalize(raw, nowIso = new Date().toISOString()) {
   if (!raw) return emptyDoc(nowIso);
   if (Array.isArray(raw)) raw = { version: 1, doneIds: raw, updated: null };
-  if (raw.version === 2 && raw.entries) return { ...emptyDoc(nowIso), ...raw, entries: { ...raw.entries } };
+  if (raw.version === 2 && raw.entries && typeof raw.entries === "object" && !Array.isArray(raw.entries)) {
+    return finish({ ...emptyDoc(nowIso), ...raw, entries: { ...raw.entries } });
+  }
   const t = raw.updated || "1970-01-01T00:00:00.000Z";           // v1 had one stamp for everything
   const entries = {};
-  for (const id of raw.doneIds || []) if (typeof id === "string" && id) entries[id] = { done: true, t };
+  const ids = Array.isArray(raw.doneIds) ? raw.doneIds : [];
+  for (const id of ids) if (typeof id === "string" && id) entries[id] = { done: true, t };
   return finish({ version: 2, site: "bam-gta6-field-guide", updated: t, entries, chapter: null, owner: null });
 }
 export function emptyDoc(nowIso) { return finish({ version: 2, site: "bam-gta6-field-guide", updated: nowIso, entries: {}, chapter: null, owner: null }); }

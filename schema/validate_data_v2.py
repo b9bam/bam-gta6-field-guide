@@ -53,6 +53,9 @@ def rules(rec, errors, warns, today):
             errors.append(f"{i}: verified needs 2 or more sources")
         elif named < 2 and not nb:
             errors.append(f"{i}: verified needs 2 different domains")
+        quotes = [s.get('evidence', '').strip() for s in src if isinstance(s.get('evidence'), str)]
+        if not any(quotes):
+            errors.append(f"{i}: verified needs an evidence quote from the confirming page")
     if st == 'single_source' and (len(src) != 1 and named != 1):
         errors.append(f"{i}: single_source needs exactly one source domain")
     if st == 'source_missing':
@@ -128,6 +131,29 @@ def main():
             for n in ch['next_ids']:
                 if n not in ids:
                     errors.append(f"chapters.json: next_ids unknown id {n}")
+    meta_path = os.path.join(a.data, 'meta.json')
+    if os.path.exists(meta_path):
+        meta = json.load(open(meta_path))
+        counts = meta.get('counts') or {}
+        loaded = {}
+        for k, (fn, rd, key) in files.items():
+            p = os.path.join(a.data, fn)
+            loaded[k] = json.load(open(p)).get(key, []) if os.path.exists(p) else []
+        all_rows = loaded['items'] + loaded['cheats'] + loaded['tips'] + loaded['leads']
+        expected = {
+            'items': len(loaded['items']),
+            'cheats': len(loaded['cheats']),
+            'tips': len(loaded['tips']),
+            'leads': len(loaded['leads']),
+            'verified': sum(r.get('verification_status') == 'verified' for r in all_rows),
+            'single_source': sum(r.get('verification_status') == 'single_source' for r in all_rows),
+            'rumor': sum(r.get('verification_status') == 'rumor' for r in all_rows),
+            'source_missing': sum(r.get('verification_status') == 'source_missing' for r in all_rows),
+            'needs_backfill': sum(any(s.get('needs_backfill') for s in (r.get('sources') or [])) for r in all_rows),
+        }
+        for key, value in expected.items():
+            if counts.get(key) != value:
+                errors.append(f"meta.json counts.{key} is {counts.get(key)}, data has {value}")
     if a.previous:
         for k, (fn, rd, key) in files.items():
             pp = os.path.join(a.previous, fn)

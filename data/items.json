@@ -65,7 +65,8 @@
     {
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "Get Shirley's Rum. The liquor store is a front for animal trafficking. Go around the left wall into the backyard, deal with the guards."
     },
     {
      "source_name": "Game8",
@@ -198,14 +199,9 @@
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-check-out-mckittrick-farm-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -224,14 +220,9 @@
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-collect-chemicals-for-kyle-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -250,14 +241,9 @@
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-check-on-kyle-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -360,14 +346,9 @@
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-the-final-flush-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -495,7 +476,8 @@
     {
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-climbing-the-cellerichain-mission/",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "She sends the address, in Belville, and it shows on your map."
     }
    ],
    "verification_status": "verified",
@@ -984,7 +966,8 @@
     {
      "source_name": "Game Rant",
      "source_url": "https://gamerant.com/gta-6-where-find-donnie-hat-knife-legendary-variant-location-how-get/",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "You can keep Donnie's hat and his legendary knife variant in GTA 6, but only if you remember his final location."
     },
     {
      "source_name": "Game8",
@@ -1006,7 +989,7 @@
    "grid": null,
    "unlock_chapter": null,
    "unlock": "Free roam. Climb the front gate to reach the garage.",
-   "how": "On the workbench inside the pink garage on Vespucci Island, beside the Bubblegum Growler and Pink Licorice Astron.",
+   "how": "On the workbench inside the pink garage on Vespucci Island, beside two standout cars.",
    "sources": [
     {
      "source_name": "Radar Leonida",
@@ -1072,7 +1055,7 @@
    "grid": "G7",
    "unlock_chapter": null,
    "unlock": "Free roam. The cheat itself unlocks after the story, once the Cheats menu is open.",
-   "how": "Find all 24 Vice City Flamingos cards. Guides place the set in Vice City and nearby districts. Per-card streets are still being added to this guide. Completing the set unlocks the Bubblegum screen filter cheat.",
+   "how": "Find all 24 Vice City Flamingos cards. Guides place the set in Vice City and nearby districts. Per-card streets are still being added to this guide. Completing the set unlocks a screen filter after the story.",
    "sources": [
     {
      "source_name": "GamesRadar",
@@ -1083,7 +1066,8 @@
      "source_name": "PC Gamer",
      "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
+     "published_date": "2026-11-30",
+     "evidence": "PC Gamer lists the Bubblegum screen filter as unlocked by finding all 24 collectible cards for the Vice City Flamingos."
     },
     {
      "source_name": "Polygon",
@@ -1308,7 +1292,8 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/645799",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "The Ascot Queen Bee Paragon can be found parked inside a large property in the southern portion of Waning Sands. You can climb the front gate and take the vehicle parked in front of the house."
     },
     {
      "source_name": "Games.gg",
@@ -1362,7 +1347,8 @@
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-12-04"
+     "published_date": "2026-12-04",
+     "evidence": "If you examine the car photos on the wall then use the date 092319."
     },
     {
      "source_name": "Radar Leonida",
@@ -1455,7 +1441,8 @@
     {
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "Check the mailbox and stash at Jason's house. Put cash in the stash under Jason's bedroom floor."
     },
     {
      "source_name": "Game8",
@@ -1625,13 +1612,14 @@
    "region": "Leonard County",
    "grid": "E7",
    "unlock_chapter": null,
-   "unlock": "Free roam. The Queen Bee next door needs the Key Cloner.",
-   "how": "Southern Waning Sands, Leonard County, a walled waterfront property with a pink house at the south end of the island, near the Flamingo Island label. The Cotton Candy Devanity is in the garage.",
+   "unlock": "Free roam. The standout car next door needs the Key Cloner.",
+   "how": "Southern Waning Sands, Leonard County, a walled waterfront property with a pink house at the south end of the island, near the Flamingo Island label.",
    "sources": [
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/642446",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "The Cotton Candy Devanity is parked inside a garage by the large property with a pink house in Waning Sands. The property is located on the southern end of the island."
     },
     {
      "source_name": "Games.gg",
@@ -1756,7 +1744,8 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-22"
+     "published_date": "2026-11-22",
+     "evidence": "Kenton's treasure dives: purple dive sites off the Keys, after Island Dreams, about $1,400 per wreck early."
     }
    ],
    "verification_status": "verified",
@@ -1777,7 +1766,8 @@
     {
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-06",
+     "evidence": "Selling cars to Moses, Port Gellhorn, Chapter 2, about $1,000 to $2,000 a car."
     },
     {
      "source_name": "Game8",
@@ -1919,7 +1909,8 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-22"
+     "published_date": "2026-11-22",
+     "evidence": "Press both sticks to enter focus mode. On Xbox that is both stick clicks. It highlights cash, loot and the beeping packages from crashes."
     }
    ],
    "verification_status": "verified",
@@ -1986,14 +1977,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-gear-up-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2013,14 +1999,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-just-a-scratch-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2040,14 +2021,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-lab-fees-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2133,14 +2109,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-island-dreams-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2204,14 +2175,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-buck-me-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2231,14 +2197,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-clean-up-after-donnie-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2258,14 +2219,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-down-to-earth-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2285,14 +2241,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-clear-skies-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2334,14 +2285,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-swamped-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2361,14 +2307,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-don-gone-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2388,14 +2329,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-recalibration-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2415,14 +2351,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-tourist-trap-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2442,14 +2373,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-home-sweet-home-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2711,14 +2637,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-thrillbillies-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -2738,14 +2659,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-twist-wrist-smash-grab-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3073,14 +2989,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-caught-slipping-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3122,14 +3033,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-credit-check-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3171,14 +3077,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-sinfrontera-national-bank-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3198,14 +3099,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-security-expert-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3225,14 +3121,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-ride-or-die-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3252,14 +3143,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-company-property-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3279,14 +3165,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-the-missing-link-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3306,14 +3187,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-safe-word-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3333,14 +3209,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-cooties-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3360,14 +3231,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-bricked-up-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3387,14 +3253,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-hidden-charges-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3436,14 +3297,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-ocean-beach-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3463,14 +3319,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-another-life-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3490,14 +3341,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-company-cars-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3517,14 +3363,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-lawyer-up-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3544,14 +3385,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-party-hard-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3571,14 +3407,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-heavy-lifting-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3598,14 +3429,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-photo-shoot-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3625,14 +3451,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-making-gainz-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3652,14 +3473,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-watch-it-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3679,14 +3495,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-cash-injections-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3706,14 +3517,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-amateur-hour-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3733,14 +3539,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-dirty-work-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3760,14 +3561,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-too-much-baggage-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3787,14 +3583,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-adventures-in-babysitting-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3814,14 +3605,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-fresh-evidence-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3841,14 +3627,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-power-play-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3868,14 +3649,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-childs-play-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3895,14 +3671,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-headliners-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3922,14 +3693,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-close-surveillance-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3949,14 +3715,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-delivery-method-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -3976,14 +3737,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-team-building-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4003,14 +3759,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-fully-catered-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4030,14 +3781,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-vcia-takedown-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4079,14 +3825,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-starting-from-zero-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4106,14 +3847,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-bird-in-the-hand-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4133,14 +3869,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-taking-liberties-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4160,14 +3891,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-vc-baby-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4187,14 +3913,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-doggie-bag-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4214,14 +3935,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-operation-savage-glory-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -4241,14 +3957,9 @@
      "source_url": "https://game8.co/games/GTA-6/archives/638071",
      "checked_date": "2026-12-06",
      "published_date": "2026-12-03"
-    },
-    {
-     "source_name": "Output Lag",
-     "source_url": "https://outputlag.com/guides/gta-6-protective-custody-mission/",
-     "checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"

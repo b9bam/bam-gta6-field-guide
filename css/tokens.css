@@ -20,15 +20,8 @@
   --header-h: 72px;
   --tab-h: 64px;
   --rail-w: 220px;
-  --font-body: "Segoe UI", system-ui, Roboto, sans-serif;
-  --font-display: "Roboto Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Segoe UI", system-ui, sans-serif;
+  --font-display: "Arial Narrow", "Segoe UI", system-ui, sans-serif;
   color-scheme: dark;
 }
 
-@font-face {
-  font-family: "Roboto Condensed";
-  src: url("../fonts/RobotoCondensed-VariableFont_wght.ttf") format("truetype");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}

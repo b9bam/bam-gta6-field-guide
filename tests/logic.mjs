@@ -20,6 +20,19 @@ const fromArray = normalize(["npc:mailbox-jasons-house"]);
 assert.equal(fromArray.entries["npc:mailbox-jasons-house"].t, "1970-01-01T00:00:00.000Z");
 assert.deepEqual(fromArray.doneIds, ["npc:mailbox-jasons-house"]);
 
+const rebuilt = normalize({
+  version: 2,
+  site: "bam-gta6-field-guide",
+  updated: "2026-12-06T00:00:00.000Z",
+  entries: { "a:one": { done: true, t: "2026-12-06T00:00:00.000Z" }, "b:two": { done: false, t: "2026-12-06T00:00:00.000Z" } },
+  doneIds: "not-an-array",
+  chapter: null,
+  owner: null
+});
+assert.deepEqual(rebuilt.doneIds, ["a:one"]);
+const guarded = normalize({ version: 1, updated: "2026-12-01T00:00:00.000Z", doneIds: "nope" });
+assert.deepEqual(guarded.doneIds, []);
+
 const saved = setDone(fromV1, "house:party-house", true, "2026-12-06T12:00:00.000Z");
 assert.equal(saved.version, 2);
 assert.ok(saved.doneIds.includes("house:party-house"));
@@ -94,7 +107,7 @@ assert.doesNotMatch(leadsPage, /VERIFIED|UNVERIFIED/);
 assert.ok(leadsPage.indexOf("Scuba suit") < leadsPage.indexOf("Five advanced"));
 const sources = renderPage({ ...state, route: { path: "/sources", params: new URLSearchParams(), itemId: "" } });
 assert.match(sources, /https:\/\/x\.com\/i\/lists\/2129624635427729555/);
-assert.match(sources, /rel="noopener"/);
+assert.match(sources, /rel="noopener noreferrer"/);
 
 const promoted = structuredClone(data);
 promoted.leads[0] = { ...promoted.leads[0], status: "confirmed", verification_status: "verified", confirmed_date: "2026-12-06", promoted_section: "cars", sources: [...promoted.leads[0].sources, { source_name: "Example", source_url: "https://example.com/a", checked_date: "2026-12-06" }] };

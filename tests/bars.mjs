@@ -1,4 +1,4 @@
-import playwright from "/tmp/node_modules/playwright/index.js";
+import playwright from "playwright";
 import { mkdir } from "node:fs/promises";
 
 const { chromium } = playwright;
@@ -7,7 +7,7 @@ const out = "/opt/cursor/artifacts";
 await mkdir(out, { recursive: true });
 
 const routes = ["/#/", "/#/cheats", "/#/guides", "/#/money", "/#/cars", "/#/police", "/#/leads", "/#/map", "/#/checklist", "/#/sources", "/#/adopt", "/#/search?q=car"];
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: "chrome" });
 const page = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
 const problems = [];
 

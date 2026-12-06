@@ -81,7 +81,8 @@ export function card(record, ctx) {
   const rumorLine = record.verification_status === "rumor" ? `<p class="rumor-line">Not confirmed. Treat as a lead.</p>` : "";
   const missingLine = record.verification_status === "source_missing" ? `<p class="rumor-line">Not a fact until it has a source.</p>` : "";
   const shareName = escapeHtml(record.name);
-  return `<article class="card ${checked ? "is-done" : ""}" id="item-${escapeHtml(record.id)}">
+  const idAttr = ctx.withId === false ? "" : ` id="item-${escapeHtml(record.id)}"`;
+  return `<article class="card ${checked ? "is-done" : ""}"${idAttr}>
     <header class="card-head">
       <div>
         <h3 tabindex="-1">${escapeHtml(record.name)}</h3>

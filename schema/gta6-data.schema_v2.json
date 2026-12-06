@@ -24,7 +24,7 @@
         "rumor",
         "source_missing"
       ],
-      "description": "verified: 2 or more independent named sources. single_source: exactly 1 source domain. rumor: social post, video only, or unopened preview. source_missing: no usable source (placeholder source entry)."
+      "description": "verified: a second page on a different domain states the claim, and one source carries an evidence quote from that page. single_source: exactly 1 source domain. rumor: social post, video only, or unopened preview. source_missing: no usable source (placeholder source entry)."
     },
     "Source": {
       "type": "object",
@@ -53,6 +53,12 @@
             }
           ],
           "description": "Canonical https URL of the page opened. null only when verification_status is source_missing, or during migration with needs_backfill true."
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 12,
+          "maxLength": 400,
+          "description": "Quote from this page that states the card's claim. Required on at least one source when verification_status is verified."
         },
         "checked_date": {
           "type": "string",
