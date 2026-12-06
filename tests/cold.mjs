@@ -62,5 +62,37 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 1280, height: 900 
   await page.close();
 }
 
+const chapterPage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+await chapterPage.goto(base + "/#/", { waitUntil: "networkidle" });
+await chapterPage.waitForSelector("input[name='home-chapter'][value='2']");
+await chapterPage.locator("input[name='home-chapter'][value='2']").click();
+await chapterPage.waitForFunction(() => {
+  const title = document.getElementById("page-title");
+  const chip = document.getElementById("chapter-chip");
+  return title && title.textContent.includes("Chapter 2") && chip && chip.textContent.includes("Chapter 2");
+}, null, { timeout: 5000 });
+await chapterPage.close();
+
+const savePage = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+await savePage.goto(base + "/#/checklist", { waitUntil: "networkidle" });
+const group = savePage.locator("details.group").first();
+await group.locator("summary").click();
+const box = group.locator("label.done-check").first();
+await box.waitFor();
+const doneId = await box.locator("input").getAttribute("data-id");
+await savePage.evaluate(() => {
+  const native = Storage.prototype.setItem;
+  localStorage.setItem = function (key, value) {
+    if (String(key) === "bam-gta6-field-guide-progress") {
+      throw new DOMException("The quota has been exceeded.", "QuotaExceededError");
+    }
+    return native.call(this, key, value);
+  };
+});
+await box.click();
+await savePage.waitForFunction(() => document.getElementById("alert-live").textContent.includes("Progress was not saved."), null, { timeout: 5000 });
+assert.equal(await savePage.locator(`input[data-id="${doneId}"]`).isChecked(), false);
+await savePage.close();
+
 await browser.close();
 console.log("cold route tests passed");

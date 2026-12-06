@@ -68,10 +68,16 @@ def rules(rec, errors, warns, today):
             if i.startswith('cheat:'):
                 blob = ' '.join(s.get('evidence') or '' for s in quoted)
                 name = rec.get('name') or ''
-                if name.lower() not in blob.lower():
-                    errors.append(f"{i}: verified cheat evidence must contain the cheat name")
+                parts = re.split(r'\s+', name.strip())
+                title = r'(?<!\w)' + r'\s+'.join(re.escape(part) for part in parts) + r'(?!\w)'
+                if not re.search(title, blob):
+                    errors.append(f"{i}: verified cheat evidence must contain the cheat title as a word")
                 if blob.strip().lower().startswith('to activate'):
                     errors.append(f"{i}: verified cheat evidence must state the claim, not only the button line")
+            for s in quoted:
+                ev = s.get('evidence') or ''
+                if '...' in ev or '…' in ev or '[' in ev or ']' in ev:
+                    errors.append(f"{i}: evidence must be one passage, with no ellipsis or bracketed splice")
     if st == 'single_source' and (len(src) != 1 and named != 1):
         errors.append(f"{i}: single_source needs exactly one source domain")
     if st == 'source_missing':

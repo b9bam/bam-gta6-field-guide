@@ -66,18 +66,9 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Game8",
-     "source_url": "https://game8.co/games/GTA-6/archives/639814",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-24",
-     "evidence": "Three Sheets Liquor is also part of the Get Shirley's Rum mission, so it'd be best to complete that mission before raiding the store. Exit through the back door in the hallway full of caged animals, then talk to the red parrot in that area. It will reveal an additional stash of cash, in a vent behind a nearby generator.",
-     "evidence_url": "https://game8.co/games/GTA-6/archives/639814",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -1060,31 +1051,16 @@
    "region": "Vice City",
    "grid": "G7",
    "unlock_chapter": null,
-   "unlock": "Free roam.",
-   "how": "Find all 24 Vice City Flamingos cards. Guides place the set in Vice City and nearby districts. Per-card streets are still being added to this guide.",
+   "unlock": "The opened page does not name a chapter.",
+   "how": "Find all 24 Vice City Flamingos cards. Per-card streets are still being added to this guide.",
    "sources": [
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "PC Gamer",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-30"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21",
-     "evidence": "Find all 24 collectible cards for the Vice City Flamingos",
-     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -1301,22 +1277,9 @@
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/645799",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Games.gg",
-     "source_url": "https://games.gg/grand-theft-auto-vi/guides/where-to-find-ascot-queen-bee-paragon-gta-6/",
-     "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "GTABase",
-     "source_url": "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
-     "checked_date": "2026-12-06",
-     "evidence": "The Ascot Queen Bee Paragon is a Coupes Car featured in Grand Theft Auto VI. Found parked outside a huge property in Waning Sands, Leonard County.",
-     "evidence_url": "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"
@@ -1730,10 +1693,10 @@
    "name": "Kenton's treasure dives",
    "category": "Activities",
    "region": "Leonida Keys",
-   "grid": "K6",
-   "unlock_chapter": 1,
-   "unlock": "Chapter 1 mission Island Dreams",
-   "how": "After Island Dreams, purple chest icons appear on the map. Output Lag cites about $1,400 for the first wreck and no police. GamesRadar says there are 33 underwater discovery locations in the Kenton treasure hunt.",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "In the Keys.",
+   "how": "Your first wreck pays about $1,400, the first two about $2,400, paid in cash on the spot, and nobody shoots at you.",
    "sources": [
     {
      "source_name": "GamesRadar",
@@ -1753,7 +1716,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "activity:moses-cars",
@@ -1769,18 +1732,9 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06"
-    },
-    {
-     "source_name": "Game8",
-     "source_url": "https://game8.co/games/GTA-6/archives/638560",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19",
-     "evidence": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to either sell cars or register them as personal vehicles.",
-     "evidence_url": "https://game8.co/games/GTA-6/archives/638560",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-06"

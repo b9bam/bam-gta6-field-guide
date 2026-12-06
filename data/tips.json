@@ -38,7 +38,7 @@
    "name": "Finish every main mission",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Cheats do nothing until the story is complete, even if you already know the code. PC Gamer counts 91 story missions.",
+   "body": "Cheat codes do nothing until you have fully cleared the story, even if you already know the code.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -58,7 +58,7 @@
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-21",
-     "evidence": "You won't be able to use them until you have fully cleared the story.",
+     "evidence": "If you're looking for a way to enter cheat codes the moment you start GTA 6, you're going to be disappointed. You won't be able to use them until you have fully cleared the story. Once you finish the game and return to your save file, you'll find a new Cheat tab. Open your Map, tab over to Progression, and scroll to the end to find the Cheats menu.",
      "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -84,18 +84,9 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-21",
-     "evidence": "Open your Map, tab over to Progression, and scroll to the end to find the Cheats menu.",
-     "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "cheats"
    ],
@@ -115,7 +106,7 @@
    "name": "Clear each cheat challenge",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "A pop-up tells you when a cheat unlocks, and the menu swaps the requirement for the code. Progress from before the ending counts.",
+   "body": "A pop-up tells you when a cheat unlocks, and the menu replaces the requirement with the code.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -129,7 +120,7 @@
      "source_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-21",
-     "evidence": "You won't get the actual cheat codes immediately. Each one is locked behind a requirement.",
+     "evidence": "You won't get the actual cheat codes immediately. Each one is locked behind a requirement. That can be as simple as finding a specific car to earn the ability to summon it, or as demanding as having Jason and Lucia hold hands for four hours. Once you clear a condition, a pop-up message will tell you that you've unlocked a new Cheat code, and the unlock requirement in the Cheats menu will be replaced with the code.",
      "evidence_url": "https://www.polygon.com/gta-6-cheat-codes-list-unlock/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -182,10 +173,10 @@
   },
   {
    "id": "tip:cheats-enter-hold",
-   "name": "Hold LB and RB",
+   "name": "Hold LB and RB, assumed on Xbox",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "On the phone home screen, hold LB and RB together. Then enter the D-pad sequence while still holding both.",
+   "body": "Polygon has not tested Xbox. They held the two shoulder buttons on the phone home screen on the console they tested, and they assume the Xbox hold is LB and RB. Enter the D-pad sequence while still holding both.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -225,7 +216,7 @@
    "name": "Enter the sequence",
    "section": "cheats-howto",
    "kind": "step",
-   "body": "Enter the D-pad sequence while holding LB and RB. Read the arrows from left to right. Your Cheats menu is the final word on each code.",
+   "body": "Enter the D-pad sequence while holding LB and RB. Your Cheats menu is the final word on each code.",
    "unlock_chapter": 1,
    "sources": [
     {
@@ -340,18 +331,9 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Game8",
-     "source_url": "https://game8.co/games/GTA-6/archives/639814",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-24",
-     "evidence": "Three Sheets Liquor is also part of the Get Shirley's Rum mission, so it'd be best to complete that mission before raiding the store. Exit through the back door in the hallway full of caged animals, then talk to the red parrot in that area. It will reveal an additional stash of cash, in a vent behind a nearby generator.",
-     "evidence_url": "https://game8.co/games/GTA-6/archives/639814",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -459,18 +441,9 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19",
-     "evidence": "Muggings: You can mug almost any NPC in GTA 6 by knocking them down and looting them, or aiming your gun and using threats. A bit of pocket change won't make you rich, but this quick money-making method is useful in a pinch.",
-     "evidence_url": "https://www.polygon.com/gta-6-how-to-make-money-become-rich-fast-grand-theft-auto/",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -514,18 +487,9 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22"
-    },
-    {
-     "source_name": "Game8",
-     "source_url": "https://game8.co/games/GTA-6/archives/638560",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19",
-     "evidence": "After completing the mission with Moses in Chapter 2, you can bring him vehicles that have no trackers to either sell cars or register them as personal vehicles.",
-     "evidence_url": "https://game8.co/games/GTA-6/archives/638560",
-     "evidence_checked_date": "2026-12-06"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "early-money"
    ],
@@ -943,29 +907,20 @@
   },
   {
    "id": "tip:police-clear-icons",
-   "name": "Clear every heat icon",
+   "name": "Heat icons",
    "section": "police",
    "kind": "step",
-   "body": "Icons under the stars show what the cops know. Fixing one removes that icon at once. The fixes are in the table on this page.",
+   "body": "Heat icons indicate what information the cops have. Wanted levels go up to six stars.",
    "unlock_chapter": 1,
    "sources": [
-    {
-     "source_name": "Polygon",
-     "source_url": "https://www.polygon.com/gta-6-wanted-level-heat-how-to-lower-grand-theft-auto/",
-     "checked_date": "2026-12-06",
-     "published_date": "2026-11-19"
-    },
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
      "checked_date": "2026-12-06",
-     "published_date": "2026-11-23",
-     "evidence": "Wanted Levels in GTA 6 go up to six stars and reflect different statuses, while Heat icons indicate what information the cops have",
-     "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/",
-     "evidence_checked_date": "2026-12-06"
+     "published_date": "2026-11-23"
     }
    ],
-   "verification_status": "verified",
+   "verification_status": "single_source",
    "tags": [
     "heat"
    ],

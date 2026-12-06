@@ -1,6 +1,11 @@
 let announceTimer = 0;
 
-export function announce(doc, message, alert, timers = { set: setTimeout, clear: clearTimeout }) {
+const defaultTimers = {
+  set: (fn, ms) => globalThis.setTimeout(fn, ms),
+  clear: (id) => globalThis.clearTimeout(id)
+};
+
+export function announce(doc, message, alert, timers = defaultTimers) {
   const status = doc.getElementById("status-live");
   const alertEl = doc.getElementById("alert-live");
   timers.clear(announceTimer);
