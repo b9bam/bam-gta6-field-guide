@@ -10,13 +10,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_UP",
@@ -53,13 +46,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_UP",
@@ -87,7 +73,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Drunk Instantly makes you and your partner drunk. To unlock: Spend $2,500 on alcohol.",
+     "evidence": "Drunk Instantly makes you and your partner drunk. To unlock: Spend $2,500 on alcohol. To activate on D-pad: Up, Left, Right, Up, Up, Left, Right, Up, Left, Right",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -111,13 +97,6 @@
    "unlock": "Lose a 3-star Wanted Level 25 times",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -156,13 +135,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -187,7 +159,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Raise Wanted Level Raises your Wanted Level across the map. To unlock: Lose a 3-star Wanted Level 50 times.",
+     "evidence": "Raise Wanted Level Raises your Wanted Level across the map. To unlock: Lose a 3-star Wanted Level 50 times. To activate on D-pad: Left, Down, Right, Down, Up, Right, Up",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -211,13 +183,6 @@
    "unlock": "Complete the story",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -260,13 +225,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -302,13 +260,6 @@
    "unlock": "Complete 50 skydives or base jumps from 300 feet or higher",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -346,13 +297,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -380,7 +324,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Body Armor Adds body armor to your loadout. To unlock: Complete 100 GTA 6 workouts.",
+     "evidence": "Body Armor Adds body armor to your loadout. To unlock: Complete 100 GTA 6 workouts. To activate on D-pad: Down, Up, Left, Up, Up, Up, Up, Up, Down, Down",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -404,13 +348,6 @@
    "unlock": "Get 1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -447,13 +384,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_RIGHT",
@@ -488,13 +418,6 @@
    "unlock": "Win 25 Bronze medals or higher at shooting ranges (PC Gamer says 20)",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -534,13 +457,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -568,7 +484,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Infinite Ammo Ammo never runs out. To unlock: Win 25 Silver medals or higher at shooting ranges.",
+     "evidence": "Infinite Ammo Ammo never runs out. To unlock: Win 25 Silver medals or higher at shooting ranges. To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Down, Down, Down",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -592,13 +508,6 @@
    "unlock": "Win 25 Gold medals at shooting ranges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -627,7 +536,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "No Reload Ammo never runs out with no need to reload. To unlock: Win 25 Gold medals at shooting ranges.",
+     "evidence": "No Reload Ammo never runs out with no need to reload. To unlock: Win 25 Gold medals at shooting ranges. To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Down, Down, Up",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -651,13 +560,6 @@
    "unlock": "Throw 100 grenades",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -685,7 +587,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "All Explosive Weapons Adds all explosive weapons to your loadout with full ammo. To unlock: Throw 100 grenades.",
+     "evidence": "All Explosive Weapons Adds all explosive weapons to your loadout with full ammo. To unlock: Throw 100 grenades. To activate on D-pad: Right, Up, Left, Up, Right, Up, Left, Up, Left",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -709,13 +611,6 @@
    "unlock": "Burn 100 enemies with fire damage",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -754,13 +649,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -787,7 +675,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Exploding Bottles All bottles explode when damaged. To unlock: Throw 100 molotovs.",
+     "evidence": "Exploding Bottles All bottles explode when damaged. To unlock: Throw 100 molotovs. To activate on D-pad: Down, Up, Left, Left, Right, Down, Down, Up, Left",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -812,13 +700,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -846,7 +727,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Explosive Shotgun Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. To unlock: Hit 100 enemies with explosive damage.",
+     "evidence": "Explosive Shotgun Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. To unlock: Hit 100 enemies with explosive damage. To activate on D-pad: Down, Up, Right, Down, Left, Down, Up, Right, Down, Left",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -870,13 +751,6 @@
    "unlock": "Blow up 100 vehicles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -916,13 +790,6 @@
    "unlock": "Complete the story",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -964,13 +831,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1010,13 +870,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1043,7 +896,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Vehicle Force Vehicle collisions launch targets. To unlock: Kill 25 enemies (or civilians) with a vehicle.",
+     "evidence": "Vehicle Force Vehicle collisions launch targets. To unlock: Kill 25 enemies (or civilians) with a vehicle. To activate on D-pad: Down, Up, Left, Left, Right, Down, Left, Up, Down",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1067,13 +920,6 @@
    "unlock": "Find 10 collectible watches",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1109,13 +955,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1150,13 +989,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -1181,7 +1013,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Cycle Weather Adjusts the weather conditions. To unlock: Reveal the entire map.",
+     "evidence": "Cycle Weather Adjusts the weather conditions. To unlock: Reveal the entire map. To activate on D-pad: Down, Right, Up, Down, Right, Up, Right",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1205,13 +1037,6 @@
    "unlock": "Discover the Interstate Ambulance in the Progress menu",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1248,13 +1073,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1289,13 +1107,6 @@
    "unlock": "Complete all combat challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1332,13 +1143,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1374,13 +1178,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1406,7 +1203,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Maibatsu Boomazoom Spawns a Maibatsu Boomazoom at your current location. To unlock: Complete 5 shopping challenges.",
+     "evidence": "Maibatsu Boomazoom Spawns a Maibatsu Boomazoom at your current location. To unlock: Complete 5 shopping challenges. To activate on D-pad: Left, Up, Right, Down, Left, Left, Up, Left",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1430,13 +1227,6 @@
    "unlock": "Complete all exploration challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1473,13 +1263,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1514,13 +1297,6 @@
    "unlock": "Complete all vehicle challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1557,13 +1333,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1599,13 +1368,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1631,7 +1393,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "MTL Pumper Spawns an MTL Pumper. To unlock: Discover the MTL Pumper in the Progress menu.",
+     "evidence": "MTL Pumper Spawns an MTL Pumper. To unlock: Discover the MTL Pumper in the Progress menu. To activate on D-pad: Left, Up, Right, Down, Left, Right, Right, Up",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1655,13 +1417,6 @@
    "unlock": "Complete 5 sports challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1698,13 +1453,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1740,13 +1488,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1772,7 +1513,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "HVY Bulldozer Spawns an HVY Bulldozer. To unlock: Discover the HVY Bulldozer in the Progress menu.",
+     "evidence": "HVY Bulldozer Spawns an HVY Bulldozer. To unlock: Discover the HVY Bulldozer in the Progress menu. To activate on D-pad: Left, Up, Right, Down, Left, Right, Right, Down",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -1796,13 +1537,6 @@
    "unlock": "Complete 5 vehicle challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1839,13 +1573,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1880,13 +1607,6 @@
    "unlock": "Complete all survival challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -1923,13 +1643,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -1964,13 +1677,6 @@
    "unlock": "Complete 5 exploration challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2007,13 +1713,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -2048,13 +1747,6 @@
    "unlock": "Complete all shopping challenges",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2091,13 +1783,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_LEFT",
@@ -2132,13 +1817,6 @@
    "unlock": "Spend 4 hours holding hands",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2177,13 +1855,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2221,13 +1892,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2255,7 +1919,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Pinhole Applies a pinhole camera filter. To unlock: Clear 25 gang operations with your partner.",
+     "evidence": "Pinhole Applies a pinhole camera filter. To unlock: Clear 25 gang operations with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Up, Down",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2279,13 +1943,6 @@
    "unlock": "Discover all 16 Girlypop Vehicles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2324,13 +1981,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2368,13 +2018,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2402,7 +2045,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Cataclysm Fills the world with murky smoke. To unlock: Discover Martha's Vamos in the Progress menu.",
+     "evidence": "Cataclysm Fills the world with murky smoke. To unlock: Discover Martha's Vamos in the Progress menu. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Right",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2426,13 +2069,6 @@
    "unlock": "Complete 50 activities with your partner",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2461,7 +2097,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Videotape Applies a videotape-style filter. To unlock: Complete 50 activities with your partner.",
+     "evidence": "Videotape Applies a videotape-style filter. To unlock: Complete 50 activities with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Down",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2485,13 +2121,6 @@
    "unlock": "Make $500,000 selling vehicles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2520,7 +2149,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Dark Mirror Flips the world upside down and turns it black. To unlock: Make $500,000 selling vehicles.",
+     "evidence": "Dark Mirror Flips the world upside down and turns it black. To unlock: Make $500,000 selling vehicles. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Left",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2544,13 +2173,6 @@
    "unlock": "Survive 6 minutes with a 6-star Wanted Level",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2589,13 +2211,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2623,7 +2238,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Dollhouse Applies a vivid filter with a narrow aspect ratio. To unlock: Spend 8 hours with your partner.",
+     "evidence": "Dollhouse Applies a vivid filter with a narrow aspect ratio. To unlock: Spend 8 hours with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Down, Right",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2647,13 +2262,6 @@
    "unlock": "Find all 24 collectible cards for the Vice City Flamingos",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2692,13 +2300,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2735,13 +2336,6 @@
    "unlock": "Catch 100 fish",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2780,13 +2374,6 @@
    "unlock_chapter": 6,
    "input": [
     {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
-    {
      "mode": "press",
      "buttons": [
       "DPAD_DOWN",
@@ -2814,7 +2401,7 @@
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-27",
-     "evidence": "Faded Glory Applies a color CRT TV filter. To unlock: Rob 50 stores with your partner.",
+     "evidence": "Faded Glory Applies a color CRT TV filter. To unlock: Rob 50 stores with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Left, Right",
      "evidence_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
      "evidence_checked_date": "2026-12-06"
     },
@@ -2838,13 +2425,6 @@
    "unlock": "Make $250,000 selling collectibles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [
@@ -2882,13 +2462,6 @@
    "unlock": "Steal 100 cop vehicles",
    "unlock_chapter": 6,
    "input": [
-    {
-     "mode": "hold",
-     "buttons": [
-      "LB",
-      "RB"
-     ]
-    },
     {
      "mode": "press",
      "buttons": [

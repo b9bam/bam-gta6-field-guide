@@ -94,6 +94,7 @@ export function card(record, ctx) {
       </div>
     </header>
     ${renderInput(record.input, ctx.showNames)}
+    ${record.id.startsWith("cheat:") ? `<p class="hint">Enter while holding LB + RB, see <a href="#/cheats">How to enter</a></p>` : ""}
     ${body ? `<p class="card-body">${escapeHtml(body)}</p>` : ""}
     ${note}
     ${tested}

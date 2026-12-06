@@ -336,7 +336,7 @@ function renderCheats(state) {
   const notes = spoilersOpen ? state.data.cheats.filter((cheat) => cheat.note) : [];
   return `<h1 id="page-title" tabindex="-1">Cheats</h1>
     ${chapterPrompt(state)}
-    ${callouts.map((tip) => `<aside class="callout"><h2>${escapeHtml(tip.name)}</h2><p>${escapeHtml(tip.body)}</p></aside>`).join("")}
+    ${callouts.map((tip) => `<aside class="callout"><h2>${escapeHtml(tip.name)}</h2><p>${escapeHtml(tip.body)}</p>${badge(tip.verification_status)}</aside>`).join("")}
     <h2>How to unlock</h2>
     <ol class="stack">${unlocks.map((tip) => `<li class="card"><strong>${escapeHtml(tip.name)}</strong><p>${escapeHtml(tip.body)}</p>${renderInput(tip.input, state.prefs.showButtonNames)}${badge(tip.verification_status)}</li>`).join("")}</ol>
     <h2>How to enter</h2>

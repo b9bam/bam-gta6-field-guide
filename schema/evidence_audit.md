@@ -2,7 +2,7 @@
 
 Checked 2026-12-06 against head data on this branch. A verified card may assert only facts that appear in its one stored passage. The passage is the `evidence` string, copied from `evidence_url`, with no ellipsis and no text joined from another section.
 
-What was checked on each card: the title, the unlock line, the how or body, and any note. A number, place, name, step, or condition in those fields has to show up in that passage. Filing labels that are not a claim about the game world are called out and are not treated as extra facts: cheat type (Player, Combat, Vehicle, Environment, Screen filter), the chapter-6 gate shown as Story complete, and the button glyphs. The glyphs are the input row. The passage states the cheat's name, effect, and unlock. A note that says two outlets disagree is allowed only on a single-source row, so those two cheats were demoted.
+What was checked on each card: the title, the unlock line, the how or body, and any note. A number, place, name, step, or condition in those fields has to show up in that passage. Filing labels that are not a claim about the game world are called out and are not treated as extra facts: cheat type (Player, Combat, Vehicle, Environment, Screen filter) and the chapter-6 gate shown as Story complete. The cheat button row is only the D-pad sequence in the quote. Holding LB and RB is a hint on the card, not part of the cheat data or the verified claim. A note that says two outlets disagree is allowed only on a single-source row, so those two cheats were demoted.
 
 ## The twelve rows from this review
 
@@ -63,7 +63,7 @@ Passage, Output Lag: "Kenton's treasure dives in the Keys. Your first wreck pays
 
 ### cheat:drunk
 
-Passage, GamesRadar: "Drunk Instantly makes you and your partner drunk. To unlock: Spend $2,500 on alcohol."
+Passage, GamesRadar: "Drunk Instantly makes you and your partner drunk. To unlock: Spend $2,500 on alcohol. To activate on D-pad: Up, Left, Right, Up, Up, Left, Right, Up, Left, Right"
 
 | Fact | In the passage |
 |---|---|
@@ -73,7 +73,7 @@ Passage, GamesRadar: "Drunk Instantly makes you and your partner drunk. To unloc
 
 ### cheat:raise-wanted-level
 
-Passage: "Raise Wanted Level Raises your Wanted Level across the map. To unlock: Lose a 3-star Wanted Level 50 times."
+Passage, GamesRadar: "Raise Wanted Level Raises your Wanted Level across the map. To unlock: Lose a 3-star Wanted Level 50 times. To activate on D-pad: Left, Down, Right, Down, Up, Right, Up"
 
 | Fact | In the passage |
 |---|---|
@@ -82,7 +82,7 @@ Passage: "Raise Wanted Level Raises your Wanted Level across the map. To unlock:
 
 ### cheat:body-armor
 
-Passage: "Body Armor Adds body armor to your loadout. To unlock: Complete 100 GTA 6 workouts."
+Passage, GamesRadar: "Body Armor Adds body armor to your loadout. To unlock: Complete 100 GTA 6 workouts. To activate on D-pad: Down, Up, Left, Up, Up, Up, Up, Up, Down, Down"
 
 | Fact | In the passage |
 |---|---|
@@ -91,7 +91,7 @@ Passage: "Body Armor Adds body armor to your loadout. To unlock: Complete 100 GT
 
 ### cheat:infinite-ammo
 
-Passage: "Infinite Ammo Ammo never runs out. To unlock: Win 25 Silver medals or higher at shooting ranges."
+Passage, GamesRadar: "Infinite Ammo Ammo never runs out. To unlock: Win 25 Silver medals or higher at shooting ranges. To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Down, Down, Down"
 
 | Fact | In the passage |
 |---|---|
@@ -100,7 +100,7 @@ Passage: "Infinite Ammo Ammo never runs out. To unlock: Win 25 Silver medals or 
 
 ### cheat:no-reload
 
-Passage: "No Reload Ammo never runs out with no need to reload. To unlock: Win 25 Gold medals at shooting ranges."
+Passage, GamesRadar: "No Reload Ammo never runs out with no need to reload. To unlock: Win 25 Gold medals at shooting ranges. To activate on D-pad: Down, Up, Right, Down, Left, Left, Up, Down, Down, Up"
 
 | Fact | In the passage |
 |---|---|
@@ -109,7 +109,7 @@ Passage: "No Reload Ammo never runs out with no need to reload. To unlock: Win 2
 
 ### cheat:all-explosive-weapons
 
-Passage: "All Explosive Weapons Adds all explosive weapons to your loadout with full ammo. To unlock: Throw 100 grenades."
+Passage, GamesRadar: "All Explosive Weapons Adds all explosive weapons to your loadout with full ammo. To unlock: Throw 100 grenades. To activate on D-pad: Right, Up, Left, Up, Right, Up, Left, Up, Left"
 
 | Fact | In the passage |
 |---|---|
@@ -118,7 +118,7 @@ Passage: "All Explosive Weapons Adds all explosive weapons to your loadout with 
 
 ### cheat:exploding-bottles
 
-Passage: "Exploding Bottles All bottles explode when damaged. To unlock: Throw 100 molotovs."
+Passage, GamesRadar: "Exploding Bottles All bottles explode when damaged. To unlock: Throw 100 molotovs. To activate on D-pad: Down, Up, Left, Left, Right, Down, Down, Up, Left"
 
 | Fact | In the passage |
 |---|---|
@@ -127,7 +127,7 @@ Passage: "Exploding Bottles All bottles explode when damaged. To unlock: Throw 1
 
 ### cheat:explosive-shotgun
 
-Passage: "Explosive Shotgun Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. To unlock: Hit 100 enemies with explosive damage."
+Passage, GamesRadar: "Explosive Shotgun Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells. To unlock: Hit 100 enemies with explosive damage. To activate on D-pad: Down, Up, Right, Down, Left, Down, Up, Right, Down, Left"
 
 | Fact | In the passage |
 |---|---|
@@ -136,7 +136,7 @@ Passage: "Explosive Shotgun Adds a Mason & Keen Shortstraw to your loadout that 
 
 ### cheat:vehicle-force
 
-Passage: "Vehicle Force Vehicle collisions launch targets. To unlock: Kill 25 enemies (or civilians) with a vehicle."
+Passage, GamesRadar: "Vehicle Force Vehicle collisions launch targets. To unlock: Kill 25 enemies (or civilians) with a vehicle. To activate on D-pad: Down, Up, Left, Left, Right, Down, Left, Up, Down"
 
 | Fact | In the passage |
 |---|---|
@@ -145,7 +145,7 @@ Passage: "Vehicle Force Vehicle collisions launch targets. To unlock: Kill 25 en
 
 ### cheat:cycle-weather
 
-Passage: "Cycle Weather Adjusts the weather conditions. To unlock: Reveal the entire map."
+Passage, GamesRadar: "Cycle Weather Adjusts the weather conditions. To unlock: Reveal the entire map. To activate on D-pad: Down, Right, Up, Down, Right, Up, Right"
 
 | Fact | In the passage |
 |---|---|
@@ -154,7 +154,7 @@ Passage: "Cycle Weather Adjusts the weather conditions. To unlock: Reveal the en
 
 ### cheat:maibatsu-boomazoom
 
-Passage: "Maibatsu Boomazoom Spawns a Maibatsu Boomazoom at your current location. To unlock: Complete 5 shopping challenges."
+Passage, GamesRadar: "Maibatsu Boomazoom Spawns a Maibatsu Boomazoom at your current location. To unlock: Complete 5 shopping challenges. To activate on D-pad: Left, Up, Right, Down, Left, Left, Up, Left"
 
 | Fact | In the passage |
 |---|---|
@@ -163,7 +163,7 @@ Passage: "Maibatsu Boomazoom Spawns a Maibatsu Boomazoom at your current locatio
 
 ### cheat:mtl-pumper
 
-Passage: "MTL Pumper Spawns an MTL Pumper. To unlock: Discover the MTL Pumper in the Progress menu."
+Passage, GamesRadar: "MTL Pumper Spawns an MTL Pumper. To unlock: Discover the MTL Pumper in the Progress menu. To activate on D-pad: Left, Up, Right, Down, Left, Right, Right, Up"
 
 | Fact | In the passage |
 |---|---|
@@ -172,7 +172,7 @@ Passage: "MTL Pumper Spawns an MTL Pumper. To unlock: Discover the MTL Pumper in
 
 ### cheat:hvy-bulldozer
 
-Passage: "HVY Bulldozer Spawns an HVY Bulldozer. To unlock: Discover the HVY Bulldozer in the Progress menu."
+Passage, GamesRadar: "HVY Bulldozer Spawns an HVY Bulldozer. To unlock: Discover the HVY Bulldozer in the Progress menu. To activate on D-pad: Left, Up, Right, Down, Left, Right, Right, Down"
 
 | Fact | In the passage |
 |---|---|
@@ -181,7 +181,7 @@ Passage: "HVY Bulldozer Spawns an HVY Bulldozer. To unlock: Discover the HVY Bul
 
 ### cheat:pinhole
 
-Passage: "Pinhole Applies a pinhole camera filter. To unlock: Clear 25 gang operations with your partner."
+Passage, GamesRadar: "Pinhole Applies a pinhole camera filter. To unlock: Clear 25 gang operations with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Up, Down"
 
 | Fact | In the passage |
 |---|---|
@@ -190,7 +190,7 @@ Passage: "Pinhole Applies a pinhole camera filter. To unlock: Clear 25 gang oper
 
 ### cheat:cataclysm
 
-Passage: "Cataclysm Fills the world with murky smoke. To unlock: Discover Martha's Vamos in the Progress menu."
+Passage, GamesRadar: "Cataclysm Fills the world with murky smoke. To unlock: Discover Martha's Vamos in the Progress menu. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Right"
 
 | Fact | In the passage |
 |---|---|
@@ -199,7 +199,7 @@ Passage: "Cataclysm Fills the world with murky smoke. To unlock: Discover Martha
 
 ### cheat:videotape
 
-Passage: "Videotape Applies a videotape-style filter. To unlock: Complete 50 activities with your partner."
+Passage, GamesRadar: "Videotape Applies a videotape-style filter. To unlock: Complete 50 activities with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Down"
 
 | Fact | In the passage |
 |---|---|
@@ -208,7 +208,7 @@ Passage: "Videotape Applies a videotape-style filter. To unlock: Complete 50 act
 
 ### cheat:dark-mirror
 
-Passage: "Dark Mirror Flips the world upside down and turns it black. To unlock: Make $500,000 selling vehicles."
+Passage, GamesRadar: "Dark Mirror Flips the world upside down and turns it black. To unlock: Make $500,000 selling vehicles. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Right, Left"
 
 | Fact | In the passage |
 |---|---|
@@ -217,7 +217,7 @@ Passage: "Dark Mirror Flips the world upside down and turns it black. To unlock:
 
 ### cheat:dollhouse
 
-Passage: "Dollhouse Applies a vivid filter with a narrow aspect ratio. To unlock: Spend 8 hours with your partner."
+Passage, GamesRadar: "Dollhouse Applies a vivid filter with a narrow aspect ratio. To unlock: Spend 8 hours with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Down, Right"
 
 | Fact | In the passage |
 |---|---|
@@ -226,7 +226,7 @@ Passage: "Dollhouse Applies a vivid filter with a narrow aspect ratio. To unlock
 
 ### cheat:faded-glory
 
-Passage: "Faded Glory Applies a color CRT TV filter. To unlock: Rob 50 stores with your partner."
+Passage, GamesRadar: "Faded Glory Applies a color CRT TV filter. To unlock: Rob 50 stores with your partner. To activate on D-pad: Down, Down, Up, Right, Right, Up, Left, Left, Left, Right"
 
 | Fact | In the passage |
 |---|---|
