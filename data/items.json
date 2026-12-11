@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-05",
+ "updated": "2026-12-11",
  "regionLabels": [
   {
    "name": "Mount Kalaga",
@@ -470,7 +470,7 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-climbing-the-cellerichain-mission/",
      "checked_date": "2026-12-06",
-     "evidence": "Climbing the Cellerichain opens Andy\u2019s Cellerica strand, Lucia\u2019s only character-locked side story. The call comes in Chapter 3, after Top Billing and before First Impressions. Andy asks if Lucia even read her text, says she has a new house thanks to Cellerica and wants help with \u201csome deliveries.\u201d She sends the address, in Belville, and it shows on your map.",
+     "evidence": "Climbing the Cellerichain opens Andy’s Cellerica strand, Lucia’s only character-locked side story. The call comes in Chapter 3, after Top Billing and before First Impressions. Andy asks if Lucia even read her text, says she has a new house thanks to Cellerica and wants help with “some deliveries.” She sends the address, in Belville, and it shows on your map.",
      "evidence_url": "https://outputlag.com/guides/gta-6-climbing-the-cellerichain-mission/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -1188,14 +1188,14 @@
     {
      "source_name": "Games.gg",
      "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-23"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-11"
   },
   {
    "id": "car:casanova-gold-suv",
@@ -1210,14 +1210,14 @@
     {
      "source_name": "Games.gg",
      "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-23"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-11"
   },
   {
    "id": "car:crimson-palms-gold",
@@ -1232,14 +1232,14 @@
     {
      "source_name": "Games.gg",
      "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-23"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-11"
   },
   {
    "id": "car:fountain-mansion-supercars",
@@ -1254,14 +1254,14 @@
     {
      "source_name": "Games.gg",
      "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-23"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-11"
   },
   {
    "id": "car:queen-bee-paragon",
@@ -1408,7 +1408,7 @@
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
-     "evidence": "He pays later, so check the mailbox and stash at Jason\u2019s house.",
+     "evidence": "He pays later, so check the mailbox and stash at Jason’s house.",
      "evidence_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -1699,7 +1699,7 @@
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "checked_date": "2026-12-06",
      "published_date": "2026-11-22",
-     "evidence": "Kenton\u2019s treasure dives in the Keys. Your first wreck pays about $1,400, the first two about $2,400, paid in cash on the spot, and nobody shoots at you.",
+     "evidence": "Kenton’s treasure dives in the Keys. Your first wreck pays about $1,400, the first two about $2,400, paid in cash on the spot, and nobody shoots at you.",
      "evidence_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
      "evidence_checked_date": "2026-12-06"
     }
@@ -3927,6 +3927,28 @@
    "tags": [],
    "added": "2026-12-05",
    "updated": "2026-12-05"
+  },
+  {
+   "id": "car:royal-ruby-emerus",
+   "name": "Royal Ruby Emerus",
+   "category": "Rare cars",
+   "region": "Vice City",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Free roam. Basecamp says no key and no tracker.",
+   "how": "At Vespucci Mansion on Vespucci Island. Basecamp says it sits in the small garage at the entrance, off Neptune Circle, and guards watch the front gate.",
+   "sources": [
+    {
+     "source_name": "Basecamp",
+     "source_url": "https://gta6basecamp.com/guides/gta-6-rare-cars/",
+     "checked_date": "2026-12-11",
+     "published_date": "2026-12-08"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2026-12-11",
+   "updated": "2026-12-11"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-05",
+ "updated": "2026-12-11",
  "leads": [
   {
    "id": "lead:scuba-suit-outfit-swap-loses-a-store-robbery-wanted-level",
@@ -12,7 +12,7 @@
     {
      "source_name": "X, @VGTimes",
      "source_url": "https://x.com/VGTimes/status/2129290732670492841",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-12-05",
      "source_type": "social"
     }
@@ -20,7 +20,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-12-05",
    "confirmed_date": null,
@@ -31,12 +31,12 @@
    "name": "Seaspray Emerus",
    "unlock_chapter": null,
    "posted": "2026-12-05",
-   "detail": "hrplays7: waterfront villa in Capri Sound, northwest Capri, and it has an Advanced Tracker. Posted today, almost no engagement.",
+   "detail": "hrplays7: waterfront villa in Capri Sound, northwest Capri, and it has an Advanced Tracker. Posted today, almost no engagement. KS Gaming Media also lists a waterfront villa garage on Capri's northwest tip by Capri Sound, but does not mention the tracker. Still one account of the tracker.",
    "sources": [
     {
      "source_name": "X, @hrplays7",
      "source_url": "https://x.com/hrplays7/status/2129238220873556395",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-12-05",
      "source_type": "social"
     }
@@ -44,7 +44,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-12-05",
    "confirmed_date": null,
@@ -60,7 +60,7 @@
     {
      "source_name": "X, @halt_addicted",
      "source_url": "https://x.com/halt_addicted/status/2128437088982913154",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-12-03",
      "source_type": "social"
     }
@@ -68,7 +68,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-12-03",
    "confirmed_date": null,
@@ -84,7 +84,7 @@
     {
      "source_name": "X, @Complex",
      "source_url": "https://x.com/Complex/status/2128444145203028275",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-12-03",
      "source_type": "social"
     }
@@ -92,7 +92,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-12-03",
    "confirmed_date": null,
@@ -108,7 +108,7 @@
     {
      "source_name": "X, @MurkyGTA",
      "source_url": "https://x.com/MurkyGTA/status/2128113480544755826",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-12-02",
      "source_type": "social"
     }
@@ -116,7 +116,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-12-02",
    "confirmed_date": null,
@@ -127,23 +127,32 @@
    "name": "Purple Drank Emerus location",
    "unlock_chapter": null,
    "posted": "2026-12-01",
-   "detail": "IGotAssets, video. GameSpot confirms the Purple Drank Emerus exists but gives no spot.",
+   "detail": "IGotAssets, video. Game8 now states the location: Chatfield Storage and Logistics at Waxman Island. GameSpot also confirms the car exists.",
    "sources": [
     {
      "source_name": "X, @IGotAssets",
      "source_url": "https://x.com/IGotAssets/status/2127585883675103436",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-12-01",
      "source_type": "social"
+    },
+    {
+     "source_name": "Game8",
+     "source_url": "https://game8.co/games/GTA-6/archives/642434",
+     "checked_date": "2026-12-11",
+     "published_date": "2026-12-02",
+     "evidence": "the Purple Drank Emerus in Chatfield Storage and Logistics at Waxman Island",
+     "evidence_url": "https://game8.co/games/GTA-6/archives/642434",
+     "evidence_checked_date": "2026-12-11"
     }
    ],
-   "verification_status": "rumor",
+   "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
-   "status": "unconfirmed",
+   "updated": "2026-12-11",
+   "status": "confirmed",
    "added_date": "2026-12-01",
-   "confirmed_date": null,
+   "confirmed_date": "2026-12-11",
    "promoted_section": null
   },
   {
@@ -156,7 +165,7 @@
     {
      "source_name": "X, @halt_addicted",
      "source_url": "https://x.com/halt_addicted/status/2127355942198980899",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-30",
      "source_type": "social"
     }
@@ -164,7 +173,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-11-30",
    "confirmed_date": null,
@@ -180,7 +189,7 @@
     {
      "source_name": "X, @dpjsc08",
      "source_url": "https://x.com/dpjsc08/status/2127461509353664554",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-30",
      "source_type": "social"
     }
@@ -188,7 +197,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-11-30",
    "confirmed_date": null,
@@ -204,7 +213,7 @@
     {
      "source_name": "X, @SH00T_",
      "source_url": "https://x.com/SH00T_/status/2127536400316956973",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-11",
      "published_date": "2026-11-30",
      "source_type": "social"
     }
@@ -212,9 +221,33 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "status": "unconfirmed",
    "added_date": "2026-11-30",
+   "confirmed_date": null,
+   "promoted_section": null
+  },
+  {
+   "id": "lead:devils-rope-gauntlet-at-hog-stars-garage",
+   "name": "Devil's Rope Gauntlet at Hog Stars Garage in Ambrosia",
+   "unlock_chapter": null,
+   "posted": "2026-12-07",
+   "detail": "GTA6NewsHub, 2,549 likes. Says windows resist gunfire and it costs $8,500 to register. The linked guide names a different place (the Final Chapter clubhouse in Ambrosia), so the spot is not settled.",
+   "sources": [
+    {
+     "source_name": "X, @GTA6NewsHub",
+     "source_url": "https://x.com/GTA6NewsHub/status/2130072710571069657",
+     "checked_date": "2026-12-11",
+     "published_date": "2026-12-07",
+     "source_type": "social"
+    }
+   ],
+   "verification_status": "rumor",
+   "tags": [],
+   "added": "2026-12-11",
+   "updated": "2026-12-11",
+   "status": "unconfirmed",
+   "added_date": "2026-12-11",
    "confirmed_date": null,
    "promoted_section": null
   }
