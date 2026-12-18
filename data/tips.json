@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "tips": [
   {
    "id": "tip:cheats-save-first",
@@ -1812,23 +1812,23 @@
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-08"
     },
     {
      "source_name": "IGN",
      "source_url": "https://me.ign.com/en/grand-theft-auto-vi/250311/gta-6-infinite-money-glitch-seemingly-removed-in-latest-update",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-08"
     },
     {
      "source_name": "VICE",
      "source_url": "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-08",
      "evidence": "No, the GTA 6 money glitch no longer works after the December 8 update. You can still drop your stash bag and pick it back up, but the cash, drugs, and jewelry inside stay at the same amounts and no longer duplicate.",
      "evidence_url": "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
-     "evidence_checked_date": "2026-12-11"
+     "evidence_checked_date": "2026-12-18"
     }
    ],
    "verification_status": "verified",
@@ -1837,7 +1837,7 @@
     "glitch"
    ],
    "added": "2026-12-11",
-   "updated": "2026-12-11"
+   "updated": "2026-12-18"
   },
   {
    "id": "tip:money-stash-bag-handover-glitch",
@@ -1850,17 +1850,17 @@
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-11-30"
     },
     {
      "source_name": "Games.gg",
      "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-09",
      "evidence": "The new money glitch after patch 1.003.001 in Grand Theft Auto 6 doubles a stash bag's value when you select Hand Over Bag twice in a row while taking cover next to your partner.",
      "evidence_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/",
-     "evidence_checked_date": "2026-12-11"
+     "evidence_checked_date": "2026-12-18"
     }
    ],
    "verification_status": "verified",
@@ -1869,7 +1869,7 @@
     "patch-risk"
    ],
    "added": "2026-12-11",
-   "updated": "2026-12-11"
+   "updated": "2026-12-18"
   },
   {
    "id": "tip:money-stash-bag-handover-steps",
@@ -1882,7 +1882,7 @@
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-11-30"
     }
    ],
@@ -1892,7 +1892,7 @@
     "patch-risk"
    ],
    "added": "2026-12-11",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "details": "Stand a little away from the cover, such as a low wall or a car, so RB makes your character run into it. Hold D-pad Right and press B to hand the bag to your partner. Let go of D-pad Right and press RB to run into cover. As soon as your character starts pulling the bag around, hold D-pad Right and hand the bag over again. If the hand over option does not show up, you were too slow. Switch to the other character and check the value. The timing is strict, a bag's value can stop rising at a cap, and it can drop if you push one bag too far."
   },
   {
@@ -1906,7 +1906,7 @@
     {
      "source_name": "GamesRadar",
      "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-11-30"
     }
    ],
@@ -1916,7 +1916,7 @@
     "patch-risk"
    ],
    "added": "2026-12-11",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "details": "Spot: market area southwest of Randy's garage. Pay the fee at the van. Run into the man with the tablet behind the van so he gets angry. As he stands up, interact with the van and pick a drone so the grab animation starts just before he shoves you. If it works, police are not called and NPCs will not shoot or punch you, but your phone and weapon wheel stop working and you cannot sell loot. To end it, drive to a gas station and repair your car, then back out of the drone race by holding B. Beebom says any drone race works and suggests the Vice Beach one, so the outlets disagree on the location."
   },
   {
@@ -1930,7 +1930,7 @@
     {
      "source_name": "VICE",
      "source_url": "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-08"
     }
    ],
@@ -1940,7 +1940,7 @@
     "cars"
    ],
    "added": "2026-12-11",
-   "updated": "2026-12-11"
+   "updated": "2026-12-18"
   },
   {
    "id": "tip:cars-royal-ruby-emerus",
@@ -1963,6 +1963,153 @@
    ],
    "added": "2026-12-11",
    "updated": "2026-12-11"
+  },
+  {
+   "id": "tip:money-ladder-stash-bag-glitch",
+   "name": "Ladder stash bag glitch",
+   "section": "money",
+   "kind": "tip",
+   "body": "Drop the stash bag, pick it up, and immediately begin climbing a ladder, and the value of your stash bag doubles. It is a glitch, so it may be patched.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "VICE",
+     "source_url": "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-18"
+    },
+    {
+     "source_name": "ComicBook",
+     "source_url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-18",
+     "evidence": "From here, drop the stash bag by selecting it from your inventory and then turn toward where the stash bag is and pick it up. Immediately upon picking up the bag, rotate your character toward the ladder and begin climbing. If you followed these steps correctly, the value of your stash bag should have then doubled what it was before.",
+     "evidence_url": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "glitch",
+    "patch-risk"
+   ],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "tip:money-ladder-stash-bag-steps",
+   "name": "Ladder stash bag steps on Xbox",
+   "section": "money",
+   "kind": "step",
+   "body": "Stand facing left of the ladder. Hold LB to open the weapon wheel, go to the Item page, select the stash bag and hold B to drop it. Face the bag with your back to the ladder and tap Y to pick it up. As it goes over your shoulder, turn to the ladder and climb.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "VICE",
+     "source_url": "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [
+    "glitch",
+    "patch-risk"
+   ],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "tip:money-manure-robbery",
+   "name": "Spray manure to empty a store",
+   "section": "money",
+   "kind": "tip",
+   "body": "Hook up the manure-sprayer, drive up to a jewelry store, position the sprayer, and let rip. All employees and guards exit the shop, and they won't call the cops on you, leaving an empty shop to plunder.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "IGN",
+     "source_url": "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-15"
+    },
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores/",
+     "checked_date": "2026-12-18",
+     "evidence": "see an icon for the manure-sprayer. The rest is easy, if a little bit slow: simply drive up to a jewelry store, position the sprayer, and let rip. This will result in all employees and guards exiting the shop as quickly as they can, and they won’t call the cops on you. This means that you have an empty shop to plunder",
+     "evidence_url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores/",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "tip:money-swamp-car-loot",
+   "name": "Swamp car loot that respawns near Cottonmouth",
+   "section": "money",
+   "kind": "tip",
+   "body": "A rusty swamp car near Cottonmouth holds three bags of cocaine, and the bags respawn. It is a glitch, so it may be patched.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "ComicBook",
+     "source_url": "https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-14"
+    },
+    {
+     "source_name": "GTA Boom",
+     "source_url": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-18",
+     "evidence": "Grab three bags of cocaine from a rusty swamp car near Cottonmouth, run east into the trees and back. The bags respawn for $1,200 a run.",
+     "evidence_url": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "glitch",
+    "patch-risk"
+   ],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "tip:cars-trunk-storage-glitch",
+   "name": "Van storage glitch for almost any car",
+   "section": "cars",
+   "kind": "tip",
+   "body": "A glitch gives almost any vehicle the 10 storage slots usually reserved for vans and larger cars. It is a glitch, so it may be patched.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "ComicBook",
+     "source_url": "https://comicbook.com/gaming/feature/gta-6-trunk-storage-glitch-gives-any-car-10-slots/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-15"
+    },
+    {
+     "source_name": "GameRant",
+     "source_url": "https://gamerant.com/gta-6-car-storage-expanded-van-glitch-guide/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-16",
+     "evidence": "GTA 6 has a new glitch that gives almost any vehicle the 10-slot storage usually reserved for vans and larger cars.",
+     "evidence_url": "https://gamerant.com/gta-6-car-storage-expanded-van-glitch-guide/",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "glitch",
+    "patch-risk"
+   ],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
   }
  ]
 }

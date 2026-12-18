@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "leads": [
   {
    "id": "lead:scuba-suit-outfit-swap-loses-a-store-robbery-wanted-level",
@@ -12,7 +12,7 @@
     {
      "source_name": "X, @VGTimes",
      "source_url": "https://x.com/VGTimes/status/2129290732670492841",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-05",
      "source_type": "social"
     }
@@ -20,7 +20,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-12-05",
    "confirmed_date": null,
@@ -31,23 +31,32 @@
    "name": "Seaspray Emerus",
    "unlock_chapter": null,
    "posted": "2026-12-05",
-   "detail": "hrplays7: waterfront villa in Capri Sound, northwest Capri, and it has an Advanced Tracker. Posted today, almost no engagement. KS Gaming Media also lists a waterfront villa garage on Capri's northwest tip by Capri Sound, but does not mention the tracker. Still one account of the tracker.",
+   "detail": "hrplays7: waterfront villa in Capri Sound, northwest Capri, and it has an Advanced Tracker. Confirmed Dec 18: AlcastHQ says the Seaspray Emerus is in a locked villa garage in north-west Capri, by Capri Sound, and has an Advanced Tracker.",
    "sources": [
     {
      "source_name": "X, @hrplays7",
      "source_url": "https://x.com/hrplays7/status/2129238220873556395",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-05",
      "source_type": "social"
+    },
+    {
+     "source_name": "AlcastHQ",
+     "source_url": "https://alcasthq.com/gta-6-seaspray-emerus/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-01",
+     "evidence": "The Seaspray Emerus is in a locked villa garage in north-west Capri, by Capri Sound. Open the garage with the Snap Gun, clone the key and drive off fast, because it has an Advanced Tracker.",
+     "evidence_url": "https://alcasthq.com/gta-6-seaspray-emerus/",
+     "evidence_checked_date": "2026-12-18"
     }
    ],
-   "verification_status": "rumor",
+   "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
-   "status": "unconfirmed",
+   "updated": "2026-12-18",
+   "status": "confirmed",
    "added_date": "2026-12-05",
-   "confirmed_date": null,
+   "confirmed_date": "2026-12-18",
    "promoted_section": null
   },
   {
@@ -60,7 +69,7 @@
     {
      "source_name": "X, @halt_addicted",
      "source_url": "https://x.com/halt_addicted/status/2128437088982913154",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-03",
      "source_type": "social"
     }
@@ -68,7 +77,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-12-03",
    "confirmed_date": null,
@@ -84,7 +93,7 @@
     {
      "source_name": "X, @Complex",
      "source_url": "https://x.com/Complex/status/2128444145203028275",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-03",
      "source_type": "social"
     }
@@ -92,7 +101,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-12-03",
    "confirmed_date": null,
@@ -108,7 +117,7 @@
     {
      "source_name": "X, @MurkyGTA",
      "source_url": "https://x.com/MurkyGTA/status/2128113480544755826",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-02",
      "source_type": "social"
     }
@@ -116,7 +125,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-12-02",
    "confirmed_date": null,
@@ -165,7 +174,7 @@
     {
      "source_name": "X, @halt_addicted",
      "source_url": "https://x.com/halt_addicted/status/2127355942198980899",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-11-30",
      "source_type": "social"
     }
@@ -173,7 +182,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-11-30",
    "confirmed_date": null,
@@ -189,7 +198,7 @@
     {
      "source_name": "X, @dpjsc08",
      "source_url": "https://x.com/dpjsc08/status/2127461509353664554",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-11-30",
      "source_type": "social"
     }
@@ -197,7 +206,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-11-30",
    "confirmed_date": null,
@@ -213,7 +222,7 @@
     {
      "source_name": "X, @SH00T_",
      "source_url": "https://x.com/SH00T_/status/2127536400316956973",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-11-30",
      "source_type": "social"
     }
@@ -221,7 +230,7 @@
    "verification_status": "rumor",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-11",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
    "added_date": "2026-11-30",
    "confirmed_date": null,
@@ -232,22 +241,127 @@
    "name": "Devil's Rope Gauntlet at Hog Stars Garage in Ambrosia",
    "unlock_chapter": null,
    "posted": "2026-12-07",
-   "detail": "GTA6NewsHub, 2,549 likes. Says windows resist gunfire and it costs $8,500 to register. The linked guide names a different place (the Final Chapter clubhouse in Ambrosia), so the spot is not settled.",
+   "detail": "GTA6NewsHub, 2,549 likes. Confirmed Dec 18: GTA 6 Bunker places the Devil's Rope Gauntlet at Hog Stars Garage in central Ambrosia. KS Gaming Media calls Hog Stars Garage the Final Chapter clubhouse, so the earlier spot question is settled. The bulletproof windows claim is still unconfirmed.",
    "sources": [
     {
      "source_name": "X, @GTA6NewsHub",
      "source_url": "https://x.com/GTA6NewsHub/status/2130072710571069657",
-     "checked_date": "2026-12-11",
+     "checked_date": "2026-12-18",
      "published_date": "2026-12-07",
+     "source_type": "social"
+    },
+    {
+     "source_name": "GTA 6 Bunker",
+     "source_url": "https://gta6bunker.com/cars/devils-rope-gauntlet/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-07",
+     "evidence": "A modded Bravado Gauntlet Hellfire kept by the Final Chapter biker gang at Hog Stars Garage in central Ambrosia.",
+     "evidence_url": "https://gta6bunker.com/cars/devils-rope-gauntlet/",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-11",
+   "updated": "2026-12-18",
+   "status": "confirmed",
+   "added_date": "2026-12-11",
+   "confirmed_date": "2026-12-18",
+   "promoted_section": null
+  },
+  {
+   "id": "lead:ferrari-sf90-lookalike-hidden-loot-and-supercar",
+   "name": "$500K cash and Ferrari SF90 lookalike supercar",
+   "unlock_chapter": null,
+   "posted": "2026-12-14",
+   "detail": "shojibx2000, 1,805 likes, video. Says the video shows hidden loot and a $500,000 supercar. The place is in the video only.",
+   "sources": [
+    {
+     "source_name": "X, @shojibx2000",
+     "source_url": "https://x.com/shojibx2000/status/2132496836338331676",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-14",
      "source_type": "social"
     }
    ],
    "verification_status": "rumor",
    "tags": [],
-   "added": "2026-12-11",
-   "updated": "2026-12-11",
+   "added": "2026-12-18",
+   "updated": "2026-12-18",
    "status": "unconfirmed",
-   "added_date": "2026-12-11",
+   "added_date": "2026-12-18",
+   "confirmed_date": null,
+   "promoted_section": null
+  },
+  {
+   "id": "lead:og-van-method-infinite-money-glitch",
+   "name": "OG van method infinite money glitch",
+   "unlock_chapter": null,
+   "posted": "2026-12-16",
+   "detail": "BSPGamin, 1,063 likes, video. Calls it a new infinite money glitch using the OG van method. The steps are in the video only, and it is not clear if this is the older van loot loop.",
+   "sources": [
+    {
+     "source_name": "X, @BSPGamin",
+     "source_url": "https://x.com/BSPGamin/status/2133370622025904160",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-16",
+     "source_type": "social"
+    }
+   ],
+   "verification_status": "rumor",
+   "tags": [],
+   "added": "2026-12-18",
+   "updated": "2026-12-18",
+   "status": "unconfirmed",
+   "added_date": "2026-12-18",
+   "confirmed_date": null,
+   "promoted_section": null
+  },
+  {
+   "id": "lead:solo-money-method-one-million",
+   "name": "Solo money method worth $1,000,000",
+   "unlock_chapter": null,
+   "posted": "2026-12-17",
+   "detail": "bandz_updates, 770 likes, video. Says it is a new solo money method worth over $1,000,000. The method is in the video only.",
+   "sources": [
+    {
+     "source_name": "X, @bandz_updates",
+     "source_url": "https://x.com/bandz_updates/status/2133649935719342269",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-17",
+     "source_type": "social"
+    }
+   ],
+   "verification_status": "rumor",
+   "tags": [],
+   "added": "2026-12-18",
+   "updated": "2026-12-18",
+   "status": "unconfirmed",
+   "added_date": "2026-12-18",
+   "confirmed_date": null,
+   "promoted_section": null
+  },
+  {
+   "id": "lead:tallaloko-knife-needs-two-photographed-emails",
+   "name": "Tallaloko Knife code works only after photographing two emails",
+   "unlock_chapter": null,
+   "posted": "2026-12-17",
+   "detail": "GTA6NewsHub, 651 likes. Says the Tallaloko Knife is locked upstairs at Evergreen Cabin and the code only helps once you have photographed two emails. The knife location itself is now in the tracker.",
+   "sources": [
+    {
+     "source_name": "X, @GTA6NewsHub",
+     "source_url": "https://x.com/GTA6NewsHub/status/2133587622647804075",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-17",
+     "source_type": "social"
+    }
+   ],
+   "verification_status": "rumor",
+   "tags": [],
+   "added": "2026-12-18",
+   "updated": "2026-12-18",
+   "status": "unconfirmed",
+   "added_date": "2026-12-18",
    "confirmed_date": null,
    "promoted_section": null
   }

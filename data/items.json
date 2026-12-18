@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "regionLabels": [
   {
    "name": "Mount Kalaga",
@@ -65,13 +65,13 @@
     {
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-make-money-fast/",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-06"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:steal-the-scooter",
@@ -86,13 +86,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:search-for-the-skunk-ape",
@@ -107,13 +107,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:search-for-tree-effigies",
@@ -128,13 +128,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:help-kirk-find-mr-mangrove",
@@ -149,13 +149,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:catch-a-bigger-fish",
@@ -170,13 +170,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:check-out-mckittrick-farm",
@@ -191,13 +191,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-06"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:collect-chemicals-for-kyle",
@@ -212,13 +212,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-06"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:check-on-kyle",
@@ -233,13 +233,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-06"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:gellhorns-missing-tourists",
@@ -254,13 +254,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-18"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-18"
   },
   {
    "id": "quest:mall-rats",
@@ -3949,6 +3949,101 @@
    "tags": [],
    "added": "2026-12-11",
    "updated": "2026-12-11"
+  },
+  {
+   "id": "collectible:tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "category": "Collectibles and items",
+   "region": null,
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Behind a locked door on the upper floor.",
+   "how": "Behind a locked door on the upper floor of the Evergreen cabin on the west side of Lake Tallaloko, East Lummox County.",
+   "sources": [
+    {
+     "source_name": "IGN",
+     "source_url": "https://www.ign.com/wikis/gta-6/Tallaloko_Knife",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-11-30"
+    },
+    {
+     "source_name": "Dexerto",
+     "source_url": "https://www.dexerto.com/wikis/gta-6/weapons/melee-weapons/tallaloko-knife/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-11-21",
+     "evidence": "Behind a locked door on the upper floor of the Evergreen cabin on the west side of Lake Tallaloko, East Lummox County.",
+     "evidence_url": "https://www.dexerto.com/wikis/gta-6/weapons/melee-weapons/tallaloko-knife/",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "house:bluegrass-weapons-warehouse",
+   "name": "Bluegrass weapons warehouse",
+   "category": "Houses and interiors",
+   "region": "Vice-Dale County",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "The building's door is locked.",
+   "how": "In the Bluegrass area of South Vice-Dale County, a construction site with a hangar under a railroad bridge. The building's door is locked.",
+   "sources": [
+    {
+     "source_name": "Screen Rant",
+     "source_url": "https://screenrant.com/gta-6-hidden-warehouse-secret-weapons/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-15"
+    },
+    {
+     "source_name": "GameRant",
+     "source_url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-14",
+     "evidence": "In the Bluegrass area of South Vice-Dale County, players can find a construction site with a hangar under a railroad bridge (see the map above). The building's door is locked and cannot be opened unless players follow a specific trick.",
+     "evidence_url": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "activity:swamp-car-loot-cottonmouth-lake",
+   "name": "Swamp car with respawning loot near Cottonmouth",
+   "category": "Activities",
+   "region": null,
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "A glitch, so it may be patched.",
+   "how": "A rusty swamp car near Cottonmouth holds three bags of cocaine, and the bags respawn. It is a glitch, so it may be patched.",
+   "sources": [
+    {
+     "source_name": "ComicBook",
+     "source_url": "https://comicbook.com/gaming/news/gta-6-players-found-a-new-infinite-spawn-money-glitch-where-to-go-how-to-do-it/",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-14"
+    },
+    {
+     "source_name": "GTA Boom",
+     "source_url": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+     "checked_date": "2026-12-18",
+     "published_date": "2026-12-18",
+     "evidence": "Grab three bags of cocaine from a rusty swamp car near Cottonmouth, run east into the trees and back. The bags respawn for $1,200 a run.",
+     "evidence_url": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+     "evidence_checked_date": "2026-12-18"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "glitch"
+   ],
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
   }
  ]
 }
