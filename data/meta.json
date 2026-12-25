@@ -1,14 +1,14 @@
 {
  "schema_version": 2,
- "last_refresh": "2026-12-18",
+ "last_refresh": "2026-12-25",
  "counts": {
-  "items": 181,
+  "items": 186,
   "cheats": 61,
-  "tips": 83,
-  "leads": 14,
-  "verified": 43,
-  "single_source": 285,
-  "rumor": 11,
+  "tips": 84,
+  "leads": 17,
+  "verified": 48,
+  "single_source": 286,
+  "rumor": 14,
   "source_missing": 0,
   "needs_backfill": 0
  }

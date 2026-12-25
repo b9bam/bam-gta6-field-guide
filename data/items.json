@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "regionLabels": [
   {
    "name": "Mount Kalaga",
@@ -275,13 +275,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:the-impaler",
@@ -296,13 +296,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:hometown-heroes",
@@ -317,13 +317,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:the-final-flush",
@@ -338,13 +338,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-06"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:retest-freddies-defenses",
@@ -359,13 +359,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:join-a-street-race",
@@ -380,13 +380,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:bumper-to-bumper",
@@ -401,13 +401,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:race-against-yago",
@@ -422,13 +422,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:brother-to-brother",
@@ -443,13 +443,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:climbing-the-cellerichain",
@@ -464,12 +464,12 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2026-12-25"
     },
     {
      "source_name": "Output Lag",
      "source_url": "https://outputlag.com/guides/gta-6-climbing-the-cellerichain-mission/",
-     "checked_date": "2026-12-06",
+     "checked_date": "2026-12-25",
      "evidence": "Climbing the Cellerichain opens Andy’s Cellerica strand, Lucia’s only character-locked side story. The call comes in Chapter 3, after Top Billing and before First Impressions. Andy asks if Lucia even read her text, says she has a new house thanks to Cellerica and wants help with “some deliveries.” She sends the address, in Belville, and it shows on your map.",
      "evidence_url": "https://outputlag.com/guides/gta-6-climbing-the-cellerichain-mission/",
      "evidence_checked_date": "2026-12-06"
@@ -478,7 +478,7 @@
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-06"
+   "updated": "2026-12-25"
   },
   {
    "id": "quest:pay-the-cellerica-fee",
@@ -4044,6 +4044,154 @@
    ],
    "added": "2026-12-18",
    "updated": "2026-12-18"
+  },
+  {
+   "id": "activity:sinfrontera-bank-glitch",
+   "name": "Sinfrontera bank glitch",
+   "category": "Activities",
+   "region": "Vice City",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "A glitch, so it may be patched.",
+   "how": "Tequesta, Vice City. The Sinfrontera National Bank is normally locked. A glitch that uses a truck and character switching forces the player inside.",
+   "sources": [
+    {
+     "source_name": "IndiaTimes",
+     "source_url": "https://www.indiatimes.com/game-guides/gta-6-sinfrontera-bank-loot-guide-teller-counters-office-safes-and-the-locked-vault/articleshow/136985418.html",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-23"
+    },
+    {
+     "source_name": "Power Up Gaming",
+     "source_url": "https://powerupgaming.co.uk/2026/12/21/gta-6-rob-sinfrontera-national-bank-using-glitch/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-21",
+     "evidence": "The Sinfrontera National Bank is located in Tequesta, Vice City, and it’s featured in two Chapter 3 missions. You can’t enter the bank after completing the second mission, and the main entrance remains under construction, so you have to use the side doors for this glitch to work. This glitch exploits a truck and the character-switching mechanics to force the player inside the bank.",
+     "evidence_url": "https://powerupgaming.co.uk/2026/12/21/gta-6-rob-sinfrontera-national-bank-using-glitch/",
+     "evidence_checked_date": "2026-12-25"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "glitch"
+   ],
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "collectible:christmas-house-key-lento",
+   "name": "Christmas House in Key Lento",
+   "category": "Collectibles and items",
+   "region": "Leonida Keys",
+   "grid": "K6",
+   "unlock_chapter": 1,
+   "unlock": "On Sunset Drive in Key Lento.",
+   "how": "The Christmas House is on Sunset Drive in Key Lento, in the Leonida Keys. From Jason's former safehouse, head roughly half a mile southwest, passing the Badger R and D Tower.",
+   "sources": [
+    {
+     "source_name": "GameRant",
+     "source_url": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-25"
+    },
+    {
+     "source_name": "Beebom",
+     "source_url": "https://beebom.com/gta-6-christmas-house/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-25",
+     "evidence": "The Christmas House is located on Sunset Drive in Key Lento, within the Leonida Keys in GTA 6. If you’re starting from Jason’s former safehouse, head roughly half a mile southwest, passing the Badger R&D Tower.",
+     "evidence_url": "https://beebom.com/gta-6-christmas-house/",
+     "evidence_checked_date": "2026-12-25"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "activity:atlantis-underwater-ruins",
+   "name": "Atlantis underwater ruins in Leonida Bay",
+   "category": "Activities",
+   "region": null,
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "On the seabed in Leonida Bay.",
+   "how": "The underwater ruins players call Atlantis are on the seabed in Leonida Bay, just east-south-east of a small lighthouse island.",
+   "sources": [
+    {
+     "source_name": "GameSpot",
+     "source_url": "https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-21"
+    },
+    {
+     "source_name": "The Click",
+     "source_url": "https://www.theclick.gg/gta-6-atlantis-location/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-24",
+     "evidence": "The GTA 6 Atlantis location is on the seabed in Leonida Bay, south of Mariana County and just east-south-east of a small lighthouse island. Players have found stone ruins beneath the water here, including a mysterious entrance that has yet to be opened.",
+     "evidence_url": "https://www.theclick.gg/gta-6-atlantis-location/",
+     "evidence_checked_date": "2026-12-25"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "activity:secret-prison-tunnel",
+   "name": "Secret prison tunnel near Leonida State Prison",
+   "category": "Activities",
+   "region": "Kelly County",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Near Leonida State Prison.",
+   "how": "An abandoned escape tunnel near Leonida State Prison.",
+   "sources": [
+    {
+     "source_name": "GameRant",
+     "source_url": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-16"
+    },
+    {
+     "source_name": "Leonida Info",
+     "source_url": "https://leonidainfo.com/en/articles/gta-6-secret-prison-tunnel-code-120113/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-10",
+     "evidence": "Near Leonida State Prison there's an abandoned escape tunnel.",
+     "evidence_url": "https://leonidainfo.com/en/articles/gta-6-secret-prison-tunnel-code-120113/",
+     "evidence_checked_date": "2026-12-25"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "house:farmacia-tu-salud-apartment",
+   "name": "Apartment above Farmacia Tu Salud",
+   "category": "Houses and interiors",
+   "region": null,
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Up the outside stairs of the blue building.",
+   "how": "In Little Cuba, take the outside stairs of the blue Farmacia Tu Salud building to the apartment. A small safe in the bedroom holds a yellow gold Novak Laurent watch.",
+   "sources": [
+    {
+     "source_name": "Magic Game World",
+     "source_url": "https://www.magicgameworld.com/gta-6-little-cuba-watch-location-in-the-blue-farmacia-tu-salud-building/",
+     "checked_date": "2026-12-25",
+     "published_date": "2026-12-11"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2026-12-25",
+   "updated": "2026-12-25"
   }
  ]
 }
