@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "tips": [
   {
    "id": "tip:cheats-save-first",
@@ -2142,6 +2142,68 @@
    ],
    "added": "2026-12-25",
    "updated": "2026-12-25"
+  },
+  {
+   "id": "tip:money-hot-dog-stash-bag-glitch",
+   "name": "Hot dog glitch in Emerald Springs",
+   "section": "money",
+   "kind": "tip",
+   "body": "The hot dog glitch takes place at the park in Emerald Springs, Northern Kelly County.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "GameRant",
+     "source_url": "https://gamerant.com/gta-6-hot-dog-infinite-money-stash-bag-glitch/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-29"
+    },
+    {
+     "source_name": "Dexerto",
+     "source_url": "https://www.dexerto.com/wikis/gta-6/hot-dog-glitch/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-30",
+     "evidence": "The GTA 6 Hot Dog glitch takes place at the park in Emerald Springs, Northern Kelly County.",
+     "evidence_url": "https://www.dexerto.com/wikis/gta-6/hot-dog-glitch/",
+     "evidence_checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [
+    "glitch",
+    "patch-risk"
+   ],
+   "added": "2027-01-01",
+   "updated": "2027-01-01",
+   "details": "Single source (GameRant): head left after passing the Emerald Springs gates and follow the path to Chihuahua Hotdogs near the Sky Ride ticket booth. Buy two hot dogs while carrying a stash bag with money. Go up the ramp at the Sky Ride entrance to a triangular area in the wooden railing. Hop over, keep your back to the railing, and drop the stash bag. Without moving your character, move the camera and pick up the bag. It is a glitch, so it may be patched."
+  },
+  {
+   "id": "tip:police-hide-in-bushes",
+   "name": "Hide in bushes on foot",
+   "section": "police",
+   "kind": "tip",
+   "body": "When you are on foot, bushes and trees can provide good cover from the cops.",
+   "unlock_chapter": null,
+   "sources": [
+    {
+     "source_name": "GamesRecon",
+     "source_url": "https://www.gamesrecon.com/how-to-clear-heat-and-escape-the-police-in-gta-6",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-28"
+    },
+    {
+     "source_name": "Eurogamer",
+     "source_url": "https://www.eurogamer.net/how-to-escape-cops-gta-6",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-11-19",
+     "evidence": "Cars, walls, garden shrubbery, bushes and trees can all provide good cover from the cops if you're on foot.",
+     "evidence_url": "https://www.eurogamer.net/how-to-escape-cops-gta-6",
+     "evidence_checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
   }
  ]
 }

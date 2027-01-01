@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "regionLabels": [
   {
    "name": "Mount Kalaga",
@@ -493,13 +493,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:peach",
@@ -514,13 +514,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:read-the-label",
@@ -535,13 +535,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:puff-puff-pass",
@@ -556,13 +556,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:the-unknown-stuntman",
@@ -577,13 +577,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:trial-by-tire",
@@ -598,13 +598,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:quit-your-job-sell-your-house",
@@ -619,13 +619,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:last-mile-passing-the-torch",
@@ -640,13 +640,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:last-mile-backseat-pilot",
@@ -661,13 +661,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:last-mile-hostile-takeover",
@@ -682,13 +682,13 @@
     {
      "source_name": "Game8",
      "source_url": "https://game8.co/games/GTA-6/archives/638130",
-     "checked_date": "2026-12-06"
+     "checked_date": "2027-01-01"
     }
    ],
    "verification_status": "single_source",
    "tags": [],
    "added": "2026-12-05",
-   "updated": "2026-12-05"
+   "updated": "2027-01-01"
   },
   {
    "id": "quest:last-mile-stormy-weather",
@@ -4091,23 +4091,23 @@
     {
      "source_name": "GameRant",
      "source_url": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
-     "checked_date": "2026-12-25",
+     "checked_date": "2027-01-01",
      "published_date": "2026-12-25"
     },
     {
      "source_name": "Beebom",
      "source_url": "https://beebom.com/gta-6-christmas-house/",
-     "checked_date": "2026-12-25",
+     "checked_date": "2027-01-01",
      "published_date": "2026-12-25",
      "evidence": "The Christmas House is located on Sunset Drive in Key Lento, within the Leonida Keys in GTA 6. If you’re starting from Jason’s former safehouse, head roughly half a mile southwest, passing the Badger R&D Tower.",
      "evidence_url": "https://beebom.com/gta-6-christmas-house/",
-     "evidence_checked_date": "2026-12-25"
+     "evidence_checked_date": "2027-01-01"
     }
    ],
    "verification_status": "verified",
    "tags": [],
    "added": "2026-12-25",
-   "updated": "2026-12-25"
+   "updated": "2027-01-01"
   },
   {
    "id": "activity:atlantis-underwater-ruins",
@@ -4192,6 +4192,283 @@
    "tags": [],
    "added": "2026-12-25",
    "updated": "2026-12-25"
+  },
+  {
+   "id": "quest:sisters-of-the-sea",
+   "name": "Sisters of the Sea",
+   "category": "Quests",
+   "region": "Catalan Key",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Talk to the Dodos Rising protesters out front to unlock the side mission.",
+   "how": "The Vice City Oceanarium is on Catalan Key, south of Vice City. Cross the bridge from Key Lento and follow the coast north to the big blue Oceanarium sign.",
+   "sources": [
+    {
+     "source_name": "GTA Playbook",
+     "source_url": "https://gtaplaybook.com/gta6/answers/aquarium/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-14"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "npc:alan-missing-wife",
+   "name": "Alan and his missing wife Janet",
+   "category": "NPC and events",
+   "region": "Leonida Keys",
+   "grid": "K6",
+   "unlock_chapter": null,
+   "unlock": "Wait until Alan hangs up, then pick Accept.",
+   "how": "Alan stands by his car on the Sunbelt Highway in Key Lento, still on the phone. Wait until he hangs up and pick Accept to help find his missing wife Janet. Alan pays you $300.",
+   "sources": [
+    {
+     "source_name": "GTA Playbook",
+     "source_url": "https://gtaplaybook.com/gta6/answers/stranger-encounters/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-27"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "npc:haunted-car-sassafrass",
+   "name": "Nighttime ghost encounter on Sassafrass Road",
+   "category": "NPC and events",
+   "region": "Lummox County",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Meet the ghost at night.",
+   "how": "La Llorona is an optional nighttime ghost encounter on Sassafrass Road in Lummox County. She haunts the car you drive.",
+   "sources": [
+    {
+     "source_name": "GTABase",
+     "source_url": "https://www.gtabase.com/gta-6/articles/how-to-trigger-the-haunted-car-easter-egg-in-gta-6",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-31"
+    },
+    {
+     "source_name": "GTA6.house",
+     "source_url": "https://gta6.house/library/characters/la-llorona",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-11-24",
+     "evidence": "La Llorona is an optional night-time ghost encounter on Sassafrass Road in Lummox County, named by players after the weeping woman of Mexican folklore. She haunts the car you drive.",
+     "evidence_url": "https://gta6.house/library/characters/la-llorona",
+     "evidence_checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "npc:domestobot-storeroom",
+   "name": "Domestobot storeroom in Vice City",
+   "category": "NPC and events",
+   "region": "Vice City",
+   "grid": "G7",
+   "unlock_chapter": null,
+   "unlock": "No weapon out. Xbox: hold LT and press RB.",
+   "how": "Domestobot stands in the back of the Levelheaded Machining Co. building in western Vice City, where Salton meets Balsero, south of the local Ammu-Nation along the elevated highway. In the truck lot, use the plain gray door and continue through the double doors. Put your weapon away, then hold LT and press RB to make a rude gesture.",
+   "sources": [
+    {
+     "source_name": "KeenGamer",
+     "source_url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-29"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "collectible:candy-cane-lure",
+   "name": "Candy Cane Lure",
+   "category": "Collectibles and items",
+   "region": "Ambrosia",
+   "grid": "E6",
+   "unlock_chapter": null,
+   "unlock": "No unlock requirement stated by the source.",
+   "how": "The Candy Cane Lure is inside a residential garage at the Anti Sugar Residence, southwest of Ambrosia. You cannot buy it at an Ammu-Nation or tackle shop.",
+   "sources": [
+    {
+     "source_name": "The Loadout",
+     "source_url": "https://theloadout.com/gta-6-hides-5-christmas-secrets-where-to-find-them-all",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-25"
+    },
+    {
+     "source_name": "ScreenRant",
+     "source_url": "https://screenrant.com/gta-6-candy-cane-lure-location-guide/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-11-26",
+     "evidence": "Unlike the other fishing lures in GTA 6, the Candy Cane Lure can't be purchased from an Ammu-Nation or tackle shop. Instead, you'll need to travel to the Anti Sugar Residence southwest of Ambrosia, where the lure can be found inside a residential garage. The property is located just east of two long, narrow ponds, with a large industrial facility farther to the east.",
+     "evidence_url": "https://screenrant.com/gta-6-candy-cane-lure-location-guide/",
+     "evidence_checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "collectible:festive-poodle",
+   "name": "Festive Poodle behind the Christmas House",
+   "category": "Collectibles and items",
+   "region": "Leonida Keys",
+   "grid": "K6",
+   "unlock_chapter": 1,
+   "unlock": "Choose the Study option.",
+   "how": "Go behind the Christmas House in Key Lento to find a small white poodle dressed as Santa. Choose Study to file the dog under Other in your animal collection. Petting it does not log anything.",
+   "sources": [
+    {
+     "source_name": "The Loadout",
+     "source_url": "https://theloadout.com/gta-6-hides-5-christmas-secrets-where-to-find-them-all",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-25"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "car:rampant-stallion",
+   "name": "Rampant Stallion in Waning Sands",
+   "category": "Rare cars",
+   "region": "Waning Sands",
+   "grid": "E7",
+   "unlock_chapter": null,
+   "unlock": "The car is locked. Break into the garage.",
+   "how": "The Rampant Stallion is in a garage in Waning Sands, about 140 meters west of the 247 store. Players report that beer kegs block the garage door. Kick them aside and break in. The car is locked and has a standard tracker.",
+   "sources": [
+    {
+     "source_name": "MapPulse",
+     "source_url": "https://mappulse.gg/gta-6/standout-vehicles/classique-rampant-stallion",
+     "checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "house:teddy-bear-factory",
+   "name": "Teddy bear factory near Hamlet",
+   "category": "Houses and interiors",
+   "region": "Vice-Dale County",
+   "grid": "I6",
+   "unlock_chapter": null,
+   "unlock": "Enter by the gray side door.",
+   "how": "The teddy bear factory is the red Apollo Aggregates warehouse near Hamlet. It has no map icon. Look just southeast of a group of large rectangular pools and enter by the gray side door.",
+   "sources": [
+    {
+     "source_name": "KeenGamer",
+     "source_url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-29"
+    },
+    {
+     "source_name": "Grand Leonida",
+     "source_url": "https://grandleonida.com/guides/gta-6-teddy-bear-factory-loot-hamlet/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-11-20",
+     "evidence": "The teddy bear factory is the red Apollo Aggregates warehouse near Hamlet. It has no map icon: look for it just southeast of a group of large rectangular pools and enter by the grey side door.",
+     "evidence_url": "https://grandleonida.com/guides/gta-6-teddy-bear-factory-loot-hamlet/",
+     "evidence_checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "house:outlaw-cabin-moreau",
+   "name": "Outlaw cabin north of Moreau",
+   "category": "Houses and interiors",
+   "region": "Lummox County",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "Use the cellar opening on the southeast side.",
+   "how": "A ruined cabin sits in the woods just north of Moreau, in Lummox County. Skip the front door and use the cellar opening on the southeast side. Climb up into the main room and search the fireplace for $500 and Martha's 1922, a unique pistol.",
+   "sources": [
+    {
+     "source_name": "KeenGamer",
+     "source_url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-29"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "house:conspiracist-rv-bunker",
+   "name": "Conspiracist bunker in Balsero",
+   "category": "Houses and interiors",
+   "region": "Vice City",
+   "grid": null,
+   "unlock_chapter": 1,
+   "unlock": "If the hatch will not open, finish the Chapter 1 mission Building a Life and come back.",
+   "how": "In a fenced junkyard in Balsero, near the Griffin Shooting Range, find the trailer covered in antennas. A hatch in the floor by the kitchen stove leads down to an armory with the Conspiracist Type 9 on the workbench.",
+   "sources": [
+    {
+     "source_name": "KeenGamer",
+     "source_url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-29"
+    }
+   ],
+   "verification_status": "single_source",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "activity:undaunted-yacht",
+   "name": "The Undaunted yacht west of Bobcat Key",
+   "category": "Activities",
+   "region": "Mariana County",
+   "grid": null,
+   "unlock_chapter": null,
+   "unlock": "No unlock requirement stated by the source.",
+   "how": "The Undaunted yacht sits in open ocean west of Bobcat Key, in the southern half of a darker blue oval on the map.",
+   "sources": [
+    {
+     "source_name": "KeenGamer",
+     "source_url": "https://www.keengamer.com/articles/guides/gta-6-7-secret-interiors-hidden-locations-and-rewards/",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-29"
+    },
+    {
+     "source_name": "GTA6.house",
+     "source_url": "https://gta6.house/guides/gta-6-undaunted-cartel-yacht-location",
+     "checked_date": "2027-01-01",
+     "published_date": "2026-12-02",
+     "evidence": "The Colombian cartel yacht, the Undaunted, sits motionless in the open ocean west of Bobcat Key, in the southern half of a darker blue oval on the map.",
+     "evidence_url": "https://gta6.house/guides/gta-6-undaunted-cartel-yacht-location",
+     "evidence_checked_date": "2027-01-01"
+    }
+   ],
+   "verification_status": "verified",
+   "tags": [],
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
   }
  ]
 }
